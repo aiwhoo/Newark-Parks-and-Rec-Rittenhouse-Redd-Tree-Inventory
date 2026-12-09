@@ -1,19 +1,20 @@
 ---
-title: "Significant Tree Inventory for Newark Parks and Recreation (December 2025)"
-subtitle: "An Inventory of Tree Resources in Phillips, Lewis, and Kells Park and Along the James F. Hall Trail Corridor"
+title: Significant Tree Inventory for Newark Parks and Recreation (December 2026)
+subtitle: An Inventory of Tree Resources in Rittenhouse Park and Along the Redd Trail
 author:
-  - name: Winnie Li
-  - name: Ikechukwu Ogbonnia
-  - name: Matthew Saponaro
-    degrees: PhD
+- name: Adrianna Jackson
+- name: Nicholas Jackson
+- name: Ikechukwu Ogbonnia
+- name: Matthew Saponaro
+  degrees: PhD
 prepared-for:
-  - name: City of Newark Parks & Recreation
-    location: Newark, Delaware
+- name: City of Newark Parks & Recreation
+  location: Newark, Delaware
 affiliation:
-  - name: Technology Service Center, University of Delaware
-    url: https://www.sites.udel.edu/technology-service-center
-date: January 20, 2026
-version: "1.0"
+- name: Technology Service Center, University of Delaware
+  url: https://www.sites.udel.edu/technology-service-center
+date: December 8, 2026
+version: '1.0'
 format:
   html:
     toc: true
@@ -21,6 +22,45 @@ format:
 execute:
   echo: false
 ---
+
+```{python}
+#| echo: false
+import sys
+sys.path.insert(0, ".")
+
+import pandas as pd
+from site_registry import load_registry
+
+trees = pd.read_csv("data/processedTreeData.csv")
+registry = load_registry()
+
+total_trees = len(trees)
+type_counts = trees["Type of Significant Trees"].value_counts()
+type_pct = (trees["Type of Significant Trees"].value_counts(normalize=True) * 100).round(2)
+
+# .get() rather than [] : an instance whose form did not collect
+# "Type of Significant Tree" (as in the 2026 Rittenhouse/Redd season) has
+# only one category present, and indexing a missing label raises KeyError.
+large_mature_n = int(type_counts.get("Large mature tree", 0))
+large_mature_pct = float(type_pct.get("Large mature tree", 0.0))
+young_n = int(type_counts.get("Young tree", 0))
+young_pct = float(type_pct.get("Young tree", 0.0))
+newly_planted_n = int(type_counts.get("Newly planted tree", 0))
+newly_planted_pct = float(type_pct.get("Newly planted tree", 0.0))
+
+corridor_name = registry["corridor_name"]
+corridor_url = registry["corridor_url"]
+# Render the corridor as a plain name when no URL is registered, rather
+# than emitting a markdown link with an empty href.
+corridor_md = f"[{corridor_name}]({corridor_url})" if corridor_url else corridor_name
+trail_sections = [s["display_name"] for s in registry["sites"] if s["type"] == "trail_section"]
+parks = [s["display_name"] for s in registry["sites"] if s["type"] == "park"]
+n_trail_sections = len(trail_sections)
+n_parks = len(parks)
+n_total_sites = len(registry["sites"])
+trail_section_list_str = ", ".join(trail_sections)
+park_list_str = ", ".join(p.replace(" Park", "") for p in parks)
+```
 
 **Prepared by**  
 Technology Service Center, University of Delaware  
@@ -34,22 +74,22 @@ For questions regarding this report, please contact Matthew Saponaro, Ph.D., Dir
 
 ## Motivation
 
-The purpose of this inventory is to identify, measure, and document significant trees across the [James F. Hall Trail](https://delawaregreenways.org/trail/james-f-hall-trail/) and three local parks (Phillips, Lewis, and Kells). The collected data will support planning, maintenance, ecological assessments, and long-term urban forestry initiatives.
+<!-- ANALYST: rewrite for new instance -->
+
+The purpose of this inventory is to identify, measure, and document significant trees in Rittenhouse Park and along the `{python} corridor_md` network in Newark, Delaware. The collected data will support planning, maintenance, ecological assessments, and long-term urban forestry initiatives.
 
 ## Overview
 
-In total, 158 significant trees were inventoried. Of these, 114 are large mature trees (72.15%), 8 are young trees (5.06%), and 36 are newly planted (22.78%). See figure [6](inventoryInsights.html#tree-type-distribution-across-sites) for more details. In this project, “significant trees” were defined as follows:
+In total, `{python} total_trees` significant trees were inventoried across `{python} n_total_sites` site codes between July and November 2026.
 
--   **Large mature trees**: Any trees with a Diameter at Breast height (DBH) ≥ 20 inches
--   **Young tree**: Young, intentionally planted trees that have reached a stage of growth where supplemental support is no longer present
--   **Newly planted trees**: Young, intentionally planted trees with supplemental support (e.g., wooden stakes or protective cages)
+Trees were included in this inventory if they stood within 15 feet of the trail and measured at least 20 inches in diameter at breast height. Where a tree measured close to 20 inches, it may have been included at the surveyor's discretion. In addition, any tree showing significant structural or health problems was documented regardless of size, so a number of entries fall below the 20-inch threshold.
+
+Tree species was not recorded as part of this inventory. Observationally, the dominant species along the Redd Trail and in Rittenhouse Park are poplar, sycamore, birch, and tulip tree, with some beech.
 
 ## Inventoried Locations
 
-We collected the data on James F. Hall Trail, a widely used trail that runs through three local parks: Phillips, Lewis, and Kells. The inventory included significant trees located within a 15-foot buffer of the paved trail or within a 15-foot fall distance of park amenities. To maintain an organized approach, the trail was divided into 8 smaller sections (JH-W, JH-P, JH-A, JH-L, JH-K, JH-R, JH-UD, and JH-E). Including the three individual park sites (PHIL, LEW, KELL), the study encompassed a total of 11 inventory locations.
+<!-- ANALYST: rewrite for new instance -->
 
-<iframe src="https://www.google.com/maps/d/embed?mid=1L1EOKHYYIpvG8KEbe4iMEppFlZ598jA&amp;ehbc=2E312F" width="640" height="480" style="border:0; display: block; margin: 0 auto;" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+Data were collected at two locations: **Rittenhouse Park** and the **`{python} corridor_md`** network. The inventory included significant trees located within a 15-foot buffer of a paved trail or within a 15-foot fall distance of park amenities. To maintain an organized approach, the survey area was divided into `{python} n_total_sites` site codes — `{python} n_parks` in Rittenhouse Park (`{python} park_list_str`) and `{python} n_trail_sections` along the Redd Trail network (`{python} trail_section_list_str`). Site codes are reported as recorded in the field; the mapping from each code to a named trail segment is maintained by City of Newark Parks & Recreation.
 
-</iframe>
-
-<br/> **Figure 1.** Map showing inventoried tree locations along the James F. Hall Trail and surrounding parks.
+An interactive map of every inventoried tree, with its measurements and condition, is available in [Insights](inventoryInsights.html#tree-inventory-map). No overview site map is published with this report: the trail alignments shown by Google Maps and Apple Maps disagree with each other and with conditions on the ground (see [Observations](observations.html#general-notes)).

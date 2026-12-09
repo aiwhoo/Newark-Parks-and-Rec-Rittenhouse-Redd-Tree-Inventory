@@ -2,7 +2,9 @@
 title: "Inventory Insights"
 ---
 
-The tree inventory reveals distinct patterns in tree age and distribution across the study area. Large mature trees are primarily concentrated within Kells Park, indicating a long-established canopy in that location. In contrast, newly planted trees are most common in JH-P, reflecting recent restoration or expansion efforts. The following figures summarize key insights into tree density, size, and condition, highlighting both the spatial distribution of significant trees and the health trends across different sites.
+<!-- ANALYST: rewrite for new instance -->
+
+The 2026 inventory covers 388 significant trees across Rittenhouse Park and the Redd Trail network. The population is uniformly large and mature by the measurements taken — a median DBH of 28 in. and a median height of 115 ft — and its condition is strongly uneven by location: RC alone accounts for 24 of the 75 poor-condition trees, and trail-side sites carry 66 of them against 9 in Rittenhouse Park. Because every tree here qualifies as large and mature by the survey's own inclusion criteria, the figures below characterize the inventory by size, spatial distribution, and condition rather than by age class.
 
 ## Tree Inventory Map 
 
@@ -13,7 +15,57 @@ import plotly.express as px
 
 import pandas as pd
 
+import sys
+sys.path.insert(0, ".")
+from site_registry import load_registry, find_unregistered_codes, find_unused_codes
+from IPython.display import Markdown
+
 trees = pd.read_csv("data/processedTreeData.csv")
+registry = load_registry()
+
+unregistered = find_unregistered_codes(trees["Site"].unique(), registry)
+unused = find_unused_codes(trees["Site"].unique(), registry)
+if unregistered or unused:
+    display(Markdown(
+        f"> ⚠️ **Site registry mismatch** — in data but not registered: "
+        f"{unregistered}; registered but not in data: {unused}"
+    ))
+
+site_type_map = {s["code"]: s["type"] for s in registry["sites"]}
+trees["Site Type"] = trees["Site"].map(site_type_map)
+
+# Shared palette: "bad"/attention states are always the same red, "good"/
+# no-issue states are always the same green, across every chart in this
+# report (previously each figure defined its own ad hoc colors).
+# "Dead" and "Stump" were added to the condition dropdown for the 2026
+# season; they continue the green -> red severity ramp into greys, so a
+# standing dead tree and a stump are never mistaken for a live rating.
+CONDITION_COLORS = {
+    "Good": "#388E3C",
+    "Fair": "#FFA726",
+    "Poor": "#EF5350",
+    "Dead": "#6D4C41",
+    "Stump": "#9E9E9E",
+}
+MULTI_BRANCH_COLORS = {"No": "#388E3C", "Yes": "#EF5350"}
+
+# Basemap for the two map figures. Plotly's built-in "carto-positron" style
+# points at CARTO's unauthenticated endpoint, which no longer serves tiles for
+# this project; CARTO now issues a per-account API key. Both maps therefore
+# load the keyed Voyager style directly. This key is a client-side basemap
+# token -- it ships in the rendered HTML by design, the same way a Mapbox
+# public token does -- but it is still a credential: rotate it from the CARTO
+# dashboard rather than editing it out of old builds if it needs replacing.
+CARTO_KEY = "cb1_5ndl_1_ded52b4ea5ff59ae8860b901"
+BASEMAP_STYLE = (
+    f"https://basemaps.cartocdn.com/gl/voyager-gl-style/style.json?key={CARTO_KEY}"
+)
+# Raster equivalent, kept for reference if the vector style is ever unavailable:
+#   layers=[dict(below="traces", sourcetype="raster",
+#                sourceattribution="© OpenStreetMap contributors © CARTO",
+#                source=[f"https://basemaps.cartocdn.com/rastertiles/voyager/"
+#                        f"{{z}}/{{x}}/{{y}}.png?key={CARTO_KEY}"])]
+# used with map=dict(style="white-bg", layers=...).
 
 fig = go.Figure()
 
@@ -23,7 +75,7 @@ colors = (
     px.colors.qualitative.Pastel
 )
 
-sites = trees["Site"].dropna().unique().tolist()
+sites = [s["code"] for s in registry["sites"]]
 
 for i, site in enumerate(sites):
     site_trees = trees[trees["Site"] == site]
@@ -44,7 +96,7 @@ for i, site in enumerate(sites):
                 legendgroup=site,
                 showlegend=not legend_added,
                 marker=dict(
-                    size=large_trees["DBH"]*.5,
+                    size=large_trees["DBH"].fillna(0).clip(lower=16) * .5,
                     opacity=0.8,
                     color=colors[i % len(colors)]
                 ),
@@ -80,7 +132,7 @@ for i, site in enumerate(sites):
                 legendgroup=site,
                 showlegend=not legend_added,   # Only if legend not yet created
                 marker=dict(
-                    size=small_trees["DBH"]*3,
+                    size=small_trees["DBH"].fillna(0).clip(lower=2.7) * 3,
                     opacity=0.8,
                     color=colors[i % len(colors)]
                 ),
@@ -109,7 +161,7 @@ fig.update_layout(
         font=dict(size=15)
     ),
     map=dict(
-        style="carto-positron",
+        style=BASEMAP_STYLE,
         zoom=14,
         center=dict(
             lat=trees["Latitude"].mean(),
@@ -124,7 +176,7 @@ fig
 
 ```
 <br/>
-**Figure 3.** Tree inventory map. Each point is an inventoried tree with its size proportional to its DBH. For the sake of visualization, large mature trees are scaled by 0.5 , while young and newly planted trees are scaled by 3.  
+**Figure 2.** Tree inventory map. Each point is an inventoried tree with its size proportional to its DBH. For the sake of visualization, large mature trees are scaled by 0.5, while young and newly planted trees are scaled by 3; markers are floored at 8 px so the smallest-diameter trees (and the one entry with no recorded DBH) remain clickable.  
 
 ## Tree Density
 
@@ -141,7 +193,7 @@ import plotly.express as px
 center_lat = trees["Latitude"].mean()
 center_lon = trees["Longitude"].mean()
 
-fig = px.density_mapbox(
+fig = px.density_map(
     trees,
     lat="Latitude",
     lon="Longitude",
@@ -151,10 +203,10 @@ fig = px.density_mapbox(
         lon=trees["Longitude"].mean()
     ),
     zoom=13.5,
-    mapbox_style="carto-positron"
 )
 
 fig.update_layout(
+    map=dict(style=BASEMAP_STYLE),
     coloraxis_colorbar=dict(
         title="Tree Count (Relative Density)"
     )
@@ -164,7 +216,7 @@ fig.show()
 
 ```
 <br/>
-**Figure 4.** Tree density map (Lighter areas indicate higher number of trees).
+**Figure 3.** Tree density map (Lighter areas indicate higher number of trees).
 
 ## Tree Height, DBH, and Average Spread Distribution
 ```{python}
@@ -179,16 +231,12 @@ metrics = [
     ("Average Spread", "Average Spread")
 ]
 
-tree_type_order = ["Large mature tree", "Young tree", "Newly planted tree"]
-tree_types = [
-    tree_type
-    for tree_type in tree_type_order
-    if tree_type in trees["Type of Significant Trees"].dropna().unique()
-]
-
-# Ensure the histogram inputs reflect the current processed data as numeric values.
-for _, column_name in metrics:
-    trees[column_name] = pd.to_numeric(trees[column_name], errors="coerce")
+# Only offer toggles for types actually present -- an instance whose form
+# omitted "Type of Significant Tree" has a single category, and a dropdown
+# of empty histograms is worse than no dropdown.
+TYPE_ORDER = ["Large mature tree", "Young tree", "Newly planted tree"]
+present_types = set(trees["Type of Significant Trees"].unique())
+tree_types = [t for t in TYPE_ORDER if t in present_types]
 
 # Custom color map by type of significant trees
 type_colors = {
@@ -213,7 +261,7 @@ for col, (_, column_name) in enumerate(metrics, start=1):
             x=trees.loc[
                 trees["Type of Significant Trees"] == initial_type,
                 column_name
-            ].dropna(),
+            ],
             nbinsx=15,
             marker_color=type_colors[initial_type],
             showlegend=False
@@ -236,7 +284,7 @@ for ttype in tree_types:
                         trees.loc[
                             trees["Type of Significant Trees"] == ttype,
                             col_name
-                        ].dropna()
+                        ]
                         for _, col_name in metrics
                     ],
                     "marker.color": [type_colors[ttype]] * len(metrics)
@@ -270,7 +318,7 @@ fig
 
 ```
 <br/>
-**Figure 5.** Histogram of tree height, DBH, and average spread for each type of significant tree. Toggle to switch between each tree type. 
+**Figure 4.** Histogram of tree height, DBH, average spread for each type of signficiant trees. Toggle to switch between each type of trees. 
 
 ## Tree Type Distribution Across Sites
 <br/>
@@ -294,11 +342,11 @@ site_order = (
 
 # ORDERING of type of significant tree & site location
 # Define the desired order for tree types
-tree_order = ["Large mature tree", "Young tree", "Newly planted tree"]
+tree_order = tree_types
 
 # PREPARING the pie chart data
 counts_pie = trees["Type of Significant Trees"].value_counts().reindex(tree_order, fill_value=0)
-total_trees = counts_pie.sum()
+total_trees = int(counts_pie.sum())   # int(): a numpy scalar renders as 'np.int64(388)' in prose
 
 # Creating the subplots
 fig = make_subplots(
@@ -393,13 +441,74 @@ fig.show()
 
 ```
 <br/>
-**Figure 6.** Type of signficiant trees overall and by site location. 
+**Figure 5.** Type of signficiant trees overall and by site location. 
 
-Overall, the majority of the inventoried trees are large and mature (72.15%), as illustrated by Figure [6A](inventoryInsights.html#tree-type-distribution-across-sites). This indicates that the trail and parks are dominated by established mature trees rather than recent plantings.
+```{python}
+#| echo: false
+code_to_name = {s["code"]: s["display_name"] for s in registry["sites"]}
 
-As shown in Figure [6B](inventoryInsights.html#tree-type-distribution-across-sites), Kell Park contains the highest number of significant trees (30), followed closely by JH-W (29), while Lewis Park and Philips Park each have 21 significant trees. Together, park spaces account for nearly half of all inventoried trees (45.57%).
+def _join_names(names):
+    names = list(names)
+    if len(names) <= 1:
+        return names[0] if names else ""
+    if len(names) == 2:
+        return f"{names[0]} and {names[1]}"
+    return ", ".join(names[:-1]) + f", and {names[-1]}"
 
-Figure [6B](inventoryInsights.html#tree-type-distribution-across-sites) further shows that Kell Park has the greatest concentration of large mature trees (25), making it the site with the greatest number of high-value trees for ongoing monitoring and protection. Young trees were recorded only in Philips Park and JH-P, with JH-P also having the highest number of newly planted trees, highlighting these sites as priorities for establishment and long-term survivability.
+large_mature_overall_pct = round(float(counts_pie.get("Large mature tree", 0) / total_trees * 100), 2)
+
+site_totals = counts_bar.groupby("Site")["Count"].sum().sort_values(ascending=False)
+top_site_name = code_to_name[site_totals.index[0]]
+top_site_n = int(site_totals.iloc[0])
+second_site_name = code_to_name[site_totals.index[1]]
+second_site_n = int(site_totals.iloc[1])
+third_n = int(site_totals.iloc[2])
+tied_third = [code_to_name[c] for c in site_totals[site_totals == third_n].index]
+tied_third_names = _join_names(tied_third)
+third_clause = (
+    f"{tied_third_names} has {third_n}"
+    if len(tied_third) == 1
+    else f"{tied_third_names} each have {third_n}"
+)
+
+park_codes = [s["code"] for s in registry["sites"] if s["type"] == "park"]
+park_total_n = int(trees["Site"].isin(park_codes).sum())
+park_total_pct = round(float(park_total_n / total_trees * 100), 2)
+
+large_mature_by_site = trees[trees["Type of Significant Trees"] == "Large mature tree"]["Site"].value_counts()
+top_large_mature_name = code_to_name[large_mature_by_site.idxmax()]
+top_large_mature_n = int(large_mature_by_site.max())
+
+# An instance whose form omitted "Type of Significant Tree" records no young
+# or newly planted trees at all, so the age-class sentence is replaced by an
+# explicit statement of the gap rather than emitted with empty names in it.
+young_site_names = _join_names(
+    code_to_name[c] for c in trees[trees["Type of Significant Trees"] == "Young tree"]["Site"].unique()
+)
+newly_planted_by_site = trees[
+    trees["Type of Significant Trees"] == "Newly planted tree"
+]["Site"].value_counts()
+top_newly_planted_name = (
+    code_to_name[newly_planted_by_site.idxmax()] if not newly_planted_by_site.empty else ""
+)
+age_class_sentence = (
+    f"Young trees were recorded only in {young_site_names}, with "
+    f"{top_newly_planted_name} also having the highest number of newly planted "
+    "trees, highlighting these sites as priorities for establishment and "
+    "long-term survivability."
+    if young_site_names and top_newly_planted_name
+    else "No young or newly planted trees appear in this inventory, because the "
+         "survey deliberately targeted trees of at least 20 inches in diameter. "
+         "Regeneration across the survey area is therefore outside the scope of "
+         "this report and would need a separate, differently scoped survey."
+)
+```
+
+Every inventoried tree is large and mature (`{python} large_mature_overall_pct`%), as illustrated by Figure [5A](inventoryInsights.html#tree-type-distribution-across-sites). That is a property of the survey's inclusion criteria rather than a discovery — trees were inventoried because they were at least 20 inches in diameter, or because they showed significant problems — so Figure 5A has a single slice by construction. The measurements bear it out: the median DBH is 28 in., and the 26 trees below the 20-inch threshold are there on the problem-tree criterion.
+
+As shown in Figure [5B](inventoryInsights.html#tree-type-distribution-across-sites), `{python} top_site_name` contains the highest number of significant trees (`{python} top_site_n`), followed by `{python} second_site_name` (`{python} second_site_n`), and `{python} third_clause`. Park sites account for `{python} park_total_pct`% of all inventoried trees, with the remainder along the Redd Trail network.
+
+Figure [5B](inventoryInsights.html#tree-type-distribution-across-sites) further shows that `{python} top_large_mature_name` has the greatest concentration of large mature trees (`{python} top_large_mature_n`), making it the site with the greatest number of high-value trees for ongoing monitoring and protection. `{python} age_class_sentence`
 
 ## Multi-Branch Trees Across Sites
 ```{python}
@@ -410,16 +519,12 @@ counts = (
          .reset_index(name="Count")
 )
 
-diverge_colors = {
-    "No": "#388E3C",     # forest green
-    "Yes": "#EF9A9A"
-}
 fig = px.bar(
     counts,
     x="Count",
     y="Site",
     color="Multi-branch?",
-    color_discrete_map=diverge_colors, # <-- color mapping
+    color_discrete_map=MULTI_BRANCH_COLORS,
     orientation="h",
     barmode="stack",
     category_orders={
@@ -446,45 +551,64 @@ fig.update_layout(
 fig.show()
 ```
 <br/>
-**Figure 7.** Overall number of multi-branch trees by site.
+**Figure 6.** Overall number of multi-branch trees by site.
 
 <br/>
 
 ```{python}
 #| echo: false
-multi_branch_trees = trees[trees["Multi-branch?"] == "Yes"]
-
-if multi_branch_trees.empty:
-    multi_branch_table = pd.DataFrame(
-        columns=["Site"] + tree_order
-    )
-else:
-    multi_branch_table = (
-        multi_branch_trees
-        .pivot_table(
-            index="Site",
-            columns="Type of Significant Trees",
-            values="Tree ID",
-            aggfunc="count",
-            fill_value=0
-        )
-        .reindex(columns=tree_order, fill_value=0)
-        .reset_index()
-    )
-
-multi_branch_table.columns.name = None
-multi_branch_table.to_html(index=False)
+multi = trees[trees["Multi-branch?"] == "Yes"]
+table2 = (
+    multi.groupby(["Site", "Type of Significant Trees"])
+    .size()
+    .unstack(fill_value=0)
+    .reindex(columns=TYPE_ORDER, fill_value=0)
+)
+table2 = table2[(table2.T != 0).any()]          # drop sites with no multi-branch trees
+table2 = table2.loc[:, (table2 != 0).any()]     # drop type columns that are structurally empty
+table2.rename_axis(None, axis=1).rename_axis(None)
 ```
 
 <br/>
 
 **Table 2.** Count of multi-branch trees by site and significant tree type, excluding sites with no inventoried multi-branch trees.
 
-Multi-branch trees provide greater canopy coverage, as multiple branches contribute to foliage and shade. Among the inventoried multi-branch trees, some may be codominant stems, where two or more large stems grow from the same point, forming a narrow "V"-shaped crotch. These stems can be structurally weaker as the tree matures and are most effectively managed through pruning while the trees are young ([Mitchell 2017](inventoryInsights.html#references)).
+Multi-branch trees provide greater canopy coverage, as multiple branches contribute to foliage and shade. Among the inventoried multi-branch trees, some may be codominant stems, where two or more large stems grow from the same point, forming a narrow “V”-shaped crotch. These stems can be structurally weaker as the tree matures and are most effectively managed through pruning while the trees are young ([Mitchell 2017](inventoryInsights.html#references)).
 
-As shown in Figure [7](inventoryInsights.html#multi-branch-trees-across-sites), Rittenhouse Park includes two inventoried multi-branch trees. Both are classified as large mature trees (Table [2](inventoryInsights.html#multi-branch-trees-across-sites)), indicating that structural monitoring should focus on mature-tree branch unions and any signs of included bark, decay, cracking, or weak attachment.
+```{python}
+#| echo: false
+mb_yes_n = int((trees["Multi-branch?"] == "Yes").sum())
+mb_totals = multi.groupby("Site").size().sort_values(ascending=False)
+has_mb = not mb_totals.empty
+top_mb_name = code_to_name[mb_totals.index[0]] if has_mb else ""
+top_mb_n = int(mb_totals.iloc[0]) if has_mb else 0
+top_mb_large_mature_n = (
+    int(table2.loc[mb_totals.index[0], "Large mature tree"])
+    if has_mb and "Large mature tree" in table2.columns
+    else 0
+)
 
-No young or newly planted multi-branch trees were identified in the current Rittenhouse Park inventory. As a result, the main management priority is not early structural pruning of new plantings, but periodic inspection of the two mature multi-branch trees to determine whether either has codominant stems or other structural concerns requiring arborist review.
+# Either column may be absent: structurally-empty type columns are dropped
+# from table2 above, and an instance with one collected type has none of them.
+young_or_new_cols = [c for c in ("Young tree", "Newly planted tree") if c in table2.columns]
+young_or_new_names = _join_names(
+    code_to_name[c]
+    for c in (table2[(table2[young_or_new_cols] > 0).any(axis=1)].index if young_or_new_cols else [])
+)
+# Only make the early-pruning point if there are actually young or newly
+# planted multi-branch trees to make it about.
+young_or_new_sentence = (
+    f"In addition, multi-branch young and newly planted trees were identified "
+    f"in {young_or_new_names}, where early pruning may help guide branch "
+    "development and reduce future maintenance needs."
+    if young_or_new_names
+    else "Whether any of these are young enough for formative pruning to still "
+         "be an option cannot be determined from this season's data, which did "
+         "not record tree type."
+)
+```
+
+`{python} mb_yes_n` of the `{python} total_trees` inventoried trees were recorded as multi-branch, all of them at `{python} top_mb_name`. That concentration is worth a closer look on the ground — co-dominant stems at a single site more often reflect a shared history (past topping, storm damage, or early competition) than coincidence, and `{python} top_mb_name` is also the site with the largest count of poor-condition trees.
 
 ## Orthogonal Spread Measurements
 
@@ -553,7 +677,7 @@ fig.update_layout(
 fig.show()
 ```
 <br/>
-**Figure 8.** Spread was measured in two perpendicular directions. This graph shows the first spread measurement against the second spread measurement for each site. Hover each point to see more information.
+**Figure 7.** Spread was measured in two perpendicular directions. This graph shows the first spread measurement against the second spread measurement for each site. Hover each point to see more information.
 
 A large difference between orthogonal spread measurements indicates a highly irregular, asymmetrical canopy. This suggests the tree is not growing evenly and may be crowded by neighboring trees.
 
@@ -562,14 +686,7 @@ A large difference between orthogonal spread measurements indicates a highly irr
 ```{python}
 #| echo: false
 
-#colors for conditions
-COND_COLORS = {
-    "Good": "#00CC96",  # green
-    "Fair": "#636EFA",  # blue
-    "Poor": "#EF553B",  # red
-}
-
-COND_ORDER = ["Good", "Fair", "Poor"]
+COND_ORDER = ["Good", "Fair", "Poor", "Dead", "Stump"]
 
 counts = (
     trees.groupby(["Tree Condition", "Type of Significant Trees"])
@@ -589,14 +706,14 @@ fig9 = px.bar(
         "tree Condition": "Tree Condition"
     },
     category_orders={"Tree Condition": COND_ORDER},
-    color_discrete_map=COND_COLORS
+    color_discrete_map=CONDITION_COLORS
 )
 
 fig9.show()
 ```
 <br/>
 
-**Figure 9.** Tree condition breakdown by type of significant tree. Poor condition trees are all large and mature.
+**Figure 8.** Tree condition breakdown by type of significant tree. Every tree in this inventory is large and mature by the survey's inclusion criteria, so this figure reduces to the inventory-wide condition split; Figure [9](inventoryInsights.html#tree-conditions) is the informative view.
 
 ```{python}
 #| echo: false
@@ -618,68 +735,142 @@ fig11 = px.bar(
         "Tree Condition": "Tree Condition"
     },
     category_orders={"Tree Condition": COND_ORDER},
-    color_discrete_map=COND_COLORS
+    color_discrete_map=CONDITION_COLORS
 )
 
 fig11.show()
 ```
 
-**Figure 10.** Condition of trees by site.
-
-Across all inventoried trees, the majority (81.65%) were rated in good condition, with smaller proportions classified as fair (8.86%) or poor (9.49%). 
-
-Tree condition was not evenly distributed across site locations. Notably, JH-W had the highest number of poor-condition trees (10), which stands out relative to most other locations.
-
-When toggling on only poor-condition trees in Figure [10](inventoryInsights.html#tree-conditions), trail locations (JH-A, JH-L, JH-UD, and JH-W) collectively accounted for a substantially higher number of poor-condition trees (13) compared to park locations (LEW and PHIL), which together contained only two. This finding suggests that trees along trails may be more vulnerable to stressors than those in park settings.
+**Figure 9.** Condition of trees by site.
 
 ```{python}
 #| echo: false
-
-from wordcloud import WordCloud, STOPWORDS
-import matplotlib.pyplot as plt
-
-# Use the existing processed dataframe "trees"
-
-poor_trees = trees[
-    trees["Tree Condition"].astype(str).str.lower().str.strip() == "poor"
-]
-
-text = " ".join(
-    poor_trees["Notes"]
-    .fillna("")
-    .astype(str)
-)
-
-stopwords = set(STOPWORDS)
-stopwords.update([
-    "tree",
-    "trees",
-    "park",
-    "condition",
-    "poor",
-    "good",
-    "fair",
-    "nan"
-])
-
-if text.strip():
-    wordcloud = WordCloud(
-        width=1200,
-        height=600,
-        background_color="white",
-        stopwords=stopwords,
-        colormap="viridis"
-    ).generate(text)
-
-    plt.figure(figsize=(10,5))
-    plt.imshow(wordcloud, interpolation="bilinear")
-    plt.axis("off")
-    plt.show()
-else:
-    print("No notes available for poor-condition trees.")
+condition_pct = (trees["Tree Condition"].value_counts(normalize=True) * 100).round(2)
+good_pct = float(condition_pct.get("Good", 0.0))
+fair_pct = float(condition_pct.get("Fair", 0.0))
+poor_pct = float(condition_pct.get("Poor", 0.0))
+dead_pct = float(condition_pct.get("Dead", 0.0))
+stump_pct = float(condition_pct.get("Stump", 0.0))
+dead_n = int((trees["Tree Condition"] == "Dead").sum())
+stump_n = int((trees["Tree Condition"] == "Stump").sum())
+removal_pct = round(poor_pct + dead_pct + stump_pct, 2)
 ```
 
-**Figure 11.** Word cloud showing the most commonly noted characteristics of poor-condition trees. Visual rotting is the most commonly noted characteristics of poor-condition trees.
+Across all inventoried trees, the majority (`{python} good_pct`%) were rated in good condition, with smaller proportions classified as fair (`{python} fair_pct`%) or poor (`{python} poor_pct`%). Beyond the live ratings, `{python} dead_n` standing dead trees (`{python} dead_pct`%) and `{python} stump_n` stumps (`{python} stump_pct`%) were recorded. Taken together, `{python} removal_pct`% of the inventory is in poor condition, dead, or already reduced to a stump — the share of the population most likely to generate removal or mitigation work in the next few seasons.
+
+```{python}
+#| echo: false
+poor = trees[trees["Tree Condition"] == "Poor"]
+
+top_poor_counts = poor["Site"].value_counts()
+top_poor_site = top_poor_counts.idxmax()
+top_poor_n = int(top_poor_counts.max())
+
+poor_by_site_type = poor.groupby("Site Type").size()
+trail_poor_n = int(poor_by_site_type.get("trail_section", 0))
+park_poor_n = int(poor_by_site_type.get("park", 0))
+trail_poor_sites = sorted(poor.loc[poor["Site Type"] == "trail_section", "Site"].unique())
+park_poor_sites = sorted(poor.loc[poor["Site Type"] == "park", "Site"].unique())
+trail_poor_sites_str = ", ".join(trail_poor_sites)
+park_poor_sites_str = ", ".join(park_poor_sites)
+```
+
+Tree condition was not evenly distributed across site locations. Notably, `{python} top_poor_site` had the highest number of poor-condition trees (`{python} top_poor_n`), which stands out relative to most other locations.
+
+When toggling on only poor-condition trees in Figure [9](inventoryInsights.html#tree-conditions), trail locations (`{python} trail_poor_sites_str`) collectively accounted for a substantially higher number of poor-condition trees (`{python} trail_poor_n`) compared to park locations (`{python} park_poor_sites_str`), which together contained only `{python} park_poor_n`. This finding suggests that trees along trails may be more vulnerable to stressors than those in park settings.
+
+```{python}
+#| echo: false
+#| fig-alt: "Ranked horizontal bar chart of the terms appearing most often in surveyor notes on poor-condition trees, led by rotting and mushrooms"
+import re
+from collections import Counter
+
+# Replaces the 2025 report's static word-cloud image, which was rendered from
+# Newark's own notes and cannot be regenerated for a new instance. A ranked bar
+# encodes frequency on a common baseline rather than by font area, so the
+# ordering is actually readable.
+STOPWORDS = {
+    "the", "and", "with", "that", "this", "from", "have", "has", "had", "its",
+    "was", "were", "been", "being", "are", "for", "near", "next", "side",
+    "some", "very", "more", "most", "also", "there", "they", "them", "then",
+    "tree", "trees", "around", "possible", "possibly", "maybe", "seems",
+    "needs", "could", "would", "about", "other", "another", "lower", "upper",
+    # Survey-protocol vocabulary: these describe how the entry was recorded,
+    # not the condition of the tree, and would otherwise crowd the ranking.
+    "estimate", "estimated", "estimates", "estimating", "sample", "samples",
+    "multi", "branch", "branches", "sign", "signs", "note", "notes",
+}
+
+poor_notes = poor["Notes"].dropna()
+term_counts = Counter(
+    token
+    for note in poor_notes
+    for token in re.findall(r"[a-zA-Z]+", note.lower())
+    if len(token) > 3 and token not in STOPWORDS
+)
+top_terms = pd.DataFrame(term_counts.most_common(12), columns=["Term", "Count"])
+
+fig13 = go.Figure(
+    go.Bar(
+        x=top_terms["Count"],
+        y=top_terms["Term"],
+        orientation="h",
+        marker_color="#388E3C",
+        marker_line_width=0,
+        text=top_terms["Count"],
+        textposition="outside",
+        hovertemplate="<b>%{y}</b><br>%{x} of "
+        + str(len(poor_notes))
+        + " poor-condition notes<extra></extra>",
+    )
+)
+fig13.update_layout(
+    xaxis_title="Notes containing the term",
+    yaxis_title=None,
+    yaxis=dict(autorange="reversed"),       # highest count at the top
+    xaxis=dict(gridcolor="#EEEEEE", zeroline=False),
+    plot_bgcolor="white",
+    bargap=0.35,
+    height=430,
+    margin=dict(l=110, r=60, t=30, b=50),
+)
+fig13.show()
+```
+
+**Figure 10.** Terms appearing most often in surveyor notes on the `{python} int(len(poor_notes))` poor-condition trees that carried a note. Survey-protocol words (*estimate*, *multi*, *sample*) are filtered out so the ranking reflects tree condition rather than how the entry was recorded. Visible rot and fungal fruiting bodies dominate: *mushrooms* and *rotting* lead at 10 notes each, followed by decay at the *base*, *soft* wood, *damage*, *disease*, and *holes*. These are decay indicators rather than pest or drought indicators, which points toward structural risk assessment as the appropriate follow-up.
+
+## Estimated Canopy Coverage
+
+```{python}
+#| echo: false
+#| fig-alt: "Bar chart of estimated canopy area in square feet by site"
+import math
+
+trees["Canopy Area (sq ft)"] = math.pi * (trees["Average Spread"] / 2) ** 2
+
+canopy_by_site = (
+    trees.groupby("Site")["Canopy Area (sq ft)"]
+    .sum()
+    .round(0)
+    .reset_index()
+    .sort_values("Canopy Area (sq ft)", ascending=False)
+)
+
+total_canopy_area = trees["Canopy Area (sq ft)"].sum()
+
+fig12 = px.bar(
+    canopy_by_site,
+    x="Site",
+    y="Canopy Area (sq ft)",
+    color_discrete_sequence=["#388E3C"],
+)
+fig12.update_layout(yaxis_title="Estimated Canopy Area (sq ft)")
+fig12.show()
+```
+
+**Figure 11.** Estimated canopy area by site, computed per tree as π·(average spread ÷ 2)² and summed by site.
+
+Total estimated canopy coverage across all inventoried trees is `{python} f"{total_canopy_area:,.0f}"` square feet. This is an estimate based on measured crown spread and does not account for canopy overlap between neighboring trees. It is reported as an absolute area rather than a percentage because site boundary acreage is not part of this data model (see Limitations in [Method](method.html)).
 
 ## References 
 Mitchell, Ralph E. “Codominant Stems – Potential Future Tree Failures.” UF/IFAS Extension Charlotte County, 18 May 2017, blogs.ifas.ufl.edu/charlotteco/2017/05/18/codominant-stems-potential-future-tree-failures/.

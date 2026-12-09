@@ -1,1 +1,17 @@
 /* css styles */
+
+/* Comfortable reading line-height for report body text */
+main.content {
+  line-height: 1.65;
+}
+
+/* Keep report images responsive instead of overflowing on narrow screens */
+main.content img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Slightly tighter font size for the many summary/stat tables in this report */
+.table {
+  font-size: 0.95rem;
+}

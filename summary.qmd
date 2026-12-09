@@ -3,42 +3,106 @@ title: "Executive Summary"
 format: html
 ---
 
+```{python}
+#| echo: false
+import math
+
+import pandas as pd
+import yaml
+
+import sys
+sys.path.insert(0, ".")
+from site_registry import load_registry
+
+trees = pd.read_csv("data/processedTreeData.csv")
+registry = load_registry()
+site_type_map = {s["code"]: s["type"] for s in registry["sites"]}
+trees["Site Type"] = trees["Site"].map(site_type_map)
+
+total_trees = len(trees)
+type_pct = (trees["Type of Significant Trees"].value_counts(normalize=True) * 100).round(2)
+condition_pct = (trees["Tree Condition"].value_counts(normalize=True) * 100).round(2)
+
+# .get() rather than [] : an instance whose form omitted "Type of Significant
+# Tree" has only the large-mature label, and indexing a missing one raises.
+large_mature_pct = float(type_pct.get("Large mature tree", 0.0))
+good_condition_pct = float(condition_pct.get("Good", 0.0))
+poor_pct = float(condition_pct.get("Poor", 0.0))
+dead_n = int((trees["Tree Condition"] == "Dead").sum())
+stump_n = int((trees["Tree Condition"] == "Stump").sum())
+poor_n = int((trees["Tree Condition"] == "Poor").sum())
+attention_n = poor_n + dead_n + stump_n
+attention_pct = round(attention_n / total_trees * 100, 2)
+
+poor = trees[trees["Tree Condition"] == "Poor"]
+top_poor_site = poor["Site"].value_counts().idxmax()
+top_poor_n = int(poor["Site"].value_counts().max())
+trail_poor_n = int((poor["Site Type"] == "trail_section").sum())
+park_poor_n = int((poor["Site Type"] == "park").sum())
+
+median_dbh = float(trees["DBH"].median())
+median_height = float(trees["Tree Height"].median())
+largest = trees.loc[trees["DBH"].idxmax()]
+
+trees["Canopy Area (sq ft)"] = math.pi * (trees["Average Spread"] / 2) ** 2
+total_canopy = float(trees["Canopy Area (sq ft)"].sum())
+
+site_totals = trees["Site"].value_counts()
+top_site, top_site_n = site_totals.index[0], int(site_totals.iloc[0])
+```
+
 ## Key Findings
 
-The 2025 inventory of the James F. Hall Trail and associated parks reveals a predominantly healthy, mature urban forest, though specific zones require immediate attention.
+<!-- ANALYST: rewrite for new instance -->
+
+The 2026 inventory of Rittenhouse Park and the Redd Trail network documents `{python} total_trees` significant trees — those at least 20 inches in diameter within 15 feet of the trail, plus any tree showing significant problems. The population is uniformly large and established, and most of it is healthy, but roughly one tree in four is already in poor condition, dead, or reduced to a stump, and that burden is concentrated along the trails rather than in the park.
 
 ::: {.callout-important}
 ### Critical Insight
-**JH-W (Trail Section)** represents the highest priority for risk management due to the concentration of poor-condition trees, while **Kells Park** requires long-term structural monitoring due to the size and multi-branch nature of its population.
+**`{python} top_poor_site`** is the clear priority for risk management: it holds `{python} top_poor_n` of the `{python} poor_n` poor-condition trees in the inventory — more than twice any other site — and is also the only site where multi-branch structure was recorded. Trail-side sites collectively carry `{python} trail_poor_n` poor-condition trees against `{python} park_poor_n` in the park.
 :::
 
 ### 1. Tree Demographics
-* **Maturity:** The population is heavily skewed toward large mature trees (**72.15%**), providing significant canopy cover but requiring risk management for aging wood.
-* **Regeneration:** Recent planting efforts are evident, with **22.8%** of the inventory consisting of newly planted trees, primarily clustered in **JH-P**.
+* **Maturity:** Every tree is large and mature (**`{python} large_mature_pct`%**) — a consequence of the inclusion criteria, which targeted trees of at least 20 inches in diameter within 15 feet of the trail. Median DBH is **`{python} median_dbh` in.** and median height **`{python} median_height` ft**.
+* **Largest tree:** `{python} largest["Tree ID"]` at site `{python} largest["Site"]`, **`{python} int(largest["DBH"])` in. DBH** and `{python} int(largest["Tree Height"])` ft tall — recorded in `{python} largest["Tree Condition"].lower()` condition.
+* **Distribution:** `{python} top_site` is the densest site (`{python} top_site_n` trees); park sites hold `{python} int((trees["Site Type"] == "park").sum())` of the `{python} total_trees` total.
+* **Canopy:** Estimated total canopy coverage is **`{python} f"{total_canopy:,.0f}"` sq ft**, before accounting for overlap between neighboring crowns.
 
 ### 2. Health & Condition
-* **Overall Health:** The majority of the trees is in **Good Condition (81.6%)**.
-* **Vulnerability:** Trail-side trees show higher rates of decline compared to park trees.
-* **Pathology:** The primary indicators of decline are visible rot and structural damage, rather than pest infestation, though some mushrooms are present.
+* **Overall Health:** The majority of trees are in **Good Condition (`{python} good_condition_pct`%)**.
+* **Removal/mitigation backlog:** **`{python} attention_n` trees (`{python} attention_pct`%)** are poor-condition, standing dead (`{python} dead_n`), or stumps (`{python} stump_n`).
+* **Vulnerability:** Trail-side trees show markedly higher rates of decline than park trees.
+* **Pathology:** The dominant indicators in surveyor notes are visible rot and fungal fruiting bodies — *rotting*, *mushrooms*, *soft*, *holes*, *fungal* — rather than pest infestation or drought stress. That pattern points to structural failure risk rather than a treatable health problem.
 
 ---
 
 ## Maintenance Recommendations
 
+<!-- ANALYST: rewrite for new instance -->
+
 Based on the inventory data, the following maintenance actions are recommended:
 
 | Priority | Location | Issue | Recommended Action |
 | :--- | :--- | :--- | :--- |
-| **High** | **JH-W** | Concentration of "Poor" condition trees | Conduct individual risk assessments (Level 2) to determine removal or mitigation needs. |
-| **Medium** | **Kell Park** | High volume of large, multi-branch trees | Schedule structural pruning to reduce failure risk over park amenities. |
-| **Low** | **JH-P** | High density of newly planted trees | Ensure watering schedule and check stakes/ties for girdling risk in 12-24 months. |
+| **High** | **`{python} top_poor_site`** | `{python} top_poor_n` poor-condition trees, the heaviest concentration in the inventory, plus the only recorded multi-branch trees | Conduct individual (Level 2) risk assessments to determine removal or mitigation needs. |
+| **High** | **Inventory-wide** | `{python} dead_n` standing dead trees | Inspect for target proximity — trail, bench, or parking — and schedule removal where a failure would strike a target. |
+| **Medium** | **Trail sites** | `{python} trail_poor_n` of `{python} poor_n` poor-condition trees are trail-side, and decay indicators dominate the notes | Prioritize trail-side inspection over park inspection in the next cycle; investigate whether trail maintenance practices (paving, de-icing, mowing damage) are contributing. |
+| **Medium** | **`{python} stump_n` stump records** | Stumps occupy planting space and are recorded as inventory entries | Decide grind-or-retain per stump, and treat cleared positions as replanting candidates. |
+| **High** | **RC** | Suspected Beech Leaf Disease reported by an arborist, corroborated by foliage-symptom notes | Confirm the diagnosis, identify the beech component, and report to the Delaware Forest Service. |
+| **Medium** | **LR** | Fungal infections reported in the field but absent from the per-tree records, which show the site as healthy | Walk the site and resolve the discrepancy before the next cycle. |
+| **Medium** | **Redd Trail infrastructure** | Two rotting bridges, two overgrown trails, missing signage, and mushroom growth in the swing playground | See the maintenance and mapping tables in [Observations](observations.html#recommendations-for-parks-recreation). |
 
 ---
 
 ## Future Directions
 
+<!-- ANALYST: rewrite for new instance -->
+
+### ArborTrack
+This inventory directly produced **[ArborTrack](https://apps.apple.com/us/app/arbortrack/id6789721995)**, an iOS field app now available on the App Store. It uses the device's LiDAR sensor to measure DBH by pointing at the trunk, and captures tree height and canopy spread through a guided line walk — replacing the diameter tape, tangent height gauge, and measuring wheel used this season. It supports team sharing and exports in the format this report's pipeline already reads, so the next cycle can adopt it without changing anything downstream. See [Method](method.html#arbortrack-a-purpose-built-replacement-for-epiccollect5).
+
 ### Technological Integration
-We propose developing a **computer vision–based workflow** to assist in future tree screenings. By training models on images of visible rot and structural defects collected during this inventory, we can:
+We propose developing a **computer vision–based workflow** to assist in future tree screenings. Given that decay indicators dominate this inventory's poor-condition notes, training models on the photographs of visible rot and structural defects collected during this survey — 387 of 388 entries carry one — would let us:
 
 1.  Automate preliminary condition assessments.
 2.  Reduce field workload for certified arborists.
@@ -46,4 +110,5 @@ We propose developing a **computer vision–based workflow** to assist in future
 
 ### Recommended Long-Term Monitoring
 * **Cycle:** Repeat this inventory every 3-5 years to track growth rates and condition changes.
+* **Re-measure the backlog sooner:** The `{python} attention_n` poor/dead/stump trees warrant a shorter revisit interval than the healthy population.
 * **GIS Integration:** Integrate these findings into the Newark city GIS layer to coordinate trail maintenance (paving/salting) with root zone protection.

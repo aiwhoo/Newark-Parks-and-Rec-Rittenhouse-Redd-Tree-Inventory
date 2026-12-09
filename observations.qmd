@@ -1,0 +1,249 @@
+---
+title: "Observations"
+---
+
+```{python}
+#| echo: false
+import numpy as np
+import pandas as pd
+import plotly.graph_objects as go
+
+import sys
+sys.path.insert(0, ".")
+from site_registry import load_registry
+
+trees = pd.read_csv("data/processedTreeData.csv")
+registry = load_registry()
+site_type_map = {s["code"]: s["type"] for s in registry["sites"]}
+trees["Site Type"] = trees["Site"].map(site_type_map)
+
+total_trees = len(trees)
+notes = trees["Notes"].fillna("").str.lower()
+
+# --- condition rollups -----------------------------------------------------
+poor_n = int((trees["Tree Condition"] == "Poor").sum())
+dead_n = int((trees["Tree Condition"] == "Dead").sum())
+stump_n = int((trees["Tree Condition"] == "Stump").sum())
+attention_n = poor_n + dead_n + stump_n
+attention_pct = round(attention_n / total_trees * 100, 1)
+gone_n = dead_n + stump_n
+gone_pct = round(gone_n / total_trees * 100, 1)
+
+# --- decline rate by site --------------------------------------------------
+by_site = pd.crosstab(trees["Site"], trees["Tree Condition"])
+for col in ["Good", "Fair", "Poor", "Dead", "Stump"]:
+    if col not in by_site:
+        by_site[col] = 0
+by_site["n"] = by_site[["Good", "Fair", "Poor", "Dead", "Stump"]].sum(axis=1)
+by_site["decline_pct"] = (
+    (by_site["Poor"] + by_site["Dead"] + by_site["Stump"]) / by_site["n"] * 100
+).round(1)
+by_site = by_site.sort_values("decline_pct", ascending=False)
+
+worst = by_site.head(3)
+worst_names = ", ".join(worst.index)
+worst_n = int(worst["n"].sum())
+worst_decline = round(
+    float((worst["Poor"] + worst["Dead"] + worst["Stump"]).sum() / worst["n"].sum() * 100), 1
+)
+
+ra_n = int(by_site.loc["RA", "n"])
+ra_good = int(by_site.loc["RA", "Good"])
+lr_n = int(by_site.loc["LR", "n"])
+lr_decline = float(by_site.loc["LR", "decline_pct"])
+lr_poor = int(by_site.loc["LR", "Poor"])
+
+# --- decline rate by diameter class ---------------------------------------
+# Bins are right-closed, so the first class includes exactly 20 in.
+trees["DBH class"] = pd.cut(
+    trees["DBH"], [-1, 20, 30, 40, 200],
+    labels=["20 in and under", "21-30 in", "31-40 in", "over 40 in"],
+)
+by_dbh = pd.crosstab(trees["DBH class"], trees["Tree Condition"], normalize="index") * 100
+dbh_small = round(float(by_dbh.loc["21-30 in", "Poor"]), 1)
+dbh_large = round(float(by_dbh.loc["over 40 in", "Poor"]), 1)
+
+# --- note themes -----------------------------------------------------------
+def theme(pattern):
+    hit = notes.str.contains(pattern)
+    return int(hit.sum()), int((trees[hit]["Tree Condition"] == "Poor").sum())
+
+rot_n, rot_poor = theme(r"rot|decay|hollow|soft|punk")
+fungal_n, fungal_poor = theme(r"mushroom|fungal|fungi|conk")
+lean_n, lean_poor = theme(r"lean|tilt|slant|unstable|uplift")
+ivy_n, ivy_poor = theme(r"ivy|vine")
+ivy_rc = int(trees[notes.str.contains(r"ivy|vine")]["Site"].eq("RC").sum())
+
+rc_foliage_n = int(
+    (trees["Site"].eq("RC") & notes.str.contains(r"leaf|leaves|canopy tip")).sum()
+)
+```
+
+::: {.callout-note}
+## About this section
+This section combines two things: patterns visible in the inventory data, and observations the survey team made in the field that the per-tree records do not capture. Field observations are labelled as such. Neither is a substitute for an ISA Level 2 (basic) or Level 3 (advanced) assessment by a certified arborist, and nothing here constitutes a formal tree risk rating -- a risk rating also requires target and occupancy information that this inventory does not collect.
+:::
+
+# Tree condition
+
+## 1. The dominant failure mode here is basal and root decay, not branch failure
+
+Of the `{python} total_trees` trees inventoried, `{python} rot_n` carry a note describing rot, decay, hollowing, or soft wood, and `{python} rot_poor` of those are rated Poor. A further `{python} fungal_n` note mushrooms, conks, or fungal infection --- `{python} fungal_poor` of them Poor. Reading the notes themselves, the overwhelming majority of these observations are located at the **base** of the tree or on the root collar, not in the crown.
+
+This matters more than the raw count suggests. Crown deadwood and branch defects are pruning problems. Fungal fruiting bodies at the root collar on a mature tree generally indicate decay in the structural root plate or butt, and the failure mode associated with them is whole-tree failure --- the tree comes over at the base, usually in a saturated-soil wind event, often with little warning. These are the trees that should be assessed first, and a small number of them likely warrant resistance drilling or sonic tomography rather than visual assessment alone.
+
+`{python} lean_n` entries separately note leaning, slanting, uplift, or instability. Lean on a tree that also shows basal decay is a materially different finding than lean alone.
+
+## 2. Three small sites are in categorically worse condition, and soft ground connects them
+
+```{python}
+#| echo: false
+#| fig-alt: "Horizontal bar chart of the share of trees in poor, dead or stump condition at each site, with RA, JR and LI far above the rest"
+fig = go.Figure(
+    go.Bar(
+        x=by_site["decline_pct"],
+        y=by_site.index,
+        orientation="h",
+        marker_color=["#EF5350" if v >= 50 else "#FFA726" if v >= 30 else "#388E3C"
+                      for v in by_site["decline_pct"]],
+        marker_line_width=0,
+        text=[f"{v}%  (n={n})" for v, n in zip(by_site["decline_pct"], by_site["n"])],
+        textposition="outside",
+        hovertemplate="<b>%{y}</b><br>%{x:.1f}% poor, dead or stump<extra></extra>",
+    )
+)
+fig.update_layout(
+    xaxis_title="Share of site in poor, dead or stump condition (%)",
+    yaxis=dict(autorange="reversed"),
+    xaxis=dict(gridcolor="#EEEEEE", zeroline=False, range=[0, 85]),
+    plot_bgcolor="white",
+    bargap=0.3,
+    height=480,
+    margin=dict(l=70, r=40, t=30, b=55),
+)
+fig.show()
+```
+
+**Figure 12.** Share of each site's trees rated poor, dead, or stump. Red marks sites at or above 50%, amber 30-50%. Site totals are small at the top of this chart --- treat the ordering as a pointer, not a precise ranking.
+
+`{python} worst_names` together hold only `{python} worst_n` trees, but `{python} worst_decline`% of them are in poor condition, dead, or already a stump --- against `{python} attention_pct`% inventory-wide. **RA is the sharpest signal in the dataset: `{python} ra_n` trees, `{python} ra_good` of them rated Good.** It also contains the two largest trees in the inventory (77 in. and 60 in. DBH), both rated Poor.
+
+The surveyor notes at these three sites repeatedly describe ground conditions rather than tree conditions --- *"very soft ground"*, *"softer ground"*, *"roots are rotted sallow ground slanting tree"*, *"water in it, holes"*, *"signs of uplifting with soft ground"*. That is a coherent picture: saturated or poorly drained soil, compromised root anchorage, and root-plate decay following from it. If these sites sit on low ground near the creek or in a drainage path, the trees are not failing independently --- they share a cause, and treating them as `{python} worst_n` separate tree problems will miss it.
+
+## 3. Decline scales with diameter --- this is an over-mature cohort
+
+```{python}
+#| echo: false
+summary_dbh = (
+    pd.crosstab(trees["DBH class"], trees["Tree Condition"])
+    .reindex(columns=["Good", "Fair", "Poor", "Dead", "Stump"], fill_value=0)
+)
+summary_dbh["Trees"] = summary_dbh.sum(axis=1)
+summary_dbh["Poor %"] = (summary_dbh["Poor"] / summary_dbh["Trees"] * 100).round(1)
+summary_dbh[["Trees", "Good", "Fair", "Poor", "Dead", "Stump", "Poor %"]]
+```
+
+**Table 6.** Condition by diameter class.
+
+The share rated Poor climbs steadily with diameter --- `{python} dbh_small`% in the 21-30 in. class against `{python} dbh_large`% in the over-40-inch class. This is the expected signature of a maturing even-aged stand, and it has a planning consequence: the inventory's most valuable trees, in canopy and in ecosystem terms, are also the ones generating the risk. The management question is not whether to remove large trees but which large trees can be retained with mitigation.
+
+## 4. LR: fungal infection and inosculation
+
+::: {.callout-note appearance="simple"}
+**Field observation.** The survey team noted a significant number of trees at **LR** with fungal infections, and separately a significant number of trees showing **inosculation** --- two trees of different species fused together at the trunk or branch.
+:::
+
+Neither pattern is well captured in the per-tree records for LR, and that gap is itself worth noting. In the data, LR looks like one of the healthier sites: `{python} lr_n` trees, `{python} lr_poor` rated Poor, a `{python} lr_decline`% decline rate. Only one note at the site records a fused stem (*"Merged Birch and oak tree"*). The field observation and the per-tree data therefore disagree, and the field observation should be treated as the more reliable of the two until LR is re-walked.
+
+The two findings carry different weight. **The fungal infections at LR should be investigated** --- the site's apparent health in the data may be masking early decay that was not recorded tree by tree, and a site-level walk-through is far cheaper than re-inventorying. **Inosculation is not in itself a defect.** Fused stems of different species are uncommon enough to be of interest and are often structurally sound; the concern arises only where the union includes trapped bark, which will split as the stems load up. These are worth documenting individually at the next visit rather than being treated as a hazard class.
+
+## 5. Suspected Beech Leaf Disease at RC
+
+::: {.callout-important appearance="simple"}
+**Field observation.** An arborist observed **Beech Leaf Disease** at **RC**.
+:::
+
+The inventory data is consistent with this: `{python} rc_foliage_n` entries at RC record foliage symptoms rather than structural ones --- *"Possible leaf disease?"*, *"spotting on leaveS"*, *"Leaves are spotting, some damage to trunk"*, and *"Leaves are missing on Canopy tips indicating vascular health issues"*. Beech Leaf Disease is associated with a foliar nematode, it has been spreading through the mid-Atlantic, and it kills beech over a span of years rather than decades. Beech is present in the survey area, and RC is already the site with the largest count of poor-condition trees.
+
+This should be reported to the Delaware Forest Service, which tracks the disease's spread, and the beech component at RC should be identified and monitored. There is no established cure; management is a matter of monitoring, retaining what stays sound, and planning for replacement.
+
+## 6. Ivy load is concentrated at one site
+
+`{python} ivy_n` entries note ivy or vines, `{python} ivy_rc` of them at **RC**. Ivy is a compounding problem rather than a primary one: it conceals the trunk from inspection (so defects go unrecorded), adds evergreen sail area and ice load to trees that are already structurally compromised, and competes at the root zone. Severing vines at the base is among the cheapest interventions available and immediately improves the quality of the next inspection.
+
+## 7. Already past saving: `{python} gone_n` entries
+
+`{python} dead_n` standing dead trees and `{python} stump_n` stumps make up `{python} gone_pct`% of the inventory, spread fairly evenly across sites rather than clustered. Standing dead trees are a retention decision, not automatically a removal decision --- a dead stem away from any target is valuable wildlife habitat --- but each one needs a target assessment, because a dead tree over a trail is a different object than a dead tree in a thicket.
+
+# Field observations: Redd Trail
+
+The following were recorded by the survey team while inventorying. They concern the condition of the park and trail infrastructure rather than the trees, and are not derived from the tree data.
+
+## General maintenance
+
+- **The bridge in RC has dry rot and multiple holes in the walking surface.** It should be repaired for the safety of hikers.
+- **The bridge leading from LS to S is a piece of rotting wood** and should be replaced or repaired.
+- **There is no signage on either side of the trail connecting the park to the bottom of the reservoir.** A sign should be added at both ends.
+- **The playground with the swings has a heavy growth of mushrooms.** The cause should be identified; rotting mulch is the likely source and should be replaced.
+
+## Overgrown trails
+
+- **RB to the neighborhood** --- an overgrown trail that still carries signage at both ends, shown on the map as *Overgrown Trail with signage*. Either clear the trail or remove the signs at RB and at the neighborhood end.
+- **RB to RA** --- a second overgrown trail, with no signage, shown on the map as *Overgrown Trail without signage*. A tree appears to have fallen across it, after which the trail grew over. Add a sign and clear the trail.
+- **If these trails are not restored, they should be removed from the trail map** rather than left as routes that no longer exist on the ground.
+
+## General notes
+
+- **Off-leash dogs.** Many people were seen walking dogs off-leash, and at least five dog fights broke out during the inventory, despite clear signage requiring dogs to be leashed in the park. The signage exists; enforcement or a different intervention is what is missing.
+- **Outdated trail maps.** Both Google Maps and Apple Maps show an out-of-date picture of the Redd Trail. This is a public-facing problem --- visitors are routed onto trails that are overgrown or that no longer follow the mapped alignment. The City should submit corrections to both providers. Google Maps needs substantial remapping regardless; Apple Maps needs it if the overgrown trails above are not restored.
+
+# Field observations: Rittenhouse Park
+
+No park or trail maintenance issues were raised at Rittenhouse Park. The only recommendation for the site is that **an arborist review the poor-condition trees** recorded there.
+
+# Recommendations for Parks & Recreation
+
+## Immediate --- tree work this season
+
+| # | Action | Why |
+|---|---|---|
+| 1 | **Level 2 assessment of the `{python} worst_names` cluster (`{python} worst_n` trees)** | Highest decline concentration in the inventory, large stems, and notes pointing to saturated soil and root-plate failure. Start with the 77 in. and 60 in. stems at RA. |
+| 2 | **Arborist review of the poor-condition trees at Rittenhouse Park (RH-P)** | The survey team's only request for the park. |
+| 3 | **Target assessment of all `{python} dead_n` standing dead trees** | Remove where a failure would strike a trail, bench, or parking area; retain as habitat where it would not. A half-day exercise with the existing GPS points. |
+| 4 | **Basal inspection of every tree noted with fungal fruiting bodies (`{python} fungal_n` trees)** | Root-collar conks on mature stems indicate whole-tree failure potential, not a pruning need. A subset will justify decay-detection instrumentation. |
+| 5 | **Investigate the fungal infections reported at LR** | Reported in the field but not reflected in LR's per-tree records, which currently show the site as healthy. Resolve the discrepancy before the next cycle. |
+| 6 | **Confirm Beech Leaf Disease at RC and report it to the Delaware Forest Service** | Identify the beech component at RC and begin monitoring. No cure exists, so early identification drives the replacement plan. |
+
+## Park and trail maintenance --- Redd Trail
+
+| # | Action | Why |
+|---|---|---|
+| 7 | **Repair the RC bridge** | Dry rot and multiple holes in the walking surface. A direct hiker-safety hazard. |
+| 8 | **Replace or repair the LS-to-S bridge** | Currently a piece of rotting wood. |
+| 9 | **Add signage at both ends of the park-to-reservoir connector** | Unsigned on both sides today. |
+| 10 | **Identify the cause of the mushroom growth at the swing playground and replace the mulch** | Heavy fungal growth in a children's play surface; rotting mulch is the likely cause and is cheap to replace. |
+| 11 | **Clear the RB-to-neighborhood trail, or remove its signage at both ends** | Signed but impassable --- the worst of both options for a visitor. |
+| 12 | **Clear the RB-to-RA trail and sign it, starting with the fallen tree across it** | Unsigned and overgrown; the fallen tree is the root cause. |
+| 13 | **Enforce the existing on-leash requirement** | At least five dog fights during the inventory period. The signage is already in place. |
+
+## Mapping
+
+| # | Action | Why |
+|---|---|---|
+| 14 | **Submit trail corrections to Google Maps and Apple Maps** | Both carry an outdated Redd Trail alignment, routing visitors onto trails that are overgrown or gone. |
+| 15 | **Re-map any trail that is not restored** | If the two overgrown trails stay overgrown, remove them from the official and third-party maps rather than leaving them mapped. |
+
+## Longer term
+
+| # | Action | Why |
+|---|---|---|
+| 16 | **Investigate drainage at RA, JR, and LI** | If soft ground is the common cause, a drainage or soil-decompaction intervention addresses an entire cluster rather than individual trees. Worth a site visit with someone who knows the stormwater layout. |
+| 17 | **Sever ivy and vines at the base, starting at RC** | Improves inspection quality and removes ice and wind load from already-compromised stems. Low skill, high return. |
+| 18 | **Establish a replacement planting program** | The over-mature profile and the `{python} attention_n` trees already in decline mean canopy replacement cannot wait for the next inventory. |
+| 19 | **Shorten the re-inventory interval for the `{python} attention_n` poor / dead / stump trees** | Annual or biennial for that subset, 3-5 years for the healthy population, rather than one interval for everything. |
+| 20 | **Integrate with the city GIS and stormwater layers** | Lets trail resurfacing, de-icing, and drainage work be planned against root zones instead of around them. |
+
+::: {.callout-important}
+## If only one thing happens
+Walk the `{python} worst_n` trees at `{python} worst_names` with a certified arborist, and confirm the Beech Leaf Disease observation at RC while on site. That addresses the highest-risk cluster and the one finding with the potential to change the species composition of the whole trail.
+:::

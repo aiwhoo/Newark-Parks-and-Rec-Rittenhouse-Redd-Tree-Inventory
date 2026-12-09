@@ -2,27 +2,53 @@
 title: "Method"
 ---
 
+```{python}
+#| echo: false
+import yaml
+
+with open("data/processing_stats.yml") as f:
+    stats = yaml.safe_load(f)
+```
+
 ## Data Collection Tools and Procedure
 
-Data for the 2025 Significant Tree Inventory project were collected using the **EpicCollect5** mobile app. Field surveyors recorded the following information for each tree during inventory:
+Data for the 2026 Rittenhouse Park and Redd Trail Significant Tree Inventory were collected using the **EpicCollect5** mobile app. Field surveyors recorded the following information for each tree during inventory:
 
 - **Surveyor Name:** Individual(s) who collected the data.  
-- **Location:** GPS coordinates (latitude and longitude) for mapping and spatial analysis (Figure 2A; Figure [4](inventoryInsights.html#tree-density)).  
-- **Site Name & Tree ID:** Unique identifiers assigned to each tree to enable tracking across sites (Figure 2B).  
-- **Diameter at Breast Height (DBH):** Measured 4 ft 4 in above ground using a diameter tape. Circumference was recorded in inches (Figure 2C).  
-- **Tree Height:** Measured using a tangent height gauge and measuring wheel (Figure 2D).  
-- **Two-Point Crown Spread:** Two perpendicular measurements across the widest points of the canopy, recorded with a measuring wheel (Figure 2E).  
-- **Condition:** Visual rating of tree health as **Good**, **Fair**, or **Poor** (Figure 2F; Table 1).  
-- **Photo Documentation:** A photograph of each tree was taken for verification and record-keeping (Figure 2G).  
-- **Notes:** Additional observations and any unusual features were recorded as needed (Figure 2H).
+- **Location:** GPS coordinates (latitude and longitude) for mapping and spatial analysis (Figure 1A; Figure [3](inventoryInsights.html#tree-density)).  
+- **Site Name & Tree ID:** Unique identifiers assigned to each tree to enable tracking across sites (Figure 1B).  
+- **Diameter at Breast Height (DBH):** Measured 4 ft 6 in above ground (standard forestry breast height) using a diameter tape, which wraps around the trunk and converts the circumference reading directly into a diameter value recorded in inches (Figure 1C).
+- **Tree Height:** Measured using a tangent height gauge and measuring wheel (Figure 1D).
+- **Two-Point Crown Spread:** Two perpendicular measurements across the widest points of the canopy, recorded with a measuring wheel (Figure 1E).
+- **Condition:** Visual rating of tree health as **Good**, **Fair**, or **Poor** (Figure 1F; Table 1).
+- **Photo Documentation:** A photograph of each tree was taken for verification and record-keeping (Figure 1G).
+- **Notes:** Additional observations and any unusual features were recorded as needed (Figure 1H).
+- **Type of Significant Tree:** Large mature tree, Young tree, or Newly planted tree, selected directly in the field.
+- **Multi-branch?:** Whether the tree has co-dominant stems, selected directly in the field.
+- **Estimated?:** Whether any measurement on this entry was estimated rather than directly taken (e.g. due to site access constraints).
 
 <div style="text-align: center;">
-  <img src="/assets/EpicCollect5.png" width="600">
+  <img src="/assets/EpicCollect5.png" width="600" alt="Screenshots of the EpicCollect5 mobile app showing the tree survey questions">
 </div>
 
-**Figure 2.** Screenshots of EpicCollect5 survey questions.
+**Figure 1.** Screenshots of EpicCollect5 survey questions.
 
---- 
+---
+
+## ArborTrack: a purpose-built replacement for EpicCollect5
+
+This inventory was collected with EpicCollect5, a general-purpose field data app. Several of the data-quality problems visible in this season's results trace back to the limits of that toolchain rather than to the surveyors — height read off a tangent gauge on sloping ground, crown spread paced out with a measuring wheel through underbrush, and the `{python} stats['rows_flagged_estimated']` entries where a measurement had to be estimated because the tree could not be safely approached.
+
+**[ArborTrack](https://apps.apple.com/us/app/arbortrack/id6789721995)** was built as a direct result of this effort and is now available on the App Store. It is designed around the same survey workflow but replaces the manual measurement steps with the LiDAR sensor on the device:
+
+- **DBH by pointing.** Point the device at the trunk at breast height and the diameter is measured directly, in place of a diameter tape wrapped around the stem.
+- **Line walk for height and canopy.** Walking a line captures tree height and crown spread without a tangent gauge or a measuring wheel, which removes the slope and sighting errors that affect tangent-gauge readings.
+- **Team sharing.** Surveys and results can be shared across a crew, the same way an EpicCollect5 project is.
+- **Drop-in compatible.** ArborTrack exports in the same format this report's data pipeline already reads, so a future season can switch tools without any change to the processing or reporting steps.
+
+For the next inventory cycle, ArborTrack would address the measurement-accuracy limitations noted below directly, and would reduce the time cost of the field work that produced them.
+
+---
 
 ## Measurement of Multi-branch Trees
 
@@ -50,8 +76,10 @@ Tree condition was assessed visually using the following criteria:
 | **Good**  | Healthy appearance with no major damage; branches generally upright. |
 | **Fair**  | Minor damage present (e.g., small holes, minor bark issues, leaking sap, or competing vegetation). |
 | **Poor**  | Significant damage or decay, including fungal growth, hollowed trunk or branches, or noticeable leaning. |
+| **Dead**  | No remaining live tissue, but the tree is still standing. |
+| **Stump** | Only the cut or broken base remains. |
 
-**Table 1.** Visual indicators used to assess tree condition.
+**Table 1.** Visual indicators used to assess tree condition. *Dead* and *Stump* were added to the condition dropdown for the 2026 season; earlier inventories recorded only Good/Fair/Poor.
 
 <br/>
 
@@ -61,7 +89,7 @@ Field surveyors received standardized training on data collection procedures pri
 
 - Proper use of the EpicCollect5 app and consistent entry of metadata.
 - Correct measurement techniques for DBH, height, and crown spread.
-- Standardized criteria for condition ratings (Good, Fair, Poor).
+- Standardized criteria for condition ratings (Good, Fair, Poor, Dead, Stump).
 - Practice measurements conducted on sample trees to calibrate methods and reduce inter-rater variability.
 
 Each surveyor was provided with a standard equipment kit, which included:
@@ -77,14 +105,30 @@ To ensure data quality, the following checks were implemented:
 
 - Periodic spot checks of tree measurements and photos.
 - Verification of GPS accuracy by comparing recorded coordinates to known site landmarks.
-- Removal of duplicate entries and correction of obvious data entry errors during data cleaning.
+- `{python} stats['duplicate_rows_removed']` duplicate entries were found and removed during data cleaning (out of `{python} stats['total_raw_rows']` raw records), along with correction of obvious data entry errors.
 
 
 ---
 
 ## Field Conditions
 
-Data collection was conducted in December. During this period, snow was present on the ground at times, and trees had no leaves. These conditions may have influenced visibility and measurement accuracy, particularly for canopy spread and tree condition observations.
+Data collection ran from July through November 2026, with the bulk of entries recorded in July (117) and August (194). Surveying was therefore done almost entirely in leaf-on conditions, which aids canopy observations but can obscure structural defects in the upper crown. The small number of November entries were collected after leaf drop.
+
+---
+
+## Reconciling the 2026 Form with the Standard Field Set
+
+The EpicCollect5 project used for the 2026 Rittenhouse/Redd season predates the program's frozen form definition, so its export does not line up field-for-field with the standard set described above. The differences are recorded here rather than smoothed over, because several of them limit what the figures in this report can claim:
+
+| Standard field | 2026 form | How this report handles it |
+|---|---|---|
+| Type of Significant Tree | **Not asked** | Not needed here: the inventory's inclusion criteria (≥ 20 in. DBH within 15 ft of the trail) mean every entry is a large mature tree by definition, so the field is set to that value throughout. Figures 5, 6 and 9 and Tables 3–5 are consequently single-category. |
+| Multi-branch? | Asked, recorded on 71 of 388 entries (5 Yes, 66 No) | Surveyors recorded this field when a tree was multi-branch or had been explicitly checked and was not. Per the survey team, a blank means the tree is **not** multi-branch, so blanks resolve to "No". |
+| Estimated? (Yes/No) | Replaced by **Estimates**, a multi-select naming *which* measurement was estimated (Spread Sample 1, Spread Sample 2, Tree Height) | Any selection is treated as Estimated = Yes (58 of 388 entries). The specific fields are preserved in the processed data as `Estimated Fields`. |
+| Park Location | Two columns: the original coarse codes (RH-P, RD-1…RD-5, RD-S, WRP-LE, WRP-LW) and a re-coded finer set | The finer re-coded column is authoritative and is what `Site` reports throughout. |
+| Tree ID | Two columns: a bare sequence number and a composite `SITE-NNN-YEAR` | The composite ID is used. |
+
+One further data-quality note: a single entry (`LW-035-2026`, recorded as Dead) has a DBH of 0 in. and is retained as recorded.
 
 ---
 
@@ -95,9 +139,11 @@ Although the inventory followed standardized procedures, several limitations may
 - **Measurement error:** Height and spread measurements may vary due to instrument limitations, uneven terrain, and observer judgment.
 - **GPS accuracy:** GPS readings can be affected by canopy cover, weather conditions, and nearby structures, which may introduce spatial error.
 - **Subjective condition ratings:** Visual assessment of tree condition is inherently subjective and may vary between surveyors.
-- **Seasonal constraints:** Conducting the study in December (with snow cover and no leaves) may have reduced the ability to observe certain tree features, such as canopy density and foliage-related stress indicators.
+- **Seasonal constraints:** Most of the survey was conducted in leaf-on conditions (July–August), which can hide structural defects in the upper crown; the few late-season entries were collected after leaf drop, so observation conditions were not uniform across the inventory.
+- **Uneven survey effort:** 288 of 388 entries were recorded by a single surveyor, 92 by surveyors logged only as "Other", and 8 by a third surveyor. Inter-rater variability therefore cannot be estimated from this data.
 - **Incomplete coverage:** Not all trees in each site may have been recorded, especially in dense or inaccessible areas.
 - **Inaccessible areas:** Some inventoried trees were difficult to access safely (e.g., due to fences, thorns, dense vegetation, or wet/soft ground), which may have reduced measurement precision and required occasional estimation. 
-- **Temporal factors:** Tree condition may change over time; the inventory represents conditions only at the time of measurement. 
+- **Temporal factors:** Tree condition may change over time; the inventory represents conditions only at the time of measurement.
+- **No percent canopy cover:** Estimated canopy coverage (see [Estimated Canopy Coverage](inventoryInsights.html#estimated-canopy-coverage)) is reported as an absolute area, not a percentage, because site boundary acreage per park or trail section is not part of this data model.
 
 These limitations should be considered when interpreting patterns in tree health, density, and distribution.
