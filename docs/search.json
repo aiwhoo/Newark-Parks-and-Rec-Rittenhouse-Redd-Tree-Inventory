@@ -1,52 +1,92 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Significant Tree Inventory for Newark Parks and Recreation (December 2025)",
+    "objectID": "appendix.html",
+    "href": "appendix.html",
+    "title": "Appendix",
     "section": "",
-    "text": "Prepared by\nTechnology Service Center, University of Delaware\nPrepared for\nCity of Newark Parks & Recreation\nNewark, Delaware",
+    "text": "EpicCollect5: Dashboard\n\nPer-tree photographs are referenced by URL in the raw EpicCollect5 export (387 of 388 entries carry one) and are served from the EpicCollect5 project above.",
     "crumbs": [
-      "Motivation"
+      "Appendix"
     ]
   },
   {
-    "objectID": "index.html#contact-information",
-    "href": "index.html#contact-information",
-    "title": "Significant Tree Inventory for Newark Parks and Recreation (December 2025)",
-    "section": "Contact Information",
-    "text": "Contact Information\nFor questions regarding this report, please contact Matthew Saponaro, Ph.D., Director of the Technology Service Center at University of Delaware",
+    "objectID": "appendix.html#raw-data",
+    "href": "appendix.html#raw-data",
+    "title": "Appendix",
+    "section": "",
+    "text": "EpicCollect5: Dashboard\n\nPer-tree photographs are referenced by URL in the raw EpicCollect5 export (387 of 388 entries carry one) and are served from the EpicCollect5 project above.",
     "crumbs": [
-      "Motivation"
+      "Appendix"
     ]
   },
   {
-    "objectID": "index.html#motivation",
-    "href": "index.html#motivation",
-    "title": "Significant Tree Inventory for Newark Parks and Recreation (December 2025)",
-    "section": "Motivation",
-    "text": "Motivation\nThe purpose of this inventory is to identify, measure, and document significant trees across the James F. Hall Trail and three local parks (Phillips, Lewis, and Kells). The collected data will support planning, maintenance, ecological assessments, and long-term urban forestry initiatives.",
+    "objectID": "appendix.html#diameter-at-breast-height-dbh-summary-statistics",
+    "href": "appendix.html#diameter-at-breast-height-dbh-summary-statistics",
+    "title": "Appendix",
+    "section": "Diameter at Breast Height (DBH) Summary Statistics",
+    "text": "Diameter at Breast Height (DBH) Summary Statistics\n\n\n\n\n\n\n\n\n\n\ncount\nmean\nstd\nmin\n25%\n50%\n75%\nmax\n\n\nType of Significant Trees\nSite\n\n\n\n\n\n\n\n\n\n\n\n\nLarge mature tree\nJR\n14.0\n26.285714\n5.625198\n19.0\n23.000\n26.0\n30.00\n39.0\n\n\nJRC\n13.0\n30.076923\n6.787998\n20.0\n27.000\n29.0\n32.00\n44.0\n\n\nLE\n42.0\n29.154762\n6.085256\n20.0\n25.250\n28.0\n31.75\n45.0\n\n\nLI\n15.0\n29.360000\n7.487208\n16.0\n25.300\n30.0\n32.50\n44.0\n\n\nLR\n27.0\n27.740741\n9.673885\n17.0\n21.500\n25.0\n31.00\n58.0\n\n\nLS\n25.0\n28.480000\n11.124747\n1.0\n21.000\n26.0\n34.00\n52.0\n\n\nLW\n58.0\n27.896552\n6.987934\n0.0\n24.000\n28.0\n32.00\n42.0\n\n\nRA\n12.0\n33.666667\n17.364192\n17.0\n23.750\n29.5\n32.50\n77.0\n\n\nRB\n40.0\n29.580000\n10.423302\n19.0\n21.525\n25.0\n35.00\n56.0\n\n\nRC\n72.0\n27.930556\n8.143651\n18.0\n21.000\n26.0\n31.00\n55.0\n\n\nRH-P\n57.0\n30.185965\n8.602417\n15.0\n24.000\n29.0\n34.00\n54.0\n\n\nS\n12.0\n36.750000\n13.335701\n21.0\n29.500\n33.5\n36.00\n64.0\n\n\n\n\n\n\n\nTable 3: Diameter at Breast Height (DBH) Summary Statistics",
     "crumbs": [
-      "Motivation"
+      "Appendix"
     ]
   },
   {
-    "objectID": "index.html#overview",
-    "href": "index.html#overview",
-    "title": "Significant Tree Inventory for Newark Parks and Recreation (December 2025)",
-    "section": "Overview",
-    "text": "Overview\nIn total, 158 significant trees were inventoried. Of these, 114 are large mature trees (72.15%), 8 are young trees (5.06%), and 36 are newly planted (22.78%). See figure 6 for more details. In this project, “significant trees” were defined as follows:\n\nLarge mature trees: Any trees with a Diameter at Breast height (DBH) ≥ 20 inches\nYoung tree: Young, intentionally planted trees that have reached a stage of growth where supplemental support is no longer present\nNewly planted trees: Young, intentionally planted trees with supplemental support (e.g., wooden stakes or protective cages)",
+    "objectID": "appendix.html#tree-height-summary-statistics",
+    "href": "appendix.html#tree-height-summary-statistics",
+    "title": "Appendix",
+    "section": "Tree Height Summary Statistics",
+    "text": "Tree Height Summary Statistics\n\n\n\n\n\n\n\n\n\n\ncount\nmean\nstd\nmin\n25%\n50%\n75%\nmax\n\n\nType of Significant Trees\nSite\n\n\n\n\n\n\n\n\n\n\n\n\nLarge mature tree\nJR\n14.0\n97.214286\n30.574445\n21.0\n81.00\n104.0\n115.75\n136.0\n\n\nJRC\n13.0\n79.769231\n45.738667\n10.0\n20.00\n101.0\n111.00\n129.0\n\n\nLE\n42.0\n111.738095\n18.309080\n70.0\n101.25\n114.0\n125.75\n148.0\n\n\nLI\n15.0\n84.093333\n24.028895\n32.4\n66.50\n88.0\n104.00\n111.0\n\n\nLR\n27.0\n98.370370\n30.647058\n4.0\n91.50\n108.0\n115.00\n133.0\n\n\nLS\n25.0\n96.480000\n42.152620\n5.0\n75.00\n105.0\n129.00\n144.0\n\n\nLW\n58.0\n106.965517\n34.438970\n3.5\n98.00\n112.5\n124.75\n147.0\n\n\nRA\n12.0\n115.000000\n29.338154\n64.0\n100.75\n111.5\n137.00\n162.0\n\n\nRB\n41.0\n105.243902\n35.818138\n2.0\n86.00\n106.0\n126.00\n220.0\n\n\nRC\n72.0\n117.944444\n24.673010\n6.0\n109.25\n123.5\n133.75\n159.0\n\n\nRH-P\n57.0\n127.480702\n36.212268\n5.0\n112.00\n138.0\n148.00\n190.0\n\n\nS\n12.0\n121.333333\n25.267058\n70.0\n111.00\n123.0\n144.00\n150.0\n\n\n\n\n\n\n\nTable 4: Tree Height Summary Statistics",
     "crumbs": [
-      "Motivation"
+      "Appendix"
     ]
   },
   {
-    "objectID": "index.html#inventoried-locations",
-    "href": "index.html#inventoried-locations",
-    "title": "Significant Tree Inventory for Newark Parks and Recreation (December 2025)",
-    "section": "Inventoried Locations",
-    "text": "Inventoried Locations\nWe collected the data on James F. Hall Trail, a widely used trail that runs through three local parks: Phillips, Lewis, and Kells. The inventory included significant trees located within a 15-foot buffer of the paved trail or within a 15-foot fall distance of park amenities. To maintain an organized approach, the trail was divided into 8 smaller sections (JH-W, JH-P, JH-A, JH-L, JH-K, JH-R, JH-UD, and JH-E). Including the three individual park sites (PHIL, LEW, KELL), the study encompassed a total of 11 inventory locations.\n\n\n Figure 1. Map showing inventoried tree locations along the James F. Hall Trail and surrounding parks.",
+    "objectID": "appendix.html#average-spread-summary-statistics",
+    "href": "appendix.html#average-spread-summary-statistics",
+    "title": "Appendix",
+    "section": "Average Spread Summary Statistics",
+    "text": "Average Spread Summary Statistics\n\n\n\n\n\n\n\n\n\n\ncount\nmean\nstd\nmin\n25%\n50%\n75%\nmax\n\n\nType of Significant Trees\nSite\n\n\n\n\n\n\n\n\n\n\n\n\nLarge mature tree\nJR\n14.0\n30.810714\n10.511974\n0.0\n27.7125\n32.25\n37.250\n41.5\n\n\nJRC\n12.0\n31.458333\n21.483036\n0.0\n19.1250\n36.25\n42.875\n62.5\n\n\nLE\n42.0\n40.690476\n10.565679\n18.5\n35.0000\n38.75\n47.875\n62.0\n\n\nLI\n13.0\n32.384615\n14.316590\n0.0\n22.0000\n37.00\n42.000\n49.5\n\n\nLR\n27.0\n32.777778\n12.792977\n0.0\n28.0000\n34.00\n39.750\n52.5\n\n\nLS\n25.0\n38.720000\n16.489946\n0.0\n36.0000\n42.00\n48.000\n62.0\n\n\nLW\n58.0\n37.250000\n16.736411\n0.0\n31.0000\n36.50\n44.125\n84.0\n\n\nRA\n12.0\n45.500000\n12.761804\n27.5\n36.8750\n43.00\n55.250\n72.5\n\n\nRB\n36.0\n32.208333\n11.711640\n12.5\n24.3750\n29.00\n42.000\n68.0\n\n\nRC\n71.0\n40.866197\n13.642883\n0.0\n32.5000\n41.00\n49.000\n79.0\n\n\nRH-P\n57.0\n45.550877\n17.521345\n0.0\n37.0000\n45.00\n52.000\n104.0\n\n\nS\n12.0\n46.083333\n7.446272\n30.5\n45.2500\n48.00\n51.250\n52.5\n\n\n\n\n\n\n\nTable 5: Average Spread Summary Statistics",
     "crumbs": [
-      "Motivation"
+      "Appendix"
+    ]
+  },
+  {
+    "objectID": "summary.html",
+    "href": "summary.html",
+    "title": "Executive Summary",
+    "section": "",
+    "text": "The 2026 inventory of Rittenhouse Park and the Redd Trail network documents 388 significant trees — those at least 20 inches in diameter within 15 feet of the trail, plus any tree showing significant problems. The population is uniformly large and established, and most of it is healthy, but roughly one tree in four is already in poor condition, dead, or reduced to a stump, and that burden is concentrated along the trails rather than in the park.\n\n\n\n\n\n\nImportantCritical Insight\n\n\n\nRC is the clear priority for risk management: it holds 24 of the 75 poor-condition trees in the inventory — more than twice any other site — and is also the only site where multi-branch structure was recorded. Trail-side sites collectively carry 66 poor-condition trees against 9 in the park.\n\n\n\n\n\nMaturity: Every tree is large and mature (100.0%) — a consequence of the inclusion criteria, which targeted trees of at least 20 inches in diameter within 15 feet of the trail. Median DBH is 28.0 in. and median height 114.5 ft.\nLargest tree: RA-001-2026 at site RA, 77 in. DBH and 162 ft tall — recorded in poor condition.\nDistribution: RC is the densest site (72 trees); park sites hold 57 of the 388 total.\nCanopy: Estimated total canopy coverage is 516,432 sq ft, before accounting for overlap between neighboring crowns.\n\n\n\n\n\nOverall Health: The majority of trees are in Good Condition (58.25%).\nRemoval/mitigation backlog: 106 trees (27.32%) are poor-condition, standing dead (18), or stumps (13).\nVulnerability: Trail-side trees show markedly higher rates of decline than park trees.\nPathology: The dominant indicators in surveyor notes are visible rot and fungal fruiting bodies — rotting, mushrooms, soft, holes, fungal — rather than pest infestation or drought stress. That pattern points to structural failure risk rather than a treatable health problem.",
+    "crumbs": [
+      "Summary"
+    ]
+  },
+  {
+    "objectID": "summary.html#key-findings",
+    "href": "summary.html#key-findings",
+    "title": "Executive Summary",
+    "section": "",
+    "text": "The 2026 inventory of Rittenhouse Park and the Redd Trail network documents 388 significant trees — those at least 20 inches in diameter within 15 feet of the trail, plus any tree showing significant problems. The population is uniformly large and established, and most of it is healthy, but roughly one tree in four is already in poor condition, dead, or reduced to a stump, and that burden is concentrated along the trails rather than in the park.\n\n\n\n\n\n\nImportantCritical Insight\n\n\n\nRC is the clear priority for risk management: it holds 24 of the 75 poor-condition trees in the inventory — more than twice any other site — and is also the only site where multi-branch structure was recorded. Trail-side sites collectively carry 66 poor-condition trees against 9 in the park.\n\n\n\n\n\nMaturity: Every tree is large and mature (100.0%) — a consequence of the inclusion criteria, which targeted trees of at least 20 inches in diameter within 15 feet of the trail. Median DBH is 28.0 in. and median height 114.5 ft.\nLargest tree: RA-001-2026 at site RA, 77 in. DBH and 162 ft tall — recorded in poor condition.\nDistribution: RC is the densest site (72 trees); park sites hold 57 of the 388 total.\nCanopy: Estimated total canopy coverage is 516,432 sq ft, before accounting for overlap between neighboring crowns.\n\n\n\n\n\nOverall Health: The majority of trees are in Good Condition (58.25%).\nRemoval/mitigation backlog: 106 trees (27.32%) are poor-condition, standing dead (18), or stumps (13).\nVulnerability: Trail-side trees show markedly higher rates of decline than park trees.\nPathology: The dominant indicators in surveyor notes are visible rot and fungal fruiting bodies — rotting, mushrooms, soft, holes, fungal — rather than pest infestation or drought stress. That pattern points to structural failure risk rather than a treatable health problem.",
+    "crumbs": [
+      "Summary"
+    ]
+  },
+  {
+    "objectID": "summary.html#maintenance-recommendations",
+    "href": "summary.html#maintenance-recommendations",
+    "title": "Executive Summary",
+    "section": "Maintenance Recommendations",
+    "text": "Maintenance Recommendations\n\nBased on the inventory data, the following maintenance actions are recommended:\n\n\n\nPriority\nLocation\nIssue\nRecommended Action\n\n\n\n\nHigh\nRC\n24 poor-condition trees, the heaviest concentration in the inventory, plus the only recorded multi-branch trees\nConduct individual (Level 2) risk assessments to determine removal or mitigation needs.\n\n\nHigh\nInventory-wide\n18 standing dead trees\nInspect for target proximity — trail, bench, or parking — and schedule removal where a failure would strike a target.\n\n\nMedium\nTrail sites\n66 of 75 poor-condition trees are trail-side, and decay indicators dominate the notes\nPrioritize trail-side inspection over park inspection in the next cycle; investigate whether trail maintenance practices (paving, de-icing, mowing damage) are contributing.\n\n\nMedium\n13 stump records\nStumps occupy planting space and are recorded as inventory entries\nDecide grind-or-retain per stump, and treat cleared positions as replanting candidates.\n\n\nHigh\nRC\nSuspected Beech Leaf Disease reported by an arborist, corroborated by foliage-symptom notes\nConfirm the diagnosis, identify the beech component, and report to the Delaware Forest Service.\n\n\nMedium\nLR\nFungal infections reported in the field but absent from the per-tree records, which show the site as healthy\nWalk the site and resolve the discrepancy before the next cycle.\n\n\nMedium\nRedd Trail infrastructure\nTwo rotting bridges, two overgrown trails, missing signage, and mushroom growth in the swing playground\nSee the maintenance and mapping tables in Observations.",
+    "crumbs": [
+      "Summary"
+    ]
+  },
+  {
+    "objectID": "summary.html#future-directions",
+    "href": "summary.html#future-directions",
+    "title": "Executive Summary",
+    "section": "Future Directions",
+    "text": "Future Directions\n\n\nArborTrack\nThis inventory directly produced ArborTrack, an iOS field app now available on the App Store. It uses the device’s LiDAR sensor to measure DBH by pointing at the trunk, and captures tree height and canopy spread through a guided line walk — replacing the diameter tape, tangent height gauge, and measuring wheel used this season. It supports team sharing and exports in the format this report’s pipeline already reads, so the next cycle can adopt it without changing anything downstream. See Method.\n\n\nTechnological Integration\nWe propose developing a computer vision–based workflow to assist in future tree screenings. Given that decay indicators dominate this inventory’s poor-condition notes, training models on the photographs of visible rot and structural defects collected during this survey — 387 of 388 entries carry one — would let us:\n\nAutomate preliminary condition assessments.\nReduce field workload for certified arborists.\nCreate a “triage” system to prioritize trees for manual inspection.\n\n\n\nRecommended Long-Term Monitoring\n\nCycle: Repeat this inventory every 3-5 years to track growth rates and condition changes.\nRe-measure the backlog sooner: The 106 poor/dead/stump trees warrant a shorter revisit interval than the healthy population.\nGIS Integration: Integrate these findings into the Newark city GIS layer to coordinate trail maintenance (paving/salting) with root zone protection.",
+    "crumbs": [
+      "Summary"
     ]
   },
   {
@@ -54,7 +94,7 @@
     "href": "method.html",
     "title": "Method",
     "section": "",
-    "text": "Data for the 2025 Significant Tree Inventory project were collected using the EpicCollect5 mobile app. Field surveyors recorded the following information for each tree during inventory:\n\nSurveyor Name: Individual(s) who collected the data.\n\nLocation: GPS coordinates (latitude and longitude) for mapping and spatial analysis (Figure 2A; Figure 4).\n\nSite Name & Tree ID: Unique identifiers assigned to each tree to enable tracking across sites (Figure 2B).\n\nDiameter at Breast Height (DBH): Measured 4 ft 4 in above ground using a diameter tape. Circumference was recorded in inches (Figure 2C).\n\nTree Height: Measured using a tangent height gauge and measuring wheel (Figure 2D).\n\nTwo-Point Crown Spread: Two perpendicular measurements across the widest points of the canopy, recorded with a measuring wheel (Figure 2E).\n\nCondition: Visual rating of tree health as Good, Fair, or Poor (Figure 2F; Table 1).\n\nPhoto Documentation: A photograph of each tree was taken for verification and record-keeping (Figure 2G).\n\nNotes: Additional observations and any unusual features were recorded as needed (Figure 2H).\n\n\n\n\nFigure 2. Screenshots of EpicCollect5 survey questions.",
+    "text": "Data for the 2026 Rittenhouse Park and Redd Trail Significant Tree Inventory were collected using the EpicCollect5 mobile app. Field surveyors recorded the following information for each tree during inventory:\n\nSurveyor Name: Individual(s) who collected the data.\n\nLocation: GPS coordinates (latitude and longitude) for mapping and spatial analysis (Figure 1A; Figure 3).\n\nSite Name & Tree ID: Unique identifiers assigned to each tree to enable tracking across sites (Figure 1B).\n\nDiameter at Breast Height (DBH): Measured 4 ft 6 in above ground (standard forestry breast height) using a diameter tape, which wraps around the trunk and converts the circumference reading directly into a diameter value recorded in inches (Figure 1C).\nTree Height: Measured using a tangent height gauge and measuring wheel (Figure 1D).\nTwo-Point Crown Spread: Two perpendicular measurements across the widest points of the canopy, recorded with a measuring wheel (Figure 1E).\nCondition: Visual rating of tree health as Good, Fair, or Poor (Figure 1F; Table 1).\nPhoto Documentation: A photograph of each tree was taken for verification and record-keeping (Figure 1G).\nNotes: Additional observations and any unusual features were recorded as needed (Figure 1H).\nType of Significant Tree: Large mature tree, Young tree, or Newly planted tree, selected directly in the field.\nMulti-branch?: Whether the tree has co-dominant stems, selected directly in the field.\nEstimated?: Whether any measurement on this entry was estimated rather than directly taken (e.g. due to site access constraints).\n\n\n\n\nFigure 1. Screenshots of EpicCollect5 survey questions.",
     "crumbs": [
       "Method"
     ]
@@ -64,7 +104,17 @@
     "href": "method.html#data-collection-tools-and-procedure",
     "title": "Method",
     "section": "",
-    "text": "Data for the 2025 Significant Tree Inventory project were collected using the EpicCollect5 mobile app. Field surveyors recorded the following information for each tree during inventory:\n\nSurveyor Name: Individual(s) who collected the data.\n\nLocation: GPS coordinates (latitude and longitude) for mapping and spatial analysis (Figure 2A; Figure 4).\n\nSite Name & Tree ID: Unique identifiers assigned to each tree to enable tracking across sites (Figure 2B).\n\nDiameter at Breast Height (DBH): Measured 4 ft 4 in above ground using a diameter tape. Circumference was recorded in inches (Figure 2C).\n\nTree Height: Measured using a tangent height gauge and measuring wheel (Figure 2D).\n\nTwo-Point Crown Spread: Two perpendicular measurements across the widest points of the canopy, recorded with a measuring wheel (Figure 2E).\n\nCondition: Visual rating of tree health as Good, Fair, or Poor (Figure 2F; Table 1).\n\nPhoto Documentation: A photograph of each tree was taken for verification and record-keeping (Figure 2G).\n\nNotes: Additional observations and any unusual features were recorded as needed (Figure 2H).\n\n\n\n\nFigure 2. Screenshots of EpicCollect5 survey questions.",
+    "text": "Data for the 2026 Rittenhouse Park and Redd Trail Significant Tree Inventory were collected using the EpicCollect5 mobile app. Field surveyors recorded the following information for each tree during inventory:\n\nSurveyor Name: Individual(s) who collected the data.\n\nLocation: GPS coordinates (latitude and longitude) for mapping and spatial analysis (Figure 1A; Figure 3).\n\nSite Name & Tree ID: Unique identifiers assigned to each tree to enable tracking across sites (Figure 1B).\n\nDiameter at Breast Height (DBH): Measured 4 ft 6 in above ground (standard forestry breast height) using a diameter tape, which wraps around the trunk and converts the circumference reading directly into a diameter value recorded in inches (Figure 1C).\nTree Height: Measured using a tangent height gauge and measuring wheel (Figure 1D).\nTwo-Point Crown Spread: Two perpendicular measurements across the widest points of the canopy, recorded with a measuring wheel (Figure 1E).\nCondition: Visual rating of tree health as Good, Fair, or Poor (Figure 1F; Table 1).\nPhoto Documentation: A photograph of each tree was taken for verification and record-keeping (Figure 1G).\nNotes: Additional observations and any unusual features were recorded as needed (Figure 1H).\nType of Significant Tree: Large mature tree, Young tree, or Newly planted tree, selected directly in the field.\nMulti-branch?: Whether the tree has co-dominant stems, selected directly in the field.\nEstimated?: Whether any measurement on this entry was estimated rather than directly taken (e.g. due to site access constraints).\n\n\n\n\nFigure 1. Screenshots of EpicCollect5 survey questions.",
+    "crumbs": [
+      "Method"
+    ]
+  },
+  {
+    "objectID": "method.html#arbortrack-a-purpose-built-replacement-for-epiccollect5",
+    "href": "method.html#arbortrack-a-purpose-built-replacement-for-epiccollect5",
+    "title": "Method",
+    "section": "ArborTrack: a purpose-built replacement for EpicCollect5",
+    "text": "ArborTrack: a purpose-built replacement for EpicCollect5\nThis inventory was collected with EpicCollect5, a general-purpose field data app. Several of the data-quality problems visible in this season’s results trace back to the limits of that toolchain rather than to the surveyors — height read off a tangent gauge on sloping ground, crown spread paced out with a measuring wheel through underbrush, and the 58 entries where a measurement had to be estimated because the tree could not be safely approached.\nArborTrack was built as a direct result of this effort and is now available on the App Store. It is designed around the same survey workflow but replaces the manual measurement steps with the LiDAR sensor on the device:\n\nDBH by pointing. Point the device at the trunk at breast height and the diameter is measured directly, in place of a diameter tape wrapped around the stem.\nLine walk for height and canopy. Walking a line captures tree height and crown spread without a tangent gauge or a measuring wheel, which removes the slope and sighting errors that affect tangent-gauge readings.\nTeam sharing. Surveys and results can be shared across a crew, the same way an EpicCollect5 project is.\nDrop-in compatible. ArborTrack exports in the same format this report’s data pipeline already reads, so a future season can switch tools without any change to the processing or reporting steps.\n\nFor the next inventory cycle, ArborTrack would address the measurement-accuracy limitations noted below directly, and would reduce the time cost of the field work that produced them.",
     "crumbs": [
       "Method"
     ]
@@ -84,7 +134,7 @@
     "href": "method.html#condition-rating-criteria",
     "title": "Method",
     "section": "Condition Rating Criteria",
-    "text": "Condition Rating Criteria\nTree condition was assessed visually using the following criteria:\n\n\n\n\n\n\n\nCondition\nDescription\n\n\n\n\nGood\nHealthy appearance with no major damage; branches generally upright.\n\n\nFair\nMinor damage present (e.g., small holes, minor bark issues, leaking sap, or competing vegetation).\n\n\nPoor\nSignificant damage or decay, including fungal growth, hollowed trunk or branches, or noticeable leaning.\n\n\n\nTable 1. Visual indicators used to assess tree condition.",
+    "text": "Condition Rating Criteria\nTree condition was assessed visually using the following criteria:\n\n\n\n\n\n\n\nCondition\nDescription\n\n\n\n\nGood\nHealthy appearance with no major damage; branches generally upright.\n\n\nFair\nMinor damage present (e.g., small holes, minor bark issues, leaking sap, or competing vegetation).\n\n\nPoor\nSignificant damage or decay, including fungal growth, hollowed trunk or branches, or noticeable leaning.\n\n\nDead\nNo remaining live tissue, but the tree is still standing.\n\n\nStump\nOnly the cut or broken base remains.\n\n\n\nTable 1. Visual indicators used to assess tree condition. Dead and Stump were added to the condition dropdown for the 2026 season; earlier inventories recorded only Good/Fair/Poor.",
     "crumbs": [
       "Method"
     ]
@@ -94,7 +144,7 @@
     "href": "method.html#training-and-quality-control",
     "title": "Method",
     "section": "Training and Quality Control",
-    "text": "Training and Quality Control\nField surveyors received standardized training on data collection procedures prior to inventory. Training included:\n\nProper use of the EpicCollect5 app and consistent entry of metadata.\nCorrect measurement techniques for DBH, height, and crown spread.\nStandardized criteria for condition ratings (Good, Fair, Poor).\nPractice measurements conducted on sample trees to calibrate methods and reduce inter-rater variability.\n\nEach surveyor was provided with a standard equipment kit, which included:\n\nMeasuring wheel\nDiameter tape\nTangent height gauge\nGPS-enabled smartphone with EpicCollect5 installed and camera\nHammer\nTree tag\n\nTo ensure data quality, the following checks were implemented:\n\nPeriodic spot checks of tree measurements and photos.\nVerification of GPS accuracy by comparing recorded coordinates to known site landmarks.\nRemoval of duplicate entries and correction of obvious data entry errors during data cleaning.",
+    "text": "Training and Quality Control\nField surveyors received standardized training on data collection procedures prior to inventory. Training included:\n\nProper use of the EpicCollect5 app and consistent entry of metadata.\nCorrect measurement techniques for DBH, height, and crown spread.\nStandardized criteria for condition ratings (Good, Fair, Poor, Dead, Stump).\nPractice measurements conducted on sample trees to calibrate methods and reduce inter-rater variability.\n\nEach surveyor was provided with a standard equipment kit, which included:\n\nMeasuring wheel\nDiameter tape\nTangent height gauge\nGPS-enabled smartphone with EpicCollect5 installed and camera\nHammer\nTree tag\n\nTo ensure data quality, the following checks were implemented:\n\nPeriodic spot checks of tree measurements and photos.\nVerification of GPS accuracy by comparing recorded coordinates to known site landmarks.\n0 duplicate entries were found and removed during data cleaning (out of 388 raw records), along with correction of obvious data entry errors.",
     "crumbs": [
       "Method"
     ]
@@ -104,7 +154,17 @@
     "href": "method.html#field-conditions",
     "title": "Method",
     "section": "Field Conditions",
-    "text": "Field Conditions\nData collection was conducted in December. During this period, snow was present on the ground at times, and trees had no leaves. These conditions may have influenced visibility and measurement accuracy, particularly for canopy spread and tree condition observations.",
+    "text": "Field Conditions\nData collection ran from July through November 2026, with the bulk of entries recorded in July (117) and August (194). Surveying was therefore done almost entirely in leaf-on conditions, which aids canopy observations but can obscure structural defects in the upper crown. The small number of November entries were collected after leaf drop.",
+    "crumbs": [
+      "Method"
+    ]
+  },
+  {
+    "objectID": "method.html#reconciling-the-2026-form-with-the-standard-field-set",
+    "href": "method.html#reconciling-the-2026-form-with-the-standard-field-set",
+    "title": "Method",
+    "section": "Reconciling the 2026 Form with the Standard Field Set",
+    "text": "Reconciling the 2026 Form with the Standard Field Set\nThe EpicCollect5 project used for the 2026 Rittenhouse/Redd season predates the program’s frozen form definition, so its export does not line up field-for-field with the standard set described above. The differences are recorded here rather than smoothed over, because several of them limit what the figures in this report can claim:\n\n\n\n\n\n\n\n\nStandard field\n2026 form\nHow this report handles it\n\n\n\n\nType of Significant Tree\nNot asked\nNot needed here: the inventory’s inclusion criteria (≥ 20 in. DBH within 15 ft of the trail) mean every entry is a large mature tree by definition, so the field is set to that value throughout. Figures 5, 6 and 9 and Tables 3–5 are consequently single-category.\n\n\nMulti-branch?\nAsked, recorded on 71 of 388 entries (5 Yes, 66 No)\nSurveyors recorded this field when a tree was multi-branch or had been explicitly checked and was not. Per the survey team, a blank means the tree is not multi-branch, so blanks resolve to “No”.\n\n\nEstimated? (Yes/No)\nReplaced by Estimates, a multi-select naming which measurement was estimated (Spread Sample 1, Spread Sample 2, Tree Height)\nAny selection is treated as Estimated = Yes (58 of 388 entries). The specific fields are preserved in the processed data as Estimated Fields.\n\n\nPark Location\nTwo columns: the original coarse codes (RH-P, RD-1…RD-5, RD-S, WRP-LE, WRP-LW) and a re-coded finer set\nThe finer re-coded column is authoritative and is what Site reports throughout.\n\n\nTree ID\nTwo columns: a bare sequence number and a composite SITE-NNN-YEAR\nThe composite ID is used.\n\n\n\nOne further data-quality note: a single entry (LW-035-2026, recorded as Dead) has a DBH of 0 in. and is retained as recorded.",
     "crumbs": [
       "Method"
     ]
@@ -114,9 +174,59 @@
     "href": "method.html#limitations-and-threats-to-validity",
     "title": "Method",
     "section": "Limitations and Threats to Validity",
-    "text": "Limitations and Threats to Validity\nAlthough the inventory followed standardized procedures, several limitations may affect the validity of results:\n\nMeasurement error: Height and spread measurements may vary due to instrument limitations, uneven terrain, and observer judgment.\nGPS accuracy: GPS readings can be affected by canopy cover, weather conditions, and nearby structures, which may introduce spatial error.\nSubjective condition ratings: Visual assessment of tree condition is inherently subjective and may vary between surveyors.\nSeasonal constraints: Conducting the study in December (with snow cover and no leaves) may have reduced the ability to observe certain tree features, such as canopy density and foliage-related stress indicators.\nIncomplete coverage: Not all trees in each site may have been recorded, especially in dense or inaccessible areas.\nInaccessible areas: Some inventoried trees were difficult to access safely (e.g., due to fences, thorns, dense vegetation, or wet/soft ground), which may have reduced measurement precision and required occasional estimation.\nTemporal factors: Tree condition may change over time; the inventory represents conditions only at the time of measurement.\n\nThese limitations should be considered when interpreting patterns in tree health, density, and distribution.",
+    "text": "Limitations and Threats to Validity\nAlthough the inventory followed standardized procedures, several limitations may affect the validity of results:\n\nMeasurement error: Height and spread measurements may vary due to instrument limitations, uneven terrain, and observer judgment.\nGPS accuracy: GPS readings can be affected by canopy cover, weather conditions, and nearby structures, which may introduce spatial error.\nSubjective condition ratings: Visual assessment of tree condition is inherently subjective and may vary between surveyors.\nSeasonal constraints: Most of the survey was conducted in leaf-on conditions (July–August), which can hide structural defects in the upper crown; the few late-season entries were collected after leaf drop, so observation conditions were not uniform across the inventory.\nUneven survey effort: 288 of 388 entries were recorded by a single surveyor, 92 by surveyors logged only as “Other”, and 8 by a third surveyor. Inter-rater variability therefore cannot be estimated from this data.\nIncomplete coverage: Not all trees in each site may have been recorded, especially in dense or inaccessible areas.\nInaccessible areas: Some inventoried trees were difficult to access safely (e.g., due to fences, thorns, dense vegetation, or wet/soft ground), which may have reduced measurement precision and required occasional estimation.\nTemporal factors: Tree condition may change over time; the inventory represents conditions only at the time of measurement.\nNo percent canopy cover: Estimated canopy coverage (see Estimated Canopy Coverage) is reported as an absolute area, not a percentage, because site boundary acreage per park or trail section is not part of this data model.\n\nThese limitations should be considered when interpreting patterns in tree health, density, and distribution.",
     "crumbs": [
       "Method"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Significant Tree Inventory for Newark Parks and Recreation (December 2026)",
+    "section": "",
+    "text": "Prepared by\nTechnology Service Center, University of Delaware\nPrepared for\nCity of Newark Parks & Recreation\nNewark, Delaware",
+    "crumbs": [
+      "Motivation"
+    ]
+  },
+  {
+    "objectID": "index.html#contact-information",
+    "href": "index.html#contact-information",
+    "title": "Significant Tree Inventory for Newark Parks and Recreation (December 2026)",
+    "section": "Contact Information",
+    "text": "Contact Information\nFor questions regarding this report, please contact Matthew Saponaro, Ph.D., Director of the Technology Service Center at University of Delaware",
+    "crumbs": [
+      "Motivation"
+    ]
+  },
+  {
+    "objectID": "index.html#motivation",
+    "href": "index.html#motivation",
+    "title": "Significant Tree Inventory for Newark Parks and Recreation (December 2026)",
+    "section": "Motivation",
+    "text": "Motivation\n\nThe purpose of this inventory is to identify, measure, and document significant trees in Rittenhouse Park and along the Redd Trail network in Newark, Delaware. The collected data will support planning, maintenance, ecological assessments, and long-term urban forestry initiatives.",
+    "crumbs": [
+      "Motivation"
+    ]
+  },
+  {
+    "objectID": "index.html#overview",
+    "href": "index.html#overview",
+    "title": "Significant Tree Inventory for Newark Parks and Recreation (December 2026)",
+    "section": "Overview",
+    "text": "Overview\nIn total, 388 significant trees were inventoried across 12 site codes between July and November 2026.\nTrees were included in this inventory if they stood within 15 feet of the trail and measured at least 20 inches in diameter at breast height. Where a tree measured close to 20 inches, it may have been included at the surveyor’s discretion. In addition, any tree showing significant structural or health problems was documented regardless of size, so a number of entries fall below the 20-inch threshold.\nTree species was not recorded as part of this inventory. Observationally, the dominant species along the Redd Trail and in Rittenhouse Park are poplar, sycamore, birch, and tulip tree, with some beech.",
+    "crumbs": [
+      "Motivation"
+    ]
+  },
+  {
+    "objectID": "index.html#inventoried-locations",
+    "href": "index.html#inventoried-locations",
+    "title": "Significant Tree Inventory for Newark Parks and Recreation (December 2026)",
+    "section": "Inventoried Locations",
+    "text": "Inventoried Locations\n\nData were collected at two locations: Rittenhouse Park and the Redd Trail network. The inventory included significant trees located within a 15-foot buffer of a paved trail or within a 15-foot fall distance of park amenities. To maintain an organized approach, the survey area was divided into 12 site codes — 1 in Rittenhouse Park (RH-P) and 11 along the Redd Trail network (LS, LI, JR, JRC, RA, RB, RC, S, LE, LR, LW). Site codes are reported as recorded in the field; the mapping from each code to a named trail segment is maintained by City of Newark Parks & Recreation.\nAn interactive map of every inventoried tree, with its measurements and condition, is available in Insights. No overview site map is published with this report: the trail alignments shown by Google Maps and Apple Maps disagree with each other and with conditions on the ground (see Observations).",
+    "crumbs": [
+      "Motivation"
     ]
   },
   {
@@ -124,7 +234,7 @@
     "href": "inventoryInsights.html",
     "title": "Inventory Insights",
     "section": "",
-    "text": "The tree inventory reveals distinct patterns in tree age and distribution across the study area. Large mature trees are primarily concentrated within Kells Park, indicating a long-established canopy in that location. In contrast, newly planted trees are most common in JH-P, reflecting recent restoration or expansion efforts. The following figures summarize key insights into tree density, size, and condition, highlighting both the spatial distribution of significant trees and the health trends across different sites.",
+    "text": "The 2026 inventory covers 388 significant trees across Rittenhouse Park and the Redd Trail network. The population is uniformly large and mature by the measurements taken — a median DBH of 28 in. and a median height of 115 ft — and its condition is strongly uneven by location: RC alone accounts for 24 of the 75 poor-condition trees, and trail-side sites carry 66 of them against 9 in Rittenhouse Park. Because every tree here qualifies as large and mature by the survey’s own inclusion criteria, the figures below characterize the inventory by size, spatial distribution, and condition rather than by age class.",
     "crumbs": [
       "Insights"
     ]
@@ -134,7 +244,7 @@
     "href": "inventoryInsights.html#tree-inventory-map",
     "title": "Inventory Insights",
     "section": "Tree Inventory Map",
-    "text": "Tree Inventory Map\n\n\n                            \n                                            \n\n\n Figure 3. Tree inventory map. Each point is an inventoried tree with its size proportional to its DBH. For the sake of visualization, large mature trees are scaled by 0.5 , while young and newly planted trees are scaled by 3.",
+    "text": "Tree Inventory Map\n\n\n                            \n                                            \n\n\n Figure 2. Tree inventory map. Each point is an inventoried tree with its size proportional to its DBH. For the sake of visualization, large mature trees are scaled by 0.5, while young and newly planted trees are scaled by 3; markers are floored at 8 px so the smallest-diameter trees (and the one entry with no recorded DBH) remain clickable.",
     "crumbs": [
       "Insights"
     ]
@@ -144,7 +254,7 @@
     "href": "inventoryInsights.html#tree-density",
     "title": "Inventory Insights",
     "section": "Tree Density",
-    "text": "Tree Density\n\n\n                            \n                                            \n\n\n Figure 4. Tree density map (Lighter areas indicate higher number of trees).",
+    "text": "Tree Density\n\n\n                            \n                                            \n\n\n Figure 3. Tree density map (Lighter areas indicate higher number of trees).",
     "crumbs": [
       "Insights"
     ]
@@ -154,7 +264,7 @@
     "href": "inventoryInsights.html#tree-height-dbh-and-average-spread-distribution",
     "title": "Inventory Insights",
     "section": "Tree Height, DBH, and Average Spread Distribution",
-    "text": "Tree Height, DBH, and Average Spread Distribution\n\n\n                            \n                                            \n\n\n Figure 5. Histogram of tree height, DBH, average spread for each type of signficiant trees. Toggle to switch between each type of trees.",
+    "text": "Tree Height, DBH, and Average Spread Distribution\n\n\n                            \n                                            \n\n\n Figure 4. Histogram of tree height, DBH, average spread for each type of signficiant trees. Toggle to switch between each type of trees.",
     "crumbs": [
       "Insights"
     ]
@@ -164,7 +274,7 @@
     "href": "inventoryInsights.html#tree-type-distribution-across-sites",
     "title": "Inventory Insights",
     "section": "Tree Type Distribution Across Sites",
-    "text": "Tree Type Distribution Across Sites\n\n\n\n                            \n                                            \n\n\n Figure 6. Type of signficiant trees overall and by site location.\nOverall, the majority of the inventoried trees are large and mature (72.15%), as illustrated by Figure 6A. This indicates that the trail and parks are dominated by established mature trees rather than recent plantings.\nAs shown in Figure 6B, Kell Park contains the highest number of significant trees (30), followed closely by JH-W (29), while Lewis Park and Philips Park each have 21 significant trees. Together, park spaces account for nearly half of all inventoried trees (45.57%).\nFigure 6B further shows that Kell Park has the greatest concentration of large mature trees (25), making it the site with the greatest number of high-value trees for ongoing monitoring and protection. Young trees were recorded only in Philips Park and JH-P, with JH-P also having the highest number of newly planted trees, highlighting these sites as priorities for establishment and long-term survivability.",
+    "text": "Tree Type Distribution Across Sites\n\n\n\n                            \n                                            \n\n\n Figure 5. Type of signficiant trees overall and by site location.\nEvery inventoried tree is large and mature (100.0%), as illustrated by Figure 5A. That is a property of the survey’s inclusion criteria rather than a discovery — trees were inventoried because they were at least 20 inches in diameter, or because they showed significant problems — so Figure 5A has a single slice by construction. The measurements bear it out: the median DBH is 28 in., and the 26 trees below the 20-inch threshold are there on the problem-tree criterion.\nAs shown in Figure 5B, RC contains the highest number of significant trees (72), followed by LW (58), and RH-P has 57. Park sites account for 14.69% of all inventoried trees, with the remainder along the Redd Trail network.\nFigure 5B further shows that RC has the greatest concentration of large mature trees (72), making it the site with the greatest number of high-value trees for ongoing monitoring and protection. No young or newly planted trees appear in this inventory, because the survey deliberately targeted trees of at least 20 inches in diameter. Regeneration across the survey area is therefore outside the scope of this report and would need a separate, differently scoped survey.",
     "crumbs": [
       "Insights"
     ]
@@ -174,7 +284,7 @@
     "href": "inventoryInsights.html#multi-branch-trees-across-sites",
     "title": "Inventory Insights",
     "section": "Multi-Branch Trees Across Sites",
-    "text": "Multi-Branch Trees Across Sites\n\n\n                            \n                                            \n\n\n Figure 7. Overall number of multi-branch trees by site.\n\n\n\n\nSite\nLarge mature tree\nYoung tree\nNewly planted tree\n\n\n\n\nJH-W\n4\n0\n0\n\n\nJH-P\n2\n0\n2\n\n\nJH-A\n0\n0\n0\n\n\nPHIL\n1\n2\n1\n\n\nLEW\n6\n0\n0\n\n\nKELL\n8\n0\n1\n\n\n\n\nTable 2. Count of multi-branch trees by site and significant tree type, excluding sites with no inventoried multi-branch trees.\nMulti-branch trees provide greater canopy coverage, as multiple branches contribute to foliage and shade. Among the inventoried multi-branch trees, some may be codominant stems, where two or more large stems grow from the same point, forming a narrow “V”-shaped crotch. These stems can be structurally weaker as the tree matures and are most effectively managed through pruning while the trees are young (Mitchell 2017).\nAs shown in Figure 7, Kells Park contains the highest number of multi-branch trees (9). Of these, eight are classified as large mature trees (Table 2), suggesting that this site would benefit from focused monitoring over time.\nIn addition, multi-branch young and newly planted trees were identified in JH-P, Philips Park, and Kells Park, where early pruning may help guide branch development and reduce future maintenance needs.",
+    "text": "Multi-Branch Trees Across Sites\n\n\n                            \n                                            \n\n\n Figure 6. Overall number of multi-branch trees by site.\n\n\n\n\n\n\n\n\n\n\nLarge mature tree\n\n\n\n\nRC\n5\n\n\n\n\n\n\n\n\nTable 2. Count of multi-branch trees by site and significant tree type, excluding sites with no inventoried multi-branch trees.\nMulti-branch trees provide greater canopy coverage, as multiple branches contribute to foliage and shade. Among the inventoried multi-branch trees, some may be codominant stems, where two or more large stems grow from the same point, forming a narrow “V”-shaped crotch. These stems can be structurally weaker as the tree matures and are most effectively managed through pruning while the trees are young (Mitchell 2017).\n5 of the 388 inventoried trees were recorded as multi-branch, all of them at RC. That concentration is worth a closer look on the ground — co-dominant stems at a single site more often reflect a shared history (past topping, storm damage, or early competition) than coincidence, and RC is also the site with the largest count of poor-condition trees.",
     "crumbs": [
       "Insights"
     ]
@@ -184,7 +294,7 @@
     "href": "inventoryInsights.html#orthogonal-spread-measurements",
     "title": "Inventory Insights",
     "section": "Orthogonal Spread Measurements",
-    "text": "Orthogonal Spread Measurements\n\n\n                            \n                                            \n\n\n Figure 8. Spread was measured in two perpendicular directions. This graph shows the first spread measurement against the second spread measurement for each site. Hover each point to see more information.\nA large difference between orthogonal spread measurements indicates a highly irregular, asymmetrical canopy. This suggests the tree is not growing evenly and may be crowded by neighboring trees.",
+    "text": "Orthogonal Spread Measurements\n\n\n                            \n                                            \n\n\n Figure 7. Spread was measured in two perpendicular directions. This graph shows the first spread measurement against the second spread measurement for each site. Hover each point to see more information.\nA large difference between orthogonal spread measurements indicates a highly irregular, asymmetrical canopy. This suggests the tree is not growing evenly and may be crowded by neighboring trees.",
     "crumbs": [
       "Insights"
     ]
@@ -194,7 +304,17 @@
     "href": "inventoryInsights.html#tree-conditions",
     "title": "Inventory Insights",
     "section": "Tree Conditions",
-    "text": "Tree Conditions\n\n\n                            \n                                            \n\n\n\nFigure 9. Tree condition breakdown by type of significant tree. Poor condition trees are all large and mature.\n\n\n                            \n                                            \n\n\nFigure 10. Condition of trees by site.\nAcross all inventoried trees, the majority (81.65%) were rated in good condition, with smaller proportions classified as fair (8.86%) or poor (9.49%).\nTree condition was not evenly distributed across site locations. Notably, JH-W had the highest number of poor-condition trees (10), which stands out relative to most other locations.\nWhen toggling on only poor-condition trees in Figure 10, trail locations (JH-A, JH-L, JH-UD, and JH-W) collectively accounted for a substantially higher number of poor-condition trees (13) compared to park locations (LEW and PHIL), which together contained only two. This finding suggests that trees along trails may be more vulnerable to stressors than those in park settings.\n\n\n\nFigure 11. Word cloud showing the most commonly noted characteristics of poor-condition trees. Visual rotting is the most commonly noted characteristics of poor-condition trees.",
+    "text": "Tree Conditions\n\n\n                            \n                                            \n\n\n\nFigure 8. Tree condition breakdown by type of significant tree. Every tree in this inventory is large and mature by the survey’s inclusion criteria, so this figure reduces to the inventory-wide condition split; Figure 9 is the informative view.\n\n\n                            \n                                            \n\n\nFigure 9. Condition of trees by site.\nAcross all inventoried trees, the majority (58.25%) were rated in good condition, with smaller proportions classified as fair (14.43%) or poor (19.33%). Beyond the live ratings, 18 standing dead trees (4.64%) and 13 stumps (3.35%) were recorded. Taken together, 27.32% of the inventory is in poor condition, dead, or already reduced to a stump — the share of the population most likely to generate removal or mitigation work in the next few seasons.\nTree condition was not evenly distributed across site locations. Notably, RC had the highest number of poor-condition trees (24), which stands out relative to most other locations.\nWhen toggling on only poor-condition trees in Figure 9, trail locations (JR, JRC, LE, LI, LS, LW, RA, RB, RC, S) collectively accounted for a substantially higher number of poor-condition trees (66) compared to park locations (RH-P), which together contained only 9. This finding suggests that trees along trails may be more vulnerable to stressors than those in park settings.\n\n\n                            \n                                            \n\n\nFigure 10. Terms appearing most often in surveyor notes on the 71 poor-condition trees that carried a note. Survey-protocol words (estimate, multi, sample) are filtered out so the ranking reflects tree condition rather than how the entry was recorded. Visible rot and fungal fruiting bodies dominate: mushrooms and rotting lead at 10 notes each, followed by decay at the base, soft wood, damage, disease, and holes. These are decay indicators rather than pest or drought indicators, which points toward structural risk assessment as the appropriate follow-up.",
+    "crumbs": [
+      "Insights"
+    ]
+  },
+  {
+    "objectID": "inventoryInsights.html#estimated-canopy-coverage",
+    "href": "inventoryInsights.html#estimated-canopy-coverage",
+    "title": "Inventory Insights",
+    "section": "Estimated Canopy Coverage",
+    "text": "Estimated Canopy Coverage\n\n\n                            \n                                            \n\n\nFigure 11. Estimated canopy area by site, computed per tree as π·(average spread ÷ 2)² and summed by site.\nTotal estimated canopy coverage across all inventoried trees is 516,432 square feet. This is an estimate based on measured crown spread and does not account for canopy overlap between neighboring trees. It is reported as an absolute area rather than a percentage because site boundary acreage is not part of this data model (see Limitations in Method).",
     "crumbs": [
       "Insights"
     ]
@@ -207,6 +327,156 @@
     "text": "References\nMitchell, Ralph E. “Codominant Stems – Potential Future Tree Failures.” UF/IFAS Extension Charlotte County, 18 May 2017, blogs.ifas.ufl.edu/charlotteco/2017/05/18/codominant-stems-potential-future-tree-failures/.",
     "crumbs": [
       "Insights"
+    ]
+  },
+  {
+    "objectID": "observations.html",
+    "href": "observations.html",
+    "title": "Observations",
+    "section": "",
+    "text": "NoteAbout this section\n\n\n\nThis section combines two things: patterns visible in the inventory data, and observations the survey team made in the field that the per-tree records do not capture. Field observations are labelled as such. Neither is a substitute for an ISA Level 2 (basic) or Level 3 (advanced) assessment by a certified arborist, and nothing here constitutes a formal tree risk rating – a risk rating also requires target and occupancy information that this inventory does not collect.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#the-dominant-failure-mode-here-is-basal-and-root-decay-not-branch-failure",
+    "href": "observations.html#the-dominant-failure-mode-here-is-basal-and-root-decay-not-branch-failure",
+    "title": "Observations",
+    "section": "1. The dominant failure mode here is basal and root decay, not branch failure",
+    "text": "1. The dominant failure mode here is basal and root decay, not branch failure\nOf the 388 trees inventoried, 34 carry a note describing rot, decay, hollowing, or soft wood, and 30 of those are rated Poor. A further 16 note mushrooms, conks, or fungal infection — 14 of them Poor. Reading the notes themselves, the overwhelming majority of these observations are located at the base of the tree or on the root collar, not in the crown.\nThis matters more than the raw count suggests. Crown deadwood and branch defects are pruning problems. Fungal fruiting bodies at the root collar on a mature tree generally indicate decay in the structural root plate or butt, and the failure mode associated with them is whole-tree failure — the tree comes over at the base, usually in a saturated-soil wind event, often with little warning. These are the trees that should be assessed first, and a small number of them likely warrant resistance drilling or sonic tomography rather than visual assessment alone.\n15 entries separately note leaning, slanting, uplift, or instability. Lean on a tree that also shows basal decay is a materially different finding than lean alone.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#three-small-sites-are-in-categorically-worse-condition-and-soft-ground-connects-them",
+    "href": "observations.html#three-small-sites-are-in-categorically-worse-condition-and-soft-ground-connects-them",
+    "title": "Observations",
+    "section": "2. Three small sites are in categorically worse condition, and soft ground connects them",
+    "text": "2. Three small sites are in categorically worse condition, and soft ground connects them\n\n\n                            \n                                            \n\n\nFigure 12. Share of each site’s trees rated poor, dead, or stump. Red marks sites at or above 50%, amber 30-50%. Site totals are small at the top of this chart — treat the ordering as a pointer, not a precise ranking.\nRA, JR, LI together hold only 41 trees, but 58.5% of them are in poor condition, dead, or already a stump — against 27.3% inventory-wide. RA is the sharpest signal in the dataset: 12 trees, 0 of them rated Good. It also contains the two largest trees in the inventory (77 in. and 60 in. DBH), both rated Poor.\nThe surveyor notes at these three sites repeatedly describe ground conditions rather than tree conditions — “very soft ground”, “softer ground”, “roots are rotted sallow ground slanting tree”, “water in it, holes”, “signs of uplifting with soft ground”. That is a coherent picture: saturated or poorly drained soil, compromised root anchorage, and root-plate decay following from it. If these sites sit on low ground near the creek or in a drainage path, the trees are not failing independently — they share a cause, and treating them as 41 separate tree problems will miss it.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#decline-scales-with-diameter-this-is-an-over-mature-cohort",
+    "href": "observations.html#decline-scales-with-diameter-this-is-an-over-mature-cohort",
+    "title": "Observations",
+    "section": "3. Decline scales with diameter — this is an over-mature cohort",
+    "text": "3. Decline scales with diameter — this is an over-mature cohort\n\n\n\n\n\n\n\n\nTree Condition\nTrees\nGood\nFair\nPoor\nDead\nStump\nPoor %\n\n\nDBH class\n\n\n\n\n\n\n\n\n\n\n\n20 in and under\n56\n36\n8\n9\n3\n0\n16.1\n\n\n21-30 in\n185\n111\n30\n30\n6\n8\n16.2\n\n\n31-40 in\n108\n59\n14\n26\n6\n3\n24.1\n\n\nover 40 in\n38\n20\n4\n10\n2\n2\n26.3\n\n\n\n\n\n\n\nTable 6. Condition by diameter class.\nThe share rated Poor climbs steadily with diameter — 16.2% in the 21-30 in. class against 26.3% in the over-40-inch class. This is the expected signature of a maturing even-aged stand, and it has a planning consequence: the inventory’s most valuable trees, in canopy and in ecosystem terms, are also the ones generating the risk. The management question is not whether to remove large trees but which large trees can be retained with mitigation.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#lr-fungal-infection-and-inosculation",
+    "href": "observations.html#lr-fungal-infection-and-inosculation",
+    "title": "Observations",
+    "section": "4. LR: fungal infection and inosculation",
+    "text": "4. LR: fungal infection and inosculation\n\n\n\n\n\n\nField observation. The survey team noted a significant number of trees at LR with fungal infections, and separately a significant number of trees showing inosculation — two trees of different species fused together at the trunk or branch.\n\n\n\nNeither pattern is well captured in the per-tree records for LR, and that gap is itself worth noting. In the data, LR looks like one of the healthier sites: 27 trees, 0 rated Poor, a 14.8% decline rate. Only one note at the site records a fused stem (“Merged Birch and oak tree”). The field observation and the per-tree data therefore disagree, and the field observation should be treated as the more reliable of the two until LR is re-walked.\nThe two findings carry different weight. The fungal infections at LR should be investigated — the site’s apparent health in the data may be masking early decay that was not recorded tree by tree, and a site-level walk-through is far cheaper than re-inventorying. Inosculation is not in itself a defect. Fused stems of different species are uncommon enough to be of interest and are often structurally sound; the concern arises only where the union includes trapped bark, which will split as the stems load up. These are worth documenting individually at the next visit rather than being treated as a hazard class.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#suspected-beech-leaf-disease-at-rc",
+    "href": "observations.html#suspected-beech-leaf-disease-at-rc",
+    "title": "Observations",
+    "section": "5. Suspected Beech Leaf Disease at RC",
+    "text": "5. Suspected Beech Leaf Disease at RC\n\n\n\n\n\n\nField observation. An arborist observed Beech Leaf Disease at RC.\n\n\n\nThe inventory data is consistent with this: 4 entries at RC record foliage symptoms rather than structural ones — “Possible leaf disease?”, “spotting on leaveS”, “Leaves are spotting, some damage to trunk”, and “Leaves are missing on Canopy tips indicating vascular health issues”. Beech Leaf Disease is associated with a foliar nematode, it has been spreading through the mid-Atlantic, and it kills beech over a span of years rather than decades. Beech is present in the survey area, and RC is already the site with the largest count of poor-condition trees.\nThis should be reported to the Delaware Forest Service, which tracks the disease’s spread, and the beech component at RC should be identified and monitored. There is no established cure; management is a matter of monitoring, retaining what stays sound, and planning for replacement.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#ivy-load-is-concentrated-at-one-site",
+    "href": "observations.html#ivy-load-is-concentrated-at-one-site",
+    "title": "Observations",
+    "section": "6. Ivy load is concentrated at one site",
+    "text": "6. Ivy load is concentrated at one site\n10 entries note ivy or vines, 8 of them at RC. Ivy is a compounding problem rather than a primary one: it conceals the trunk from inspection (so defects go unrecorded), adds evergreen sail area and ice load to trees that are already structurally compromised, and competes at the root zone. Severing vines at the base is among the cheapest interventions available and immediately improves the quality of the next inspection.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#already-past-saving-31-entries",
+    "href": "observations.html#already-past-saving-31-entries",
+    "title": "Observations",
+    "section": "7. Already past saving: 31 entries",
+    "text": "7. Already past saving: 31 entries\n18 standing dead trees and 13 stumps make up 8.0% of the inventory, spread fairly evenly across sites rather than clustered. Standing dead trees are a retention decision, not automatically a removal decision — a dead stem away from any target is valuable wildlife habitat — but each one needs a target assessment, because a dead tree over a trail is a different object than a dead tree in a thicket.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#general-maintenance",
+    "href": "observations.html#general-maintenance",
+    "title": "Observations",
+    "section": "General maintenance",
+    "text": "General maintenance\n\nThe bridge in RC has dry rot and multiple holes in the walking surface. It should be repaired for the safety of hikers.\nThe bridge leading from LS to S is a piece of rotting wood and should be replaced or repaired.\nThere is no signage on either side of the trail connecting the park to the bottom of the reservoir. A sign should be added at both ends.\nThe playground with the swings has a heavy growth of mushrooms. The cause should be identified; rotting mulch is the likely source and should be replaced.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#overgrown-trails",
+    "href": "observations.html#overgrown-trails",
+    "title": "Observations",
+    "section": "Overgrown trails",
+    "text": "Overgrown trails\n\nRB to the neighborhood — an overgrown trail that still carries signage at both ends, shown on the map as Overgrown Trail with signage. Either clear the trail or remove the signs at RB and at the neighborhood end.\nRB to RA — a second overgrown trail, with no signage, shown on the map as Overgrown Trail without signage. A tree appears to have fallen across it, after which the trail grew over. Add a sign and clear the trail.\nIf these trails are not restored, they should be removed from the trail map rather than left as routes that no longer exist on the ground.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#general-notes",
+    "href": "observations.html#general-notes",
+    "title": "Observations",
+    "section": "General notes",
+    "text": "General notes\n\nOff-leash dogs. Many people were seen walking dogs off-leash, and at least five dog fights broke out during the inventory, despite clear signage requiring dogs to be leashed in the park. The signage exists; enforcement or a different intervention is what is missing.\nOutdated trail maps. Both Google Maps and Apple Maps show an out-of-date picture of the Redd Trail. This is a public-facing problem — visitors are routed onto trails that are overgrown or that no longer follow the mapped alignment. The City should submit corrections to both providers. Google Maps needs substantial remapping regardless; Apple Maps needs it if the overgrown trails above are not restored.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#immediate-tree-work-this-season",
+    "href": "observations.html#immediate-tree-work-this-season",
+    "title": "Observations",
+    "section": "Immediate — tree work this season",
+    "text": "Immediate — tree work this season\n\n\n\n\n\n\n\n\n#\nAction\nWhy\n\n\n\n\n1\nLevel 2 assessment of the RA, JR, LI cluster (41 trees)\nHighest decline concentration in the inventory, large stems, and notes pointing to saturated soil and root-plate failure. Start with the 77 in. and 60 in. stems at RA.\n\n\n2\nArborist review of the poor-condition trees at Rittenhouse Park (RH-P)\nThe survey team’s only request for the park.\n\n\n3\nTarget assessment of all 18 standing dead trees\nRemove where a failure would strike a trail, bench, or parking area; retain as habitat where it would not. A half-day exercise with the existing GPS points.\n\n\n4\nBasal inspection of every tree noted with fungal fruiting bodies (16 trees)\nRoot-collar conks on mature stems indicate whole-tree failure potential, not a pruning need. A subset will justify decay-detection instrumentation.\n\n\n5\nInvestigate the fungal infections reported at LR\nReported in the field but not reflected in LR’s per-tree records, which currently show the site as healthy. Resolve the discrepancy before the next cycle.\n\n\n6\nConfirm Beech Leaf Disease at RC and report it to the Delaware Forest Service\nIdentify the beech component at RC and begin monitoring. No cure exists, so early identification drives the replacement plan.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#park-and-trail-maintenance-redd-trail",
+    "href": "observations.html#park-and-trail-maintenance-redd-trail",
+    "title": "Observations",
+    "section": "Park and trail maintenance — Redd Trail",
+    "text": "Park and trail maintenance — Redd Trail\n\n\n\n\n\n\n\n\n#\nAction\nWhy\n\n\n\n\n7\nRepair the RC bridge\nDry rot and multiple holes in the walking surface. A direct hiker-safety hazard.\n\n\n8\nReplace or repair the LS-to-S bridge\nCurrently a piece of rotting wood.\n\n\n9\nAdd signage at both ends of the park-to-reservoir connector\nUnsigned on both sides today.\n\n\n10\nIdentify the cause of the mushroom growth at the swing playground and replace the mulch\nHeavy fungal growth in a children’s play surface; rotting mulch is the likely cause and is cheap to replace.\n\n\n11\nClear the RB-to-neighborhood trail, or remove its signage at both ends\nSigned but impassable — the worst of both options for a visitor.\n\n\n12\nClear the RB-to-RA trail and sign it, starting with the fallen tree across it\nUnsigned and overgrown; the fallen tree is the root cause.\n\n\n13\nEnforce the existing on-leash requirement\nAt least five dog fights during the inventory period. The signage is already in place.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#mapping",
+    "href": "observations.html#mapping",
+    "title": "Observations",
+    "section": "Mapping",
+    "text": "Mapping\n\n\n\n\n\n\n\n\n#\nAction\nWhy\n\n\n\n\n14\nSubmit trail corrections to Google Maps and Apple Maps\nBoth carry an outdated Redd Trail alignment, routing visitors onto trails that are overgrown or gone.\n\n\n15\nRe-map any trail that is not restored\nIf the two overgrown trails stay overgrown, remove them from the official and third-party maps rather than leaving them mapped.",
+    "crumbs": [
+      "Observations"
+    ]
+  },
+  {
+    "objectID": "observations.html#longer-term",
+    "href": "observations.html#longer-term",
+    "title": "Observations",
+    "section": "Longer term",
+    "text": "Longer term\n\n\n\n\n\n\n\n\n#\nAction\nWhy\n\n\n\n\n16\nInvestigate drainage at RA, JR, and LI\nIf soft ground is the common cause, a drainage or soil-decompaction intervention addresses an entire cluster rather than individual trees. Worth a site visit with someone who knows the stormwater layout.\n\n\n17\nSever ivy and vines at the base, starting at RC\nImproves inspection quality and removes ice and wind load from already-compromised stems. Low skill, high return.\n\n\n18\nEstablish a replacement planting program\nThe over-mature profile and the 106 trees already in decline mean canopy replacement cannot wait for the next inventory.\n\n\n19\nShorten the re-inventory interval for the 106 poor / dead / stump trees\nAnnual or biennial for that subset, 3-5 years for the healthy population, rather than one interval for everything.\n\n\n20\nIntegrate with the city GIS and stormwater layers\nLets trail resurfacing, de-icing, and drainage work be planned against root zones instead of around them.\n\n\n\n\n\n\n\n\n\nImportantIf only one thing happens\n\n\n\nWalk the 41 trees at RA, JR, LI with a certified arborist, and confirm the Beech Leaf Disease observation at RC while on site. That addresses the highest-risk cluster and the one finding with the potential to change the species composition of the whole trail.",
+    "crumbs": [
+      "Observations"
     ]
   }
 ]
