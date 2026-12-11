@@ -1,34 +1,37 @@
 project:
   type: website
   output-dir: docs
-
+  render:
+  - index.qmd
+  - method.qmd
+  - inventoryInsights.qmd
+  - summary.qmd
+  - observations.qmd
+  - appendix.qmd
 website:
-  title: "Significant Tree Inventory for Newark Parks and Recreation (December 2025)"
-
+  title: "Significant Tree Inventory for Newark Parks and Recreation (July\u2013November\
+    \ 2026)"
   sidebar:
-    style: "docked"
+    style: docked
     search: true
     collapse-level: 1
     contents:
-      - href: index.qmd
-        text: Motivation
-
-      - href: method.qmd
-        text: Method
-
-      - href: inventoryInsights.qmd
-        text: Insights
-
-      - href: summary.qmd
-        text: Summary
-
-      - href: appendix.qmd
-        text: Appendix
-
+    - href: index.qmd
+      text: Motivation
+    - href: method.qmd
+      text: Method
+    - href: inventoryInsights.qmd
+      text: Insights
+    - href: summary.qmd
+      text: Summary
+    - href: observations.qmd
+      text: Observations
+    - href: appendix.qmd
+      text: Appendix
 format:
   html:
     theme:
-      - cosmo
-      - brand
+    - cosmo
+    - brand
     css: styles.css
     toc: true

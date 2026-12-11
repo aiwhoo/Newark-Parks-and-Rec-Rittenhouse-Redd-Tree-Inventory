@@ -8,6 +8,15 @@ import yaml
 
 with open("data/processing_stats.yml") as f:
     stats = yaml.safe_load(f)
+
+# Height-to-diameter outliers, cited in the Tree Inventory Simulator section
+# below as the error mode the simulator is designed to demonstrate.
+import pandas as pd
+
+_trees = pd.read_csv("data/processedTreeData.csv")
+slender_n_method = int(
+    (_trees["Tree Height"] / _trees["DBH"].replace(0, float("nan")) > 6.5).sum()
+)
 ```
 
 ## Data Collection Tools and Procedure
@@ -107,6 +116,16 @@ To ensure data quality, the following checks were implemented:
 - Verification of GPS accuracy by comparing recorded coordinates to known site landmarks.
 - `{python} stats['duplicate_rows_removed']` duplicate entries were found and removed during data cleaning (out of `{python} stats['total_raw_rows']` raw records), along with correction of obvious data entry errors.
 
+### Tree Inventory Simulator
+
+Training a surveyor on a live site is expensive: it needs an instructor, good weather, and trees that happen to present the problem being taught. To cover that gap, this project produced the **[Tree Inventory Simulator](https://aiwhoo.github.io/TreeInventorySimulator/)**, a browser-based tool that lets students work through a forest survey before they ever carry equipment into one.
+
+Students can vary the parameters of the exercise --- the density and layout of the stand, the height of individual trees, and the position from which a measurement is taken --- and see how each choice changes the result. Two lessons it is built to teach map directly onto the limitations observed in this season's data:
+
+- **Where you stand changes what you measure.** Height taken with a tangent gauge is sensitive to the distance and ground slope between the surveyor and the tree. The `{python} slender_n_method` entries in this inventory with implausibly high height-to-diameter ratios are the signature of that error, and the simulator lets a student produce it deliberately and then correct it.
+- **Route planning is part of the method.** Working a stand efficiently --- in what order, from which approach --- determines how much of a site gets covered in a day and how consistently. Letting students experiment with this in a simulator is considerably cheaper than discovering it mid-survey.
+
+The simulator is open to anyone and requires no installation or account. It is recommended as a prerequisite for new surveyors in future inventory cycles, ahead of the on-site calibration exercise described above.
 
 ---
 

@@ -1,5 +1,6 @@
 ---
-title: Significant Tree Inventory for Newark Parks and Recreation (December 2026)
+title: "Significant Tree Inventory for Newark Parks and Recreation (July\u2013November\
+  \ 2026)"
 subtitle: An Inventory of Tree Resources in Rittenhouse Park and Along the Redd Trail
 author:
 - name: Adrianna Jackson

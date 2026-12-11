@@ -1,56 +1,394 @@
-Site,Tree ID,Tree Height,Latitude,Longitude,DBH,Spread 1,Spread 2,Tree Condition,Notes,Type of Significant Trees,Multi-branch?,Average Spread
-RH-P,57,5,39.657521,-75.75659,29,0,0,Stump,,Large mature tree,No,0.0
-RH-P,56,168,39.657547,-75.756559,34,59,45,Poor,Rot at bottom,Large mature tree,No,52.0
-RH-P,55,147,39.657466,-75.756489,29,45,60,Good,,Large mature tree,No,52.5
-RH-P,54,143,39.657543,-75.75649,32,55,35,Poor,possible Carpenter ants,Large mature tree,No,45.0
-RH-P,53,138,39.65745,-75.756574,24,45,55,Good,,Large mature tree,No,50.0
-RH-P,52,165,39.657478,-75.756563,31,45,100,Poor,,Large mature tree,No,72.5
-RH-P,51,134,39.657455,-75.756716,29,45,47,Poor,,Large mature tree,No,46.0
-RH-P,50,157,39.657391,-75.7565,42,65,60,Poor,"Mushrooms at base, and small rot.",Large mature tree,No,62.5
-RH-P,49,165,39.657386,-75.756359,40,65,143,Good,,Large mature tree,No,104.0
-RH-P,48,148,39.657211,-75.756545,51,65,130,Good,Multi branch,Large mature tree,Yes,97.5
-RH-P,47,136,39.657256,-75.756582,31,25,30,Poor,Rot making it poor,Large mature tree,No,27.5
-RH-P,46,131,39.65716,-75.75655,31,62,40,Good,Sample 2 estimate,Large mature tree,No,51.0
-RH-P,45,158,39.657086,-75.75645,39,42,58,Fair,Sample 2 estimate,Large mature tree,No,50.0
-RH-P,44,148,39.657126,-75.756283,41,53,47,Fair,,Large mature tree,No,50.0
-RH-P,43,146,39.657063,-75.756251,31,53,47,Good,,Large mature tree,No,50.0
-RH-P,42,157,39.657078,-75.756272,31,35,40,Good,Sample 2 estimate,Large mature tree,No,37.5
-RH-P,41,128,39.65708,-75.75644,20,31,45,Poor,,Large mature tree,No,38.0
-RH-P,40,156,39.656993,-75.756378,54,31,45,Fair,"Sample 2 estimate, significant moss and leaning making it fair.",Large mature tree,No,38.0
-RH-P,39,149,39.657033,-75.756557,38,85,42,Good,,Large mature tree,No,63.5
-RH-P,38,142,39.656886,-75.756625,44,78,45,Good,Sample 2 estimate,Large mature tree,No,61.5
-RH-P,37,137,39.65669,-75.756682,43,53,40,Poor,Sample 2 estimate,Large mature tree,No,46.5
-RH-P,36,137,39.656417,-75.757023,32,26,30,Good,Sample 2 estimate,Large mature tree,No,28.0
-RH-P,35,124,39.655776,-75.757309,29,45,32,Good,Spread 2 estimate,Large mature tree,No,38.5
-RH-P,34,128,39.65585,-75.75726,24,24,24,Good,Spread 2 estimate,Large mature tree,No,24.0
-RH-P,33,190,39.655439,-75.757248,44,62,58,Good,,Large mature tree,No,60.0
-RH-P,32,150,39.655282,-75.757193,33,58,42,Good,Estimate both spreads,Large mature tree,No,50.0
-RH-P,31,85,39.655375,-75.757146,29,38,42,Good,Estimate both spreads,Large mature tree,No,40.0
-RH-P,30,58,39.655373,-75.757147,24,23,25,Good,,Large mature tree,No,24.0
-RH-P,29,98,39.655397,-75.757198,20,42,13,Good,Estimate spread 2,Large mature tree,No,27.5
-RH-P,28,58,39.655408,-75.757149,41,46,42,Good,estimate on height,Large mature tree,No,44.0
-RH-P,27,42,39.655538,-75.757173,27,22,27,Good,,Large mature tree,No,24.5
-RH-P,25,144,39.655541,-75.757133,30,72,42,Good,,Large mature tree,No,57.0
-RH-P,24,144,39.655583,-75.75714,19,33,58,Good,Spread 2 is an estimate,Large mature tree,No,45.5
-RH-P,23,146,39.655603,-75.757181,30,27,61,Good,,Large mature tree,No,44.0
-RH-P,22,147,39.655666,-75.757139,31,45,30,Good,Has holes and burrows at the bottom,Large mature tree,No,37.5
-RH-P,21,133,39.655741,-75.757124,32,59,36,Good,,Large mature tree,No,47.5
-RH-P,20,157,39.655886,-75.757076,27,33,41,Good,,Large mature tree,No,37.0
-RH-P,18,112,39.655742,-75.757105,20,27,30,Good,,Large mature tree,No,28.5
-RH-P,17,153,39.655774,-75.757077,24,26,31,Good,,Large mature tree,No,28.5
-RH-P,16,138,39.656098,-75.756991,22,43,33,Good,,Large mature tree,No,38.0
-RH-P,15,147,39.655825,-75.757108,41,61,40,Good,Multi branch,Large mature tree,Yes,50.5
-RH-P,14,131,39.655872,-75.757094,24,32,51,Good,,Large mature tree,No,41.5
-RH-P,13,59,39.655893,-75.757091,17,41,41,Good,,Large mature tree,No,41.0
-RH-P,12,131,39.655983,-75.757122,27,32,40,Good,,Large mature tree,No,36.0
-RH-P,11,111,39.656111,-75.757219,40,22,22,Good,Estimate the spread since tree is on creek line.,Large mature tree,No,22.0
-RH-P,10,99,39.656345,-75.757049,27,45,45,Good,Second sample is an estimate.,Large mature tree,No,45.0
-RH-P,9,50,39.656205,-75.757026,21,21,23,Poor,Damaged and bulging.,Large mature tree,No,22.0
-RH-P,8,68,39.656265,-75.757091,21,32,32,Good,Second spread is an estimate since tree is overlooking creek.,Large mature tree,No,32.0
-RH-P,7,95,39.656214,-75.757172,15,37,36,Good,Spread 2 is an estimate because the tree is looking over a creek.,Large mature tree,No,36.5
-RH-P,6,143,39.656032,-75.757058,24,57,67,Fair,Missing bark.,Large mature tree,No,62.0
-RH-P,5,140,39.656165,-75.757025,35,70,72,Good,,Large mature tree,No,71.0
-RH-P,4,128,39.656208,-75.756989,16,36,40,Good,,Large mature tree,No,38.0
-RH-P,3,136,39.656256,-75.757,22,43,56,Good,,Large mature tree,No,49.5
-RH-P,2,158,39.656215,-75.756795,29,52,55,Good,,Large mature tree,No,53.5
-RH-P,1,154,39.656232,-75.755755,33,66,82,Good,Estimate on spread 2,Large mature tree,No,74.0
+Survey Date,Surveyor Name,Site,Tree ID,Tree Height,Latitude,Longitude,DBH,Spread 1,Spread 2,Tree Condition,Multi-branch?,Estimated?,Species,Notes,Average Spread,Type of Significant Trees,Estimated Fields
+2026-11-14T20:36:21.000Z,Matt,RH-P,RH-P-026-2026,112.0,39.656283,-75.756964,26.0,46.0,61.0,Good,No,No,,Baby Poison ivy,53.5,Large mature tree,
+2026-11-14T20:51:53.000Z,Matt,RH-P,RH-P-019-2026,109.0,39.655802,-75.757016,24.0,45.0,54.0,Good,No,No,,,49.5,Large mature tree,
+2026-11-14T17:01:34.000Z,Matt,JRC,JRC-006-2026,14.0,39.700774,-75.744508,44.0,,,Stump,No,No,,,,Large mature tree,
+2026-11-14T16:24:56.000Z,Matt,RB,RB-019-2026,60.0,39.702811,-75.742751,20.0,40.0,48.0,Good,No,No,,,44.0,Large mature tree,
+2026-11-14T16:49:11.000Z,Matt,RC,RC-062-2026,112.0,39.710818,-75.739054,36.0,60.0,46.0,Poor,No,No,,Seems damaged and dying,53.0,Large mature tree,
+2026-11-14T14:57:25.000Z,Matt,LR,LR-022-2026,90.0,39.699017,-75.741007,20.0,43.0,40.0,Good,No,No,,,41.5,Large mature tree,
+2026-11-14T15:12:03.000Z,Matt,LE,LE-009-2026,85.0,39.699556,-75.740522,28.0,57.0,63.0,Good,No,No,,,60.0,Large mature tree,
+2026-11-14T15:16:49.000Z,Matt,LE,LE-011-2026,70.0,39.699691,-75.740632,20.0,43.0,40.0,Good,No,Yes,,,41.5,Large mature tree,Spread Sample 2
+2026-11-14T15:21:18.000Z,Matt,LE,LE-014-2026,105.0,39.699983,-75.74085,29.0,42.0,50.0,Good,No,No,,,46.0,Large mature tree,
+2026-11-14T15:31:35.000Z,Matt,LE,LE-022-2026,126.0,39.70051,-75.740014,40.0,64.0,60.0,Fair,No,No,,,62.0,Large mature tree,
+2026-11-14T15:35:42.000Z,Matt,LE,LE-026-2026,85.0,39.700699,-75.740223,31.0,56.0,56.0,Good,No,No,,,56.0,Large mature tree,
+2026-11-14T16:07:11.000Z,Matt,RA,RA-005-2026,100.0,39.702726,-75.742485,25.0,75.0,40.0,Poor,No,Yes,,"Bulging, invasive species",57.5,Large mature tree,Spread Sample 2
+2026-11-14T14:42:42.000Z,Matt,LI,LI-003-2026,111.0,39.699191,-75.743716,24.0,56.0,21.0,Poor,No,No,,Mushrooms at base,38.5,Large mature tree,
+2026-10-14T17:23:11.000Z,Matt,RC,RC-066-2026,110.0,39.711626,-75.738595,31.0,41.0,63.0,Good,No,Yes,,Has another tree next to it (sibling tree?),52.0,Large mature tree,Spread Sample 2
+2026-10-14T17:29:12.000Z,Matt,RC,RC-067-2026,112.0,39.711842,-75.738912,25.0,49.0,46.0,Good,No,Yes,,"RE RC-068 - it had initially been inventoried, but later removed so it is not included in this dataset.",47.5,Large mature tree,Spread Sample 2
+2026-10-14T17:39:00.000Z,Matt,RC,RC-069-2026,102.0,39.711978,-75.738926,21.0,45.0,53.0,Poor,No,Yes,,Possible leaf disease?,49.0,Large mature tree,Spread Sample 2
+2026-10-14T17:47:12.000Z,Matt,RC,RC-070-2026,84.0,39.712172,-75.738905,21.0,58.0,42.0,Fair,No,Yes,,spotting on leaveS,50.0,Large mature tree,Spread Sample 2
+2026-10-14T17:55:55.000Z,Matt,RC,RC-071-2026,71.0,39.712454,-75.738973,46.0,53.0,45.0,Poor,Yes,No,,"Rot in branch,, mushrooms in tree split. Crown dieback",49.0,Large mature tree,
+2026-10-14T18:02:23.000Z,Matt,RC,RC-072-2026,85.0,39.712995,-75.739228,29.0,35.0,56.0,Poor,No,No,,"Ivy and brush needs to be cleaned off it. Leaves are spotting, some damage to trunk",45.5,Large mature tree,
+2026-10-14T14:31:02.000Z,Matt,RC,RC-043-2026,120.0,39.708864,-75.740171,19.0,38.0,41.0,Good,No,Yes,,,39.5,Large mature tree,Spread Sample 2
+2026-10-14T14:36:10.000Z,Matt,RC,RC-044-2026,130.0,39.708903,-75.740129,24.0,40.0,41.0,Good,No,Yes,,,40.5,Large mature tree,Spread Sample 2
+2026-10-14T14:40:50.000Z,Matt,RC,RC-045-2026,122.0,39.708923,-75.740096,25.0,72.0,28.0,Poor,No,Yes,,"Holes in wood, maybe struck by lightning",50.0,Large mature tree,Spread Sample 2
+2026-10-14T14:48:23.000Z,Matt,RC,RC-046-2026,6.0,39.70905,-75.740066,37.0,0.0,0.0,Stump,No,No,,,0.0,Large mature tree,
+2026-10-14T14:50:46.000Z,Matt,RC,RC-047-2026,115.0,39.709093,-75.740018,20.0,43.0,39.0,Good,No,Yes,,,41.0,Large mature tree,Spread Sample 2
+2026-10-14T14:53:51.000Z,Matt,RC,RC-048-2026,151.0,39.709064,-75.739942,51.0,58.0,58.0,Good,No,Yes,,,58.0,Large mature tree,Spread Sample 2
+2026-10-14T14:59:08.000Z,Matt,RC,RC-049-2026,130.0,39.709166,-75.739952,18.0,27.0,25.0,Poor,No,Yes,,"Poison ivy, hollowtree, significant rotting",26.0,Large mature tree,Spread Sample 2
+2026-10-14T15:04:23.000Z,Matt,RC,RC-050-2026,141.0,39.709173,-75.739923,35.0,37.0,33.0,Poor,Yes,Yes,,Rotting at split? Some rotting at base,35.0,Large mature tree,Spread Sample 2
+2026-10-14T15:08:41.000Z,Matt,RC,RC-051-2026,120.0,39.70921,-75.739911,20.0,44.0,28.0,Fair,No,Yes,,Damage at lower ground,36.0,Large mature tree,Spread Sample 2
+2026-10-14T15:11:42.000Z,Matt,RC,RC-052-2026,127.0,39.70926,-75.739858,21.0,35.0,11.0,Fair,No,Yes,,Needs clearingaround base,23.0,Large mature tree,Spread Sample 2
+2026-10-14T15:15:49.000Z,Matt,RC,RC-053-2026,123.0,39.709365,-75.739714,20.0,22.0,31.0,Fair,No,Yes,,"Some small damage to base, fallen branchea",26.5,Large mature tree,Spread Sample 2
+2026-10-14T15:17:53.000Z,Matt,RC,RC-054-2026,126.0,39.709357,-75.739691,27.0,41.0,25.0,Good,No,Yes,,,33.0,Large mature tree,Spread Sample 2
+2026-10-14T15:22:47.000Z,Matt,RC,RC-055-2026,141.0,39.709441,-75.739562,49.0,76.0,66.0,Good,No,Yes,,,71.0,Large mature tree,Spread Sample 2
+2026-10-14T15:28:10.000Z,Matt,RC,RC-056-2026,146.0,39.709536,-75.739436,55.0,60.0,30.0,Poor,Yes,Yes,,"Wood destroying insects, rot",45.0,Large mature tree,Spread Sample 2
+2026-10-14T15:33:20.000Z,Matt,RC,RC-057-2026,130.0,39.709715,-75.739307,27.0,39.0,34.0,Poor,No,Yes,,"Fungal infection, sap leaking out",36.5,Large mature tree,Spread Sample 2
+2026-10-14T15:39:57.000Z,Matt,RC,RC-058-2026,116.0,39.710147,-75.739107,29.0,41.0,17.0,Fair,No,Yes,,Some damage to bark,29.0,Large mature tree,Spread Sample 2
+2026-10-14T15:43:31.000Z,Matt,RC,RC-059-2026,141.0,39.710198,-75.739224,39.0,87.0,45.0,Poor,No,Yes,,"Fungal infection, graffiti, mold spores at base",66.0,Large mature tree,Spread Sample 2
+2026-10-14T15:47:05.000Z,Matt,RC,RC-060-2026,146.0,39.710245,-75.739224,45.0,71.0,48.0,Poor,No,Yes,,Damage and rot,59.5,Large mature tree,Spread Sample 2
+2026-10-14T15:50:00.000Z,Matt,RC,RC-061-2026,136.0,39.71039,-75.739154,28.0,44.0,22.0,Poor,No,Yes,,"Rot,sap leaking, possible fungal",33.0,Large mature tree,Spread Sample 2
+2026-10-14T15:59:02.000Z,Matt,RC,RC-062-2026,143.0,39.710747,-75.739094,31.0,43.0,43.0,Fair,No,Yes,,,43.0,Large mature tree,Spread Sample 1
+2026-10-14T16:03:25.000Z,Matt,RC,RC-063-2026,140.0,39.710853,-75.73906,37.0,30.0,30.0,Dead,No,No,,Ivy,30.0,Large mature tree,
+2026-10-14T16:06:31.000Z,Matt,RC,RC-064-2026,139.0,39.71088,-75.738985,24.0,39.0,27.0,Fair,No,Yes,,,33.0,Large mature tree,Spread Sample 2
+2026-10-14T16:09:32.000Z,Matt,RC,RC-065-2026,130.0,39.711463,-75.738804,25.0,,,Dead,No,No,,Dead,,Large mature tree,
+2026-08-04T14:04:18.000Z,Other,LI,LI-004-2026,65.0,39.699304,-75.743665,31.6,25.0,55.0,Poor,No,No,,"Rotting at base with mushroom surrounding the base and on the bark.
+
+Previously tagged 41",40.0,Large mature tree,
+2026-08-04T14:07:23.000Z,Other,LI,LI-005-2026,96.0,39.699508,-75.743796,33.0,30.0,10.0,Poor,No,No,,Roots are rotted sallow ground slanting tree no mushrooms.,20.0,Large mature tree,
+2026-08-04T14:09:15.000Z,Other,LI,LI-006-2026,72.0,39.699457,-75.743808,25.0,66.0,33.0,Fair,No,No,,,49.5,Large mature tree,
+2026-08-04T14:11:31.000Z,Other,LI,LI-007-2026,32.4,39.699578,-75.743898,30.0,0.0,0.0,Stump,No,No,,Stump and no spreads rotting and splitting.,0.0,Large mature tree,
+2026-08-04T14:17:55.000Z,Other,LI,LI-008-2026,103.0,39.699708,-75.743933,25.6,30.0,,Fair,No,No,,Sample 2 is an estimate,30.0,Large mature tree,
+2026-08-04T14:20:23.000Z,Other,LI,LI-009-2026,105.0,39.699586,-75.74388,20.0,37.0,,Fair,No,No,,Sample 2 estimate,37.0,Large mature tree,
+2026-08-04T14:22:31.000Z,Other,LI,LI-010-2026,64.0,39.699691,-75.743909,16.0,22.0,,Poor,No,No,,Significant graffiti mushrooms on the rightsides. Spread 2 estimate,22.0,Large mature tree,
+2026-08-04T14:24:31.000Z,Other,LI,LI-011-2026,88.0,39.699781,-75.743989,43.0,,,Dead,No,No,,Dead tree mushrooms everywhere splitting in 2. No spreads. Tree was removed at a later time.,,Large mature tree,
+2026-08-04T14:26:47.000Z,Other,LI,LI-012-2026,86.0,39.699864,-75.743942,44.0,,,Dead,No,No,,No spreads dead tree. Tree was removed at a later time.,,Large mature tree,
+2026-08-04T14:30:14.000Z,Other,LI,LI-013-2026,108.0,39.699903,-75.743874,27.0,15.0,,Fair,No,No,,Spread 2 is an estimate,15.0,Large mature tree,
+2026-08-04T14:37:25.000Z,Other,LI,LI-014-2026,68.0,39.700069,-75.743861,30.2,45.0,,Good,No,No,,Spread 2 estimate,45.0,Large mature tree,
+2026-08-04T14:39:52.000Z,Other,LI,LI-015-2026,52.0,39.700109,-75.743899,26.0,45.0,,Fair,No,No,,Fair since there is leaning. Spread 2 is an estimate,45.0,Large mature tree,
+2026-08-24T13:47:38.000Z,Other,RB,RB-001-2026,80.0,39.701511,-75.744572,22.0,42.0,,Good,No,No,,Spread 2 is an estimate.,42.0,Large mature tree,
+2026-08-24T13:49:26.000Z,Other,RB,RB-002-2026,83.0,39.701457,-75.744501,28.0,42.0,,Poor,No,No,,"Hole in the tree, estimate 2",42.0,Large mature tree,
+2026-08-24T13:51:12.000Z,Other,RB,RB-003-2026,103.0,39.70139,-75.744401,31.8,43.0,55.0,Poor,No,No,,Terminates infested,49.0,Large mature tree,
+2026-08-24T13:53:24.000Z,Other,RB,RB-004-2026,106.0,39.701287,-75.744299,48.0,31.0,28.0,Good,No,No,,,29.5,Large mature tree,
+2026-08-24T13:55:16.000Z,Other,RB,RB-005-2026,121.0,39.701411,-75.744037,33.0,26.0,28.0,Good,No,No,,,27.0,Large mature tree,
+2026-08-24T13:58:22.000Z,Other,RB,RB-006-2026,100.0,39.701555,-75.743878,36.0,35.0,33.0,Poor,No,No,,hole in the tree and multi branch,34.0,Large mature tree,
+2026-08-24T14:00:16.000Z,Other,RB,RB-007-2026,135.0,39.70157,-75.743854,19.0,26.0,24.0,Good,No,No,,,25.0,Large mature tree,
+2026-08-24T14:02:38.000Z,Other,RB,RB-008-2026,90.0,39.701662,-75.743864,22.0,24.0,23.0,Good,No,No,,,23.5,Large mature tree,
+2026-08-24T14:05:01.000Z,Other,RB,RB-009-2026,113.0,39.70174,-75.743873,56.0,35.0,34.0,Good,No,No,,Estimate in diameter multi branch (3 branches big),34.5,Large mature tree,
+2026-08-24T14:07:07.000Z,Other,RB,RB-010-2026,220.0,39.702045,-75.743635,32.0,26.0,24.0,Good,No,No,,,25.0,Large mature tree,
+2026-08-24T14:08:16.000Z,Other,RB,RB-011-2026,123.0,39.70206,-75.743634,23.0,25.0,23.0,Good,No,No,,,24.0,Large mature tree,
+2026-08-24T14:09:24.000Z,Other,RB,RB-012-2026,126.0,39.702062,-75.743627,51.0,25.0,27.0,Good,No,No,,Multi branch,26.0,Large mature tree,
+2026-08-24T14:11:31.000Z,Other,RB,RB-013-2026,131.0,39.702046,-75.743602,,,,Dead,No,No,,Big hole,,Large mature tree,
+2026-08-24T14:13:35.000Z,Other,RB,RB-014-2026,138.0,39.702185,-75.743484,33.0,20.0,15.0,Good,No,No,,,17.5,Large mature tree,
+2026-08-24T14:17:12.000Z,Other,RB,RB-015-2026,132.0,39.702384,-75.743313,20.0,,,Dead,No,No,,Splitting in middle,,Large mature tree,
+2026-08-24T14:20:24.000Z,Other,RB,RB-016-2026,135.0,39.702519,-75.743174,22.0,20.0,18.0,Good,No,No,,,19.0,Large mature tree,
+2026-08-24T14:22:04.000Z,Other,RB,RB-017-2026,146.0,39.702607,-75.74306,37.0,35.0,31.0,Good,No,No,,,33.0,Large mature tree,
+2026-08-24T14:23:24.000Z,Other,RB,RB-018-2026,132.0,39.702594,-75.743,40.0,71.0,65.0,Good,No,No,,,68.0,Large mature tree,
+2026-08-24T14:25:24.000Z,Other,RB,RB-019-2026,108.0,39.702812,-75.742766,20.0,27.0,29.0,Good,No,No,,,28.0,Large mature tree,
+2026-08-24T14:28:16.000Z,Other,RB,RB-020-2026,120.0,39.703145,-75.742778,44.0,27.0,31.0,Good,No,No,,,29.0,Large mature tree,
+2026-08-24T14:30:13.000Z,Other,RB,RB-021-2026,84.0,39.703575,-75.742782,24.0,35.0,27.0,Good,No,No,,,31.0,Large mature tree,
+2026-08-24T14:31:49.000Z,Other,RB,RB-022-2026,99.0,39.703694,-75.742763,20.0,15.0,10.0,Good,No,No,,,12.5,Large mature tree,
+2026-08-24T14:35:00.000Z,Other,RB,RB-023-2026,77.0,39.703731,-75.742659,23.0,26.0,10.0,Good,No,No,,Split in 2,18.0,Large mature tree,
+2026-08-24T14:36:23.000Z,Other,RB,RB-024-2026,75.0,39.703744,-75.74264,21.0,,,Stump,No,No,,,,Large mature tree,
+2026-08-24T14:38:45.000Z,Other,RB,RB-025-2026,72.0,39.703996,-75.742615,22.0,22.0,20.0,Good,No,No,,,21.0,Large mature tree,
+2026-08-24T14:39:20.000Z,Other,RB,RB-026-2026,2.0,39.704036,-75.742603,33.0,,,Stump,No,No,,,,Large mature tree,
+2026-08-24T14:41:19.000Z,Other,RB,RB-027-2026,86.0,39.704067,-75.742583,34.0,25.0,20.0,Good,No,No,,,22.5,Large mature tree,
+2026-08-24T14:42:11.000Z,Other,RB,RB-028-2026,98.0,39.704077,-75.742554,21.0,24.0,23.0,Good,No,No,,,23.5,Large mature tree,
+2026-08-24T14:44:01.000Z,Other,RB,RB-029-2026,108.0,39.704234,-75.742573,26.0,35.0,28.0,Good,No,No,,,31.5,Large mature tree,
+2026-08-24T14:46:07.000Z,Other,RB,RB-030-2026,126.0,39.70432,-75.742272,56.0,45.0,50.0,Good,No,No,,,47.5,Large mature tree,
+2026-08-24T14:47:31.000Z,Other,RB,RB-031-2026,127.0,39.704407,-75.74199,31.0,31.0,27.0,Good,No,No,,,29.0,Large mature tree,
+2026-08-24T14:49:31.000Z,Other,RB,RB-032-2026,124.0,39.704422,-75.74199,38.0,44.0,50.0,Good,No,No,,,47.0,Large mature tree,
+2026-09-24T17:41:42.000Z,Matt,RC,RC-016-2026,106.0,39.706524,-75.739991,20.0,36.0,36.0,Good,No,Yes,,Poison ivy,36.0,Large mature tree,Spread Sample 2
+2026-09-24T17:44:15.000Z,Matt,RC,RC-017-2026,112.0,39.70656,-75.739986,24.0,42.0,42.0,Good,No,Yes,,125,42.0,Large mature tree,Spread Sample 2
+2026-09-24T17:48:33.000Z,Matt,RC,RC-018-2026,130.0,39.706581,-75.739934,26.0,21.0,34.0,Fair,No,Yes,,"Virginia crawler on tree, some signs of healing",27.5,Large mature tree,Spread Sample 2
+2026-09-24T17:49:59.000Z,Matt,RC,RC-019-2026,118.0,39.706602,-75.739904,22.0,28.0,38.0,Good,No,Yes,,Curved top,33.0,Large mature tree,Spread Sample 2
+2026-09-24T17:53:15.000Z,Matt,RC,RC-020-2026,128.0,39.70663,-75.739847,23.0,20.0,20.0,Good,No,Yes,,Some Virginia crawlers on back and back signs of some issue,20.0,Large mature tree,Spread Sample 2
+2026-09-24T17:56:18.000Z,Matt,RC,RC-021-2026,123.0,39.706695,-75.739795,21.0,28.0,28.0,Good,No,Yes,,,28.0,Large mature tree,Spread Sample 2
+2026-09-24T18:02:13.000Z,Matt,RC,RC-022-2026,145.0,39.706705,-75.739705,35.0,50.0,65.0,Poor,No,Yes,,Some small signs of disease. Some big vines. Damage to upper canopy with tree branches broken.,57.5,Large mature tree,Spread Sample 2
+2026-09-24T18:07:20.000Z,Matt,RC,RC-023-2026,124.0,39.706876,-75.739722,20.0,16.0,14.0,Fair,No,Yes,,Weird bent,15.0,Large mature tree,Spread Sample 2
+2026-09-24T18:09:52.000Z,Matt,RC,RC-024-2026,126.0,39.706855,-75.739755,25.0,44.0,44.0,Poor,No,Yes,,Nematodes,44.0,Large mature tree,Spread Sample 2
+2026-09-24T18:17:13.000Z,Matt,RC,RC-025-2026,115.0,39.706953,-75.740161,29.0,46.0,52.0,Good,No,Yes,,,49.0,Large mature tree,Spread Sample 2
+2026-09-24T18:19:29.000Z,Matt,RC,RC-026-2026,141.0,39.70695,-75.740159,32.0,46.0,48.0,Good,No,Yes,,,47.0,Large mature tree,Spread Sample 2
+2026-09-24T18:22:56.000Z,Matt,RC,RC-027-2026,93.0,39.707105,-75.74022,20.0,40.0,60.0,Good,No,Yes,,,50.0,Large mature tree,Spread Sample 2
+2026-09-24T18:27:35.000Z,Matt,RC,RC-028-2026,88.0,39.707279,-75.740247,21.0,51.0,42.0,Good,No,Yes,,,46.5,Large mature tree,Spread Sample 2
+2026-09-24T18:30:49.000Z,Matt,RC,RC-029-2026,107.0,39.707437,-75.740324,26.0,54.0,60.0,Fair,No,Yes,,Tilted,57.0,Large mature tree,Spread Sample 2
+2026-09-24T18:34:04.000Z,Matt,RC,RC-030-2026,102.0,39.707528,-75.740331,30.0,59.0,65.0,Poor,No,Yes,,Multiple signs of infection. Poison ivywrapped around tree.,62.0,Large mature tree,Spread Sample 2
+2026-09-24T18:37:19.000Z,Matt,RC,RC-031-2026,124.0,39.707602,-75.740314,29.0,55.0,65.0,Poor,No,No,,"Disease, some barb wire, bulging",60.0,Large mature tree,
+2026-09-24T18:38:45.000Z,Matt,RC,RC-032-2026,115.0,39.707692,-75.740274,33.0,41.0,41.0,Good,Yes,Yes,,,41.0,Large mature tree,Spread Sample 2
+2026-09-24T18:42:43.000Z,Matt,RC,RC-033-2026,129.0,39.70779,-75.740273,25.0,52.0,35.0,Good,No,Yes,,,43.5,Large mature tree,Spread Sample 2
+2026-09-24T18:48:29.000Z,Matt,RC,RC-034-2026,159.0,39.708078,-75.740231,25.0,45.0,35.0,Poor,No,Yes,,"Mushrooms, ivy growing in tree, canopy disease",40.0,Large mature tree,Spread Sample 2
+2026-09-24T18:53:23.000Z,Matt,RC,RC-035-2026,136.0,39.708216,-75.740232,29.0,39.0,50.0,Poor,No,Yes,,"Multiple infections, missingbark",44.5,Large mature tree,Spread Sample 2
+2026-09-24T18:58:39.000Z,Matt,RC,RC-036-2026,128.0,39.708224,-75.740234,27.0,32.0,60.0,Poor,No,Yes,,Leaves are missing on Canopy tips indicating vascular health issues,46.0,Large mature tree,Spread Sample 2
+2026-09-24T19:01:36.000Z,Matt,RC,RC-037-2026,125.0,39.708379,-75.740233,30.0,61.0,55.0,Poor,No,Yes,,Canopy rot,58.0,Large mature tree,"Spread Sample 1, Spread Sample 2"
+2026-09-24T19:05:33.000Z,Matt,RC,RC-038-2026,133.0,39.708557,-75.740282,21.0,46.0,58.0,Good,No,Yes,,,52.0,Large mature tree,"Spread Sample 1, Spread Sample 2, Tree Height"
+2026-09-24T19:09:51.000Z,Matt,RC,RC-039-2026,133.0,39.708586,-75.740244,31.0,46.0,46.0,Good,Yes,No,,Multi branch,46.0,Large mature tree,
+2026-09-24T19:13:27.000Z,Matt,RC,RC-040-2026,129.0,39.708735,-75.740213,22.0,36.0,58.0,Fair,No,No,,Bulging,47.0,Large mature tree,
+2026-09-24T19:16:27.000Z,Matt,RC,RC-041-2026,127.0,39.708795,-75.740236,26.0,39.0,39.0,Good,No,Yes,,,39.0,Large mature tree,Spread Sample 2
+2026-09-24T19:18:31.000Z,Matt,RC,RC-042-2026,139.0,39.708849,-75.740139,22.0,50.0,50.0,Fair,No,Yes,,Some missing bark and some bulging,50.0,Large mature tree,Spread Sample 2
+2026-09-21T13:56:15.000Z,Ike,RC,RC-008-2026,73.0,39.70622,-75.740099,37.0,79.0,79.0,Good,No,Yes,,,79.0,Large mature tree,Spread Sample 2
+2026-09-21T14:04:02.000Z,Ike,RC,RC-009-2026,96.0,39.706392,-75.740096,19.0,25.0,23.0,Good,No,Yes,,Very tall tree,24.0,Large mature tree,Spread Sample 2
+2026-09-21T14:09:02.000Z,Ike,RC,RC-010-2026,102.0,39.706373,-75.740116,36.0,23.0,23.0,Good,No,Yes,,Behind many thorns,23.0,Large mature tree,Spread Sample 2
+2026-09-21T14:11:03.000Z,Ike,RC,RC-011-2026,69.0,39.706433,-75.740287,20.0,26.0,26.0,Fair,No,Yes,,Soft to the touch,26.0,Large mature tree,Spread Sample 2
+2026-09-21T14:18:11.000Z,Ike,RC,RC-012-2026,87.0,39.706488,-75.740194,20.0,18.0,18.0,Poor,No,Yes,,Rotting and soft to the touch,18.0,Large mature tree,Spread Sample 2
+2026-09-21T14:21:38.000Z,Ike,RC,RC-013-2026,114.0,39.706495,-75.73996,26.0,32.0,32.0,Poor,No,Yes,,Rotting at the base,32.0,Large mature tree,Spread Sample 2
+2026-09-21T14:28:24.000Z,Ike,RC,RC-014-2026,89.0,39.706464,-75.740215,21.0,28.0,28.0,Poor,No,Yes,,Rotting at base,28.0,Large mature tree,Spread Sample 2
+2026-09-21T14:35:48.000Z,Ike,RC,RC-015-2026,144.0,39.70656,-75.740064,21.0,34.0,34.0,Poor,No,Yes,,"Rotting and leaking across tree
+Poison Ivy",34.0,Large mature tree,Spread Sample 2
+2026-08-24T14:51:35.000Z,Other,RB,RB-033-2026,93.0,39.704558,-75.741815,21.7,25.0,30.0,Good,No,No,,,27.5,Large mature tree,
+2026-08-24T14:53:10.000Z,Other,RB,RB-034-2026,104.0,39.704582,-75.741714,23.0,27.0,26.0,Good,No,No,,,26.5,Large mature tree,
+2026-08-24T14:54:45.000Z,Other,RB,RB-035-2026,102.0,39.704654,-75.741548,35.0,45.0,47.0,Good,No,No,,,46.0,Large mature tree,
+2026-08-24T14:56:25.000Z,Other,RB,RB-036-2026,142.0,39.704725,-75.741473,20.0,23.0,26.0,Good,No,No,,,24.5,Large mature tree,
+2026-08-24T14:57:18.000Z,Other,RB,RB-037-2026,120.0,39.704808,-75.741338,35.0,35.0,37.0,Fair,No,No,,,36.0,Large mature tree,
+2026-08-24T14:59:20.000Z,Other,RB,RB-038-2026,16.0,39.704891,-75.741193,19.7,,,Poor,No,No,,Estimate height snaps at top and-leans down,,Large mature tree,
+2026-08-24T15:00:45.000Z,Other,RB,RB-039-2026,72.0,39.704961,-75.741077,20.0,52.0,47.0,Good,No,No,,Multi branch,49.5,Large mature tree,
+2026-08-24T15:01:37.000Z,Other,RB,RB-040-2026,86.0,39.704976,-75.741113,22.0,47.0,45.0,Good,No,No,,,46.0,Large mature tree,
+2026-08-24T15:06:22.000Z,Other,RC,RC-001-2026,121.0,39.705195,-75.741071,32.0,31.0,37.0,Good,No,No,,,34.0,Large mature tree,
+2026-08-24T15:07:53.000Z,Other,RC,RC-002-2026,140.0,39.705188,-75.741064,42.0,41.0,37.0,Good,No,No,,,39.0,Large mature tree,
+2026-08-24T15:09:26.000Z,Other,RC,RC-003-2026,136.0,39.705279,-75.741018,27.0,41.0,47.0,Good,No,No,,,44.0,Large mature tree,
+2026-08-24T15:13:22.000Z,Other,RC,RC-004-2026,74.0,39.705732,-75.740515,24.0,26.0,30.0,Dead,No,No,,Mushrooms insects crawling.,28.0,Large mature tree,
+2026-08-24T15:16:27.000Z,Other,RC,RC-005-2026,81.0,39.705763,-75.740564,20.0,26.0,30.0,Good,No,No,,,28.0,Large mature tree,
+2026-08-24T15:18:17.000Z,Other,RC,RC-006-2026,121.0,39.705808,-75.740338,26.0,54.0,37.0,Good,No,No,,,45.5,Large mature tree,
+2026-08-24T15:20:10.000Z,Other,RC,RC-007-2026,115.0,39.705755,-75.740324,31.0,36.0,38.0,Good,No,No,,,37.0,Large mature tree,
+2026-08-21T13:11:35.000Z,Other,LW,LW-001-2026,117.0,39.699438,-75.743653,19.0,66.0,32.0,Fair,No,No,,Markings,49.0,Large mature tree,
+2026-08-21T13:13:25.000Z,Matt,LW,LW-002-2026,124.0,39.699436,-75.743713,22.0,39.0,42.0,Good,No,No,,,40.5,Large mature tree,
+2026-08-21T13:15:16.000Z,Matt,LW,LW-003-2026,114.0,39.699442,-75.743677,33.0,48.0,22.0,Good,No,No,,,35.0,Large mature tree,
+2026-08-21T13:17:19.000Z,Matt,LW,LW-004-2026,5.0,39.699533,-75.743721,22.0,0.0,0.0,Stump,No,No,,,0.0,Large mature tree,
+2026-08-21T13:19:11.000Z,Matt,LW,LW-005-2026,113.0,39.699603,-75.7437,29.0,36.0,50.0,Good,No,No,,,43.0,Large mature tree,
+2026-08-21T13:20:30.000Z,Matt,LW,LW-006-2026,123.0,39.699754,-75.74362,24.0,44.0,23.0,Good,No,No,,,33.5,Large mature tree,
+2026-08-21T13:22:16.000Z,Matt,LW,LW-007-2026,147.0,39.699779,-75.743565,31.0,92.0,76.0,Good,No,No,,,84.0,Large mature tree,
+2026-08-21T13:24:15.000Z,Matt,LW,LW-008-2026,121.0,39.699898,-75.743351,26.0,32.0,40.0,Good,No,No,,,36.0,Large mature tree,
+2026-08-21T13:26:23.000Z,Matt,LW,LW-009-2026,108.0,39.699898,-75.743133,24.0,23.0,44.0,Dead,No,No,,,33.5,Large mature tree,
+2026-08-21T13:27:37.000Z,Matt,LW,LW-010-2026,116.0,39.699906,-75.743145,29.0,34.0,60.0,Good,No,No,,,47.0,Large mature tree,
+2026-08-21T13:28:24.000Z,Matt,LW,LW-011-2026,4.5,39.699964,-75.743072,27.0,0.0,0.0,Stump,No,No,,,0.0,Large mature tree,
+2026-08-21T13:30:23.000Z,Matt,LW,LW-012-2026,120.0,39.7,-75.742853,40.0,63.0,40.0,Poor,No,No,,"Rot, mushrooms, splitting multi branch",51.5,Large mature tree,
+2026-08-21T13:31:26.000Z,Matt,LW,LW-013-2026,111.0,39.699987,-75.742856,19.0,28.0,44.0,Good,No,No,,,36.0,Large mature tree,
+2026-08-21T13:32:58.000Z,Matt,LW,LW-014-2026,118.0,39.700061,-75.742691,17.0,40.0,23.0,Good,No,No,,Markings,31.5,Large mature tree,
+2026-08-21T13:35:18.000Z,Matt,LW,LW-015-2026,124.0,39.700107,-75.742692,28.0,56.0,33.0,Poor,No,No,,High risk of falling,44.5,Large mature tree,
+2026-08-21T13:37:39.000Z,Matt,LW,LW-016-2026,144.0,39.700239,-75.742903,30.0,45.0,39.0,Good,No,No,,Multi branch,42.0,Large mature tree,
+2026-08-21T13:39:10.000Z,Matt,LW,LW-017-2026,112.0,39.700261,-75.742901,31.0,51.0,52.0,Good,No,No,,Risk uprooting,51.5,Large mature tree,
+2026-08-21T13:41:22.000Z,Matt,LW,LW-018-2026,137.0,39.700505,-75.743016,39.0,73.0,67.0,Good,No,No,,,70.0,Large mature tree,
+2026-08-21T13:43:16.000Z,Matt,LW,LW-019-2026,108.0,39.701373,-75.74354,36.0,35.0,44.0,Poor,No,No,,,39.5,Large mature tree,
+2026-08-21T13:45:18.000Z,Matt,LW,LW-020-2026,120.0,39.700812,-75.743018,38.0,40.0,20.0,Poor,No,No,,Signs of uplifting with soft ground,30.0,Large mature tree,
+2026-08-21T13:47:27.000Z,Matt,LW,LW-021-2026,141.0,39.701069,-75.743005,32.0,32.0,45.0,Fair,No,No,,,38.5,Large mature tree,
+2026-08-21T13:49:09.000Z,Matt,LW,LW-022-2026,144.0,39.70158433,-75.74271138,36.0,67.0,80.0,Good,No,No,,,73.5,Large mature tree,
+2026-08-21T13:49:46.000Z,Matt,LW,LW-023-2026,146.0,39.701325,-75.742855,31.0,44.0,32.0,Good,No,No,,,38.0,Large mature tree,
+2026-08-21T13:51:20.000Z,Matt,LW,LW-024-2026,141.0,39.701397,-75.742823,36.0,73.0,95.0,Good,No,No,,,84.0,Large mature tree,
+2026-08-21T13:52:26.000Z,Matt,LW,LW-025-2026,114.0,39.701456,-75.742734,30.0,44.0,50.0,Good,No,No,,,47.0,Large mature tree,
+2026-08-21T13:54:09.000Z,Matt,LW,LW-026-2026,130.0,39.701516,-75.742728,32.0,40.0,45.0,Good,No,No,,,42.5,Large mature tree,
+2026-08-21T13:55:26.000Z,Matt,LW,LW-027-2026,110.0,39.70158433,-75.74271138,31.0,30.0,47.0,Good,No,No,,,38.5,Large mature tree,
+2026-08-21T13:58:42.000Z,Matt,LW,LW-028-2026,136.0,39.701901,-75.742186,29.0,40.0,22.0,Good,No,No,,,31.0,Large mature tree,
+2026-08-21T13:59:53.000Z,Matt,LW,LW-029-2026,147.0,39.70188,-75.742013,32.0,40.0,44.0,Good,No,No,,,42.0,Large mature tree,
+2026-08-21T14:01:08.000Z,Matt,LW,LW-030-2026,71.0,39.701909,-75.741951,20.0,30.0,32.0,Good,No,No,,,31.0,Large mature tree,
+2026-08-21T14:02:56.000Z,Matt,LW,LW-031-2026,111.0,39.701751,-75.741821,29.0,30.0,22.0,Good,No,No,,,26.0,Large mature tree,
+2026-08-21T14:03:38.000Z,Matt,LW,LW-032-2026,105.0,39.701738,-75.741794,22.0,30.0,44.0,Good,No,No,,,37.0,Large mature tree,
+2026-08-21T14:06:46.000Z,Matt,LW,LW-033-2026,112.0,39.701553,-75.741839,20.0,40.0,30.0,Good,No,No,,,35.0,Large mature tree,
+2026-08-21T14:09:03.000Z,Matt,LW,LW-034-2026,136.0,39.701459,-75.742024,37.0,61.0,40.0,Good,No,No,,,50.5,Large mature tree,
+2026-08-21T14:09:50.000Z,Matt,LW,LW-035-2026,66.0,39.701579,-75.742072,0.0,0.0,32.0,Dead,No,No,,,16.0,Large mature tree,
+2026-08-21T14:11:51.000Z,Matt,LW,LW-036-2026,69.0,39.701618,-75.742118,21.0,40.0,22.0,Fair,No,No,,"Multi branch, tree in the middle of it.",31.0,Large mature tree,
+2026-08-21T14:13:05.000Z,Matt,LW,LW-037-2026,85.0,39.701627,-75.742185,42.0,32.0,70.0,Fair,No,No,,Multi branch,51.0,Large mature tree,
+2026-08-21T14:14:01.000Z,Matt,LW,LW-038-2026,97.0,39.701543,-75.742233,23.0,23.0,22.0,Fair,No,No,,,22.5,Large mature tree,
+2026-08-21T14:14:50.000Z,Matt,LW,LW-039-2026,125.0,39.70165,-75.74222,25.0,25.0,30.0,Good,No,No,,,27.5,Large mature tree,
+2026-08-21T14:15:49.000Z,Matt,LW,LW-040-2026,75.0,39.701675,-75.74228,32.0,40.0,15.0,Poor,No,No,,Multi branch,27.5,Large mature tree,
+2026-08-21T14:20:27.000Z,Matt,LW,LW-041-2026,111.0,39.701634,-75.742217,38.0,32.0,22.0,Fair,No,No,,Heavy leaning,27.0,Large mature tree,
+2026-08-21T14:22:33.000Z,Matt,LW,LW-042-2026,101.0,39.701313,-75.741737,26.0,47.0,47.0,Good,No,No,,,47.0,Large mature tree,
+2026-08-21T14:23:06.000Z,Matt,LW,LW-043-2026,112.0,39.701373,-75.741698,25.0,30.0,55.0,Good,No,No,,,42.5,Large mature tree,
+2026-08-21T14:23:50.000Z,Matt,LW,LW-044-2026,97.0,39.701305,-75.741647,28.0,40.0,32.0,Fair,No,No,,,36.0,Large mature tree,
+2026-08-21T14:24:50.000Z,Matt,LW,LW-045-2026,96.0,39.701234,-75.741449,22.0,45.0,34.0,Good,No,No,,,39.5,Large mature tree,
+2026-08-21T14:25:56.000Z,Matt,LW,LW-046-2026,105.0,39.701226,-75.741297,34.0,50.0,26.0,Good,No,No,,,38.0,Large mature tree,
+2026-08-21T14:27:13.000Z,Matt,LW,LW-047-2026,3.5,39.701247,-75.741184,28.0,0.0,0.0,Stump,No,No,,,0.0,Large mature tree,
+2026-08-21T14:27:56.000Z,Matt,LW,LW-048-2026,110.0,39.701239,-75.74117,26.0,26.0,18.0,Good,No,No,,,22.0,Large mature tree,
+2026-08-21T14:29:34.000Z,Matt,LW,LW-049-2026,129.0,39.701252,-75.74107,32.0,40.0,30.0,Good,No,No,,,35.0,Large mature tree,
+2026-08-21T14:30:35.000Z,Matt,LW,LW-050-2026,123.0,39.701207,-75.74098,26.0,40.0,23.0,Good,No,No,,Tag at bottom,31.5,Large mature tree,
+2026-08-21T14:31:55.000Z,Matt,LW,LW-051-2026,85.0,39.701203,-75.740943,19.0,22.0,20.0,Good,No,No,,,21.0,Large mature tree,
+2026-08-21T14:33:27.000Z,Matt,LW,LW-052-2026,120.0,39.701251,-75.740841,24.0,30.0,33.0,Poor,No,No,,Fungus,31.5,Large mature tree,
+2026-08-21T14:35:14.000Z,Matt,LW,LW-053-2026,6.0,39.701298,-75.740765,34.0,0.0,0.0,Dead,No,No,,Fallen tree,0.0,Large mature tree,
+2026-08-21T14:37:17.000Z,Matt,LW,LW-054-2026,110.0,39.70149,-75.74057,25.0,43.0,20.0,Good,No,No,,,31.5,Large mature tree,
+2026-08-21T14:38:33.000Z,Matt,LW,LW-055-2026,138.0,39.701516,-75.740555,27.0,46.0,37.0,Good,No,No,,,41.5,Large mature tree,
+2026-08-21T14:39:14.000Z,Matt,LW,LW-056-2026,138.0,39.701499,-75.740524,31.0,33.0,56.0,Poor,No,No,,Fungus,44.5,Large mature tree,
+2026-08-21T14:41:49.000Z,Matt,LW,LW-057-2026,78.0,39.701897,-75.740249,23.0,60.0,44.0,Good,No,No,,,52.0,Large mature tree,
+2026-08-21T14:42:37.000Z,Matt,LW,LW-058-2026,94.0,39.701861,-75.740266,26.0,44.0,20.0,Good,No,No,,,32.0,Large mature tree,
+2026-08-21T14:47:51.000Z,Matt,LE,LE-027-2026,135.0,39.700765,-75.740282,32.0,34.0,36.0,Fair,No,No,,,35.0,Large mature tree,
+2026-08-21T14:48:37.000Z,Matt,LE,LE-028-2026,82.0,39.70081,-75.740307,27.0,22.0,15.0,Good,No,No,,,18.5,Large mature tree,
+2026-08-21T14:50:01.000Z,Matt,LE,LE-029-2026,127.0,39.700869,-75.740236,29.0,40.0,25.0,Good,No,No,,,32.5,Large mature tree,
+2026-08-21T14:50:32.000Z,Matt,LE,LE-030-2026,128.0,39.70091,-75.740213,27.0,40.0,55.0,Good,No,No,,,47.5,Large mature tree,
+2026-08-21T14:52:16.000Z,Matt,LE,LE-031-2026,124.0,39.700946,-75.740089,28.0,44.0,35.0,Good,No,No,,,39.5,Large mature tree,
+2026-08-21T14:53:16.000Z,Matt,LE,LE-032-2026,101.0,39.700951,-75.740093,25.0,24.0,20.0,Good,No,No,,,22.0,Large mature tree,
+2026-08-21T14:54:59.000Z,Matt,LE,LE-033-2026,121.0,39.701132,-75.740093,31.0,26.0,28.0,Good,No,No,,,27.0,Large mature tree,
+2026-08-21T14:56:06.000Z,Matt,LE,LE-034-2026,129.0,39.701164,-75.740099,33.0,23.0,40.0,Good,No,No,,,31.5,Large mature tree,
+2026-08-21T14:57:45.000Z,Matt,LE,LE-035-2026,148.0,39.701215,-75.740086,28.0,31.0,22.0,Good,No,No,,,26.5,Large mature tree,
+2026-08-21T14:58:16.000Z,Matt,LE,LE-036-2026,109.0,39.70125,-75.740056,27.0,22.0,24.0,Good,No,No,,,23.0,Large mature tree,
+2026-08-21T14:59:46.000Z,Matt,LE,LE-037-2026,127.0,39.701383,-75.740067,29.0,50.0,40.0,Good,No,No,,,45.0,Large mature tree,
+2026-08-21T15:02:51.000Z,Matt,LE,LE-038-2026,99.0,39.70157,-75.740025,26.5,60.0,36.0,Good,No,No,,,48.0,Large mature tree,
+2026-08-21T15:04:47.000Z,Matt,LE,LE-039-2026,105.0,39.701693,-75.739965,24.0,67.0,40.0,Good,No,No,,,53.5,Large mature tree,
+2026-08-21T15:05:41.000Z,Matt,LE,LE-040-2026,147.0,39.701696,-75.73996,34.0,40.0,35.0,Good,No,No,,,37.5,Large mature tree,
+2026-08-21T15:07:09.000Z,Matt,LE,LE-041-2026,126.0,39.701721,-75.740008,28.0,49.0,56.0,Dead,No,No,,Sap leaking,52.5,Large mature tree,
+2026-08-21T15:13:43.000Z,Matt,LE,LE-059-2026,105.0,39.701765,-75.74244,25.0,40.0,33.0,Good,No,No,,,36.5,Large mature tree,
+2026-08-21T15:27:07.000Z,Matt,JRC,JRC-001-2026,129.0,39.701347,-75.744694,26.0,40.0,11.0,Good,No,No,,,25.5,Large mature tree,
+2026-08-21T15:27:45.000Z,Matt,JRC,JRC-002-2026,111.0,39.701307,-75.744746,27.0,22.0,50.0,Good,No,No,,,36.0,Large mature tree,
+2026-08-21T15:29:54.000Z,Matt,JRC,JRC-003-2026,101.0,39.701143,-75.744695,22.0,33.0,70.0,Good,No,No,,,51.5,Large mature tree,
+2026-08-21T15:31:42.000Z,Matt,JRC,JRC-004-2026,123.0,39.701107,-75.744694,42.0,40.0,85.0,Poor,No,No,,"Rotting, possible uprooting",62.5,Large mature tree,
+2026-08-21T15:33:04.000Z,Matt,JRC,JRC-005-2026,10.0,39.700822,-75.744533,29.0,0.0,0.0,Dead,No,No,,,0.0,Large mature tree,
+2026-08-21T15:34:56.000Z,Matt,JRC,JRC-007-2026,119.0,39.700654,-75.744476,30.0,50.0,23.0,Poor,No,No,,Dead,36.5,Large mature tree,
+2026-08-21T15:35:40.000Z,Matt,JRC,JRC-008-2026,20.0,39.700501,-75.744559,33.0,0.0,0.0,Dead,No,No,,,0.0,Large mature tree,
+2026-08-21T15:36:31.000Z,Matt,JRC,JRC-009-2026,88.0,39.700476,-75.744624,27.0,50.0,59.0,Good,No,No,,,54.5,Large mature tree,
+2026-08-21T15:37:12.000Z,Matt,JRC,JRC-010-2026,20.0,39.70044,-75.744552,30.0,0.0,0.0,Dead,No,No,,,0.0,Large mature tree,
+2026-08-21T15:37:58.000Z,Matt,JRC,JRC-011-2026,102.0,39.700486,-75.744461,29.0,44.0,20.0,Good,No,No,,,32.0,Large mature tree,
+2026-08-21T15:39:11.000Z,Matt,JRC,JRC-012-2026,108.0,39.700227,-75.744553,20.0,30.0,50.0,Good,No,No,,,40.0,Large mature tree,
+2026-08-21T15:40:37.000Z,Matt,JRC,JRC-013-2026,92.0,39.700147,-75.744459,32.0,55.0,23.0,Good,No,No,,,39.0,Large mature tree,
+2026-08-19T13:54:17.000Z,Other,LR,LR-001-2026,6.0,39.698682,-75.743774,30.0,0.0,0.0,Stump,No,No,,,0.0,Large mature tree,
+2026-08-19T13:55:27.000Z,Matt,LR,LR-002-2026,108.0,39.698651,-75.743706,30.0,12.0,10.0,Good,No,No,,,11.0,Large mature tree,
+2026-08-19T13:57:47.000Z,Matt,LR,LR-003-2026,92.0,39.698653,-75.743638,20.0,20.0,45.0,Dead,No,No,,,32.5,Large mature tree,
+2026-08-19T13:58:52.000Z,Matt,LR,LR-004-2026,126.0,39.698642,-75.743543,32.0,24.0,30.0,Good,No,No,,Multi branch,27.0,Large mature tree,
+2026-08-19T14:01:23.000Z,Matt,LR,LR-005-2026,91.0,39.69864,-75.74345,19.0,21.0,30.0,Good,No,No,,,25.5,Large mature tree,
+2026-08-19T14:03:35.000Z,Matt,LR,LR-006-2026,117.0,39.698617,-75.743348,22.0,33.0,20.0,Good,No,No,,Lotion on tree,26.5,Large mature tree,
+2026-08-19T14:06:43.000Z,Matt,LR,LR-007-2026,133.0,39.698639,-75.743354,41.0,30.0,33.0,Good,No,No,,Merged Birch and oak tree,31.5,Large mature tree,
+2026-08-19T14:11:51.000Z,Matt,LR,LR-008-2026,106.0,39.698729,-75.742308,32.0,42.0,56.0,Good,No,No,,,49.0,Large mature tree,
+2026-08-19T14:15:14.000Z,Matt,LR,LR-009-2026,132.0,39.698809,-75.741919,30.0,45.0,47.0,Good,No,No,,,46.0,Large mature tree,
+2026-08-19T14:16:21.000Z,Matt,LR,LR-010-2026,108.0,39.698816,-75.741848,22.0,35.0,40.0,Fair,No,No,,Used to be multi branch,37.5,Large mature tree,
+2026-08-19T14:17:21.000Z,Matt,LR,LR-011-2026,4.0,39.698846,-75.741842,22.0,55.0,40.0,Stump,No,No,,,47.5,Large mature tree,
+2026-08-19T14:19:26.000Z,Matt,LR,LR-012-2026,93.0,39.698866,-75.741592,17.0,56.0,24.0,Fair,No,No,,Multi branch,40.0,Large mature tree,
+2026-08-19T14:20:18.000Z,Matt,LR,LR-013-2026,117.0,39.698893,-75.741509,23.0,46.0,25.0,Good,No,No,,,35.5,Large mature tree,
+2026-08-19T14:21:38.000Z,Matt,LR,LR-014-2026,95.0,39.698768,-75.74143,17.0,45.0,60.0,Good,No,No,,Burn marks,52.5,Large mature tree,
+2026-08-19T14:24:17.000Z,Matt,LR,LR-015-2026,75.0,39.698783,-75.741369,27.0,25.0,30.0,Good,No,No,,,27.5,Large mature tree,
+2026-08-19T14:25:26.000Z,Matt,LR,LR-016-2026,93.0,39.698769,-75.741365,26.0,25.0,34.0,Fair,No,No,,,29.5,Large mature tree,
+2026-08-19T14:27:43.000Z,Matt,LR,LR-017-2026,115.0,39.6989,-75.74129,58.0,34.0,45.0,Good,No,No,,,39.5,Large mature tree,
+2026-08-19T14:29:37.000Z,Matt,LR,LR-018-2026,108.0,39.698916,-75.741182,45.0,34.0,45.0,Good,No,No,,,39.5,Large mature tree,
+2026-08-19T14:30:40.000Z,Matt,LR,LR-019-2026,120.0,39.698917,-75.741225,28.0,23.0,56.0,Good,No,No,,,39.5,Large mature tree,
+2026-08-19T14:32:36.000Z,Matt,LR,LR-020-2026,82.0,39.699,-75.741046,22.0,27.0,30.0,Good,No,No,,,28.5,Large mature tree,
+2026-08-19T14:34:13.000Z,Matt,LR,LR-021-2026,114.0,39.699027,-75.74097,20.0,23.0,40.0,Good,No,No,,,31.5,Large mature tree,
+2026-08-19T14:39:39.000Z,Matt,LR,LR-023-2026,112.0,39.699073,-75.740785,23.0,23.0,45.0,Good,No,No,,,34.0,Large mature tree,
+2026-08-19T14:42:50.000Z,Matt,LR,LR-024-2026,87.0,39.699042,-75.740689,21.0,43.0,22.0,Fair,No,No,,Moss,32.5,Large mature tree,
+2026-08-19T14:45:43.000Z,Matt,LR,LR-025-2026,115.0,39.698913,-75.740593,25.0,40.0,44.0,Good,No,No,,,42.0,Large mature tree,
+2026-08-19T14:46:25.000Z,Matt,LR,LR-026-2026,105.0,39.698894,-75.74064,34.0,0.0,0.0,Dead,No,No,,,0.0,Large mature tree,
+2026-08-19T14:47:29.000Z,Matt,LR,LR-027-2026,112.0,39.698849,-75.740608,43.0,42.0,33.0,Good,No,No,,,37.5,Large mature tree,
+2026-08-19T14:51:41.000Z,Matt,LE,LE-001-2026,85.0,39.698854,-75.740655,30.0,55.0,43.0,Good,No,No,,,49.0,Large mature tree,
+2026-08-19T14:53:18.000Z,Matt,LE,LE-002-2026,111.0,39.699222,-75.74097,34.0,44.0,44.0,Good,No,No,,,44.0,Large mature tree,
+2026-08-19T14:54:35.000Z,Matt,LE,LE-003-2026,105.0,39.699275,-75.741016,25.0,25.0,45.0,Good,No,No,,,35.0,Large mature tree,
+2026-08-19T14:56:09.000Z,Matt,LE,LE-004-2026,117.0,39.699323,-75.741062,29.0,44.0,74.0,Good,No,No,,,59.0,Large mature tree,
+2026-08-19T14:57:42.000Z,Matt,LE,LE-005-2026,70.0,39.699496,-75.740997,20.0,55.0,22.0,Poor,No,No,,Dead and mushrooms,38.5,Large mature tree,
+2026-08-19T14:59:26.000Z,Matt,LE,LE-006-2026,120.0,39.699418,-75.740854,29.0,40.0,42.0,Fair,No,No,,,41.0,Large mature tree,
+2026-08-19T15:08:56.000Z,Matt,LE,LE-007-2026,114.0,39.699436,-75.740875,20.0,44.0,23.0,Good,No,No,,,33.5,Large mature tree,
+2026-08-19T15:10:44.000Z,Matt,LE,LE-008-2026,108.0,39.699485,-75.740412,45.0,66.0,11.0,Good,No,No,,,38.5,Large mature tree,
+2026-08-19T15:11:34.000Z,Matt,LE,LE-010-2026,120.0,39.699607,-75.74063,34.0,66.0,45.0,Good,No,No,,,55.5,Large mature tree,
+2026-08-19T15:13:52.000Z,Matt,LE,LE-012-2026,123.0,39.699754,-75.740768,26.0,23.0,55.0,Good,No,No,,,39.0,Large mature tree,
+2026-08-19T15:17:50.000Z,Matt,LE,LE-013-2026,129.0,39.700001,-75.740827,45.0,32.0,34.0,Good,No,No,,,33.0,Large mature tree,
+2026-08-19T15:19:41.000Z,Matt,LE,LE-015-2026,114.0,39.699993,-75.740829,20.0,44.0,30.0,Good,No,No,,,37.0,Large mature tree,
+2026-08-19T15:21:22.000Z,Matt,LE,LE-016-2026,102.0,39.700118,-75.740623,20.0,54.0,30.0,Good,No,No,,,42.0,Large mature tree,
+2026-08-19T15:23:54.000Z,Matt,LE,LE-017-2026,120.0,39.700107,-75.740578,28.0,28.0,45.0,Good,No,No,,,36.5,Large mature tree,
+2026-08-19T15:25:13.000Z,Matt,LE,LE-018-2026,96.0,39.700117,-75.740528,24.0,54.0,32.0,Good,No,No,,,43.0,Large mature tree,
+2026-08-19T15:26:43.000Z,Matt,LE,LE-019-2026,100.0,39.700188,-75.740252,25.0,55.0,43.0,Good,No,No,,,49.0,Large mature tree,
+2026-08-19T15:28:33.000Z,Matt,LE,LE-020-2026,120.0,39.700213,-75.74023,40.0,54.0,23.0,Good,No,No,,,38.5,Large mature tree,
+2026-08-19T15:29:31.000Z,Matt,LE,LE-021-2026,93.0,39.700376,-75.740186,35.0,40.0,33.0,Good,No,No,,,36.5,Large mature tree,
+2026-08-19T15:40:30.000Z,Matt,LE,LE-023-2026,110.0,39.700575,-75.740086,30.0,34.0,20.0,Good,No,No,,,27.0,Large mature tree,
+2026-08-19T15:44:37.000Z,Matt,LE,LE-024-2026,127.0,39.700456,-75.740231,27.0,30.0,45.0,Good,No,No,,,37.5,Large mature tree,
+2026-08-19T15:46:15.000Z,Matt,LE,LE-025-2026,125.0,39.700424,-75.740234,37.0,42.0,67.0,Good,No,No,,,54.5,Large mature tree,
+2026-08-04T13:38:14.000Z,Matt,LI,LI-001-2026,110.0,39.698823,-75.743897,33.0,34.0,50.0,Fair,No,No,,,42.0,Large mature tree,
+2026-08-04T13:41:18.000Z,Matt,LI,LI-002-2026,101.0,39.698865,-75.743877,32.0,40.0,34.0,Poor,No,No,,"Moss, leaning
+
+Height is estimates",37.0,Large mature tree,
+2026-07-29T14:07:05.000Z,Matt,LS,LS-001-2026,136.0,39.699936,-75.743971,40.0,42.0,50.0,Good,No,No,,,46.0,Large mature tree,
+2026-07-29T14:10:14.000Z,Matt,LS,LS-002-2026,128.0,39.699767,-75.744223,26.0,44.0,32.0,Good,No,No,,,38.0,Large mature tree,
+2026-07-29T14:11:07.000Z,Matt,LS,LS-003-2026,5.0,39.699739,-75.744187,46.0,0.0,0.0,Stump,No,No,,,0.0,Large mature tree,
+2026-07-29T14:15:45.000Z,Matt,LS,LS-004-2026,75.0,39.699527,-75.744235,47.0,53.0,28.0,Poor,No,No,,Extreme slanting,40.5,Large mature tree,
+2026-07-29T14:16:35.000Z,Matt,LS,LS-005-2026,102.0,39.699476,-75.744262,24.0,44.0,50.0,Good,No,No,,,47.0,Large mature tree,
+2026-07-29T14:16:48.000Z,Matt,LS,LS-006-2026,6.0,39.699209,-75.744146,1.0,1.0,1.0,Good,No,No,,Newly planted tree,1.0,Large mature tree,
+2026-07-29T14:23:21.000Z,Matt,LS,LS-007-2026,105.0,39.70081106,-75.74525842,21.0,45.0,50.0,Poor,No,No,,"Hollow, fungus, used to be multi branch",47.5,Large mature tree,
+2026-07-29T14:25:27.000Z,Matt,LS,LS-008-2026,6.0,39.698998,-75.744214,34.0,0.0,0.0,Stump,No,No,,Fungus,0.0,Large mature tree,
+2026-07-29T14:28:04.000Z,Matt,LS,LS-009-2026,141.0,39.698984,-75.744154,39.0,48.0,30.0,Fair,No,No,,,39.0,Large mature tree,
+2026-07-29T14:53:36.000Z,Matt,LS,LS-010-2026,90.0,39.69875,-75.744291,21.0,32.0,40.0,Good,No,No,,,36.0,Large mature tree,
+2026-07-29T14:54:21.000Z,Matt,LS,LS-011-2026,129.0,39.698759,-75.743906,24.0,40.0,25.0,Fair,No,No,,,32.5,Large mature tree,
+2026-07-29T14:55:39.000Z,Matt,LS,LS-012-2026,134.0,39.698758,-75.743966,26.0,40.0,45.0,Good,No,No,,,42.5,Large mature tree,
+2026-07-29T14:58:49.000Z,Matt,LS,LS-013-2026,144.0,39.698699,-75.74378,35.0,54.0,42.0,Poor,No,No,,"Rotting, slight slanting",48.0,Large mature tree,
+2026-07-29T14:59:40.000Z,Matt,LS,LS-014-2026,123.0,39.698649,-75.743826,24.0,44.0,53.0,Good,No,No,,,48.5,Large mature tree,
+2026-07-29T15:02:09.000Z,Matt,LS,LS-015-2026,105.0,39.6986,-75.743988,20.0,34.0,25.0,Good,No,No,,,29.5,Large mature tree,
+2026-07-29T15:04:09.000Z,Matt,LS,LS-016-2026,136.0,39.698554,-75.744018,25.0,50.0,45.0,Fair,No,No,,,47.5,Large mature tree,
+2026-07-29T15:16:21.000Z,Matt,LS,LS-017-2026,111.0,39.698605,-75.744196,33.0,45.0,39.0,Fair,No,No,,,42.0,Large mature tree,
+2026-07-29T15:18:32.000Z,Matt,LS,LS-018-2026,99.0,39.698619,-75.744222,21.0,45.0,54.0,Good,No,No,,,49.5,Large mature tree,
+2026-07-29T15:20:17.000Z,Matt,LS,LS-019-2026,132.0,39.698787,-75.744349,34.0,55.0,45.0,Good,No,No,,,50.0,Large mature tree,
+2026-07-29T15:21:45.000Z,Matt,LS,LS-020-2026,63.0,39.698683,-75.744354,19.0,32.0,29.0,Poor,No,No,,Other tag of 111,30.5,Large mature tree,
+2026-07-29T15:23:25.000Z,Matt,LS,LS-021-2026,56.0,39.698686,-75.744322,19.0,42.0,60.0,Fair,No,No,,,51.0,Large mature tree,
+2026-07-29T15:26:38.000Z,Matt,LS,LS-022-2026,85.0,39.698479,-75.744291,34.0,70.0,51.0,Fair,No,No,,,60.5,Large mature tree,
+2026-07-29T15:29:01.000Z,Matt,LS,LS-023-2026,105.0,39.698496,-75.744284,52.0,54.0,70.0,Poor,No,No,,"Hollow, multi branch, termites, soft wood, water damage",62.0,Large mature tree,
+2026-07-29T15:31:10.000Z,Matt,LS,LS-024-2026,123.0,39.698393,-75.744427,29.0,50.0,25.0,Good,No,No,,,37.5,Large mature tree,
+2026-07-29T15:32:15.000Z,Matt,LS,LS-025-2026,73.0,39.698355,-75.744396,18.0,40.0,43.0,Good,No,No,,,41.5,Large mature tree,
+2026-07-29T13:19:09.000Z,Matt,S,S-001-2026,135.0,39.700141,-75.744274,28.0,60.0,45.0,Good,No,No,,Mossy,52.5,Large mature tree,
+2026-07-29T13:21:29.000Z,Matt,S,S-002-2026,70.0,39.700109,-75.744298,21.0,40.0,53.0,Poor,No,No,,Heavily uprooting,46.5,Large mature tree,
+2026-07-29T13:26:54.000Z,Matt,S,S-003-2026,115.0,39.699823,-75.74451,35.0,54.0,50.0,Good,No,No,,,52.0,Large mature tree,
+2026-07-29T13:29:50.000Z,Matt,S,S-004-2026,87.0,39.699912,-75.744678,39.0,50.0,36.0,Good,No,No,,,43.0,Large mature tree,
+2026-07-29T13:32:17.000Z,Matt,S,S-005-2026,120.0,39.699894,-75.74476,27.0,24.0,37.0,Good,No,No,,,30.5,Large mature tree,
+2026-07-29T13:34:24.000Z,Matt,S,S-006-2026,144.0,39.699916,-75.744783,63.0,40.0,65.0,Good,No,No,,Multi branch,52.5,Large mature tree,
+2026-07-29T13:38:55.000Z,Matt,S,S-007-2026,99.0,39.700806,-75.746399,30.0,53.0,40.0,Poor,No,No,,"Sitting on soft slope, as well as termite damage",46.5,Large mature tree,
+2026-07-29T13:42:13.000Z,Matt,S,S-008-2026,146.0,39.700757,-75.7461,32.0,61.0,40.0,Fair,No,No,,Sitting on soft slope,50.5,Large mature tree,
+2026-07-29T13:44:38.000Z,Matt,S,S-009-2026,150.0,39.700285,-75.745248,35.0,57.0,42.0,Poor,No,No,,Water coming out of holes,49.5,Large mature tree,
+2026-07-29T13:47:04.000Z,Matt,S,S-010-2026,144.0,39.700338,-75.745281,35.0,52.0,40.0,Fair,No,No,,,46.0,Large mature tree,
+2026-07-29T13:54:53.000Z,Matt,S,S-011-2026,120.0,39.70081106,-75.74525842,32.0,30.0,35.0,Poor,No,No,,"Fuzzy vine, soft steep slope.",32.5,Large mature tree,
+2026-07-29T13:58:06.000Z,Matt,S,S-012-2026,126.0,39.698869,-75.744922,64.0,40.0,62.0,Fair,No,No,,Multi branch,51.0,Large mature tree,
+2026-07-13T13:43:52.000Z,Matt,JR,JR-001-2026,112.0,39.701516,-75.744767,39.0,31.0,17.0,Poor,No,No,,Possible rot towards bottom,24.0,Large mature tree,
+2026-07-13T13:47:34.000Z,Matt,JR,JR-002-2026,21.0,39.701364,-75.745167,31.0,0.0,0.0,Dead,No,No,,Tree has fallen since inventory,0.0,Large mature tree,
+2026-07-13T13:51:38.000Z,Matt,JR,JR-003-2026,63.0,39.701339,-75.745251,19.0,48.0,25.0,Good,No,No,,,36.5,Large mature tree,
+2026-07-13T14:00:31.000Z,Matt,JR,JR-004-2026,74.0,39.701206,-75.745371,33.0,34.0,25.0,Dead,No,No,,Spread 2 estimate,29.5,Large mature tree,
+2026-07-13T14:05:13.000Z,Matt,JR,JR-005-2026,98.0,39.701061,-75.74535,26.5,33.0,40.0,Fair,No,No,,Softer ground,36.5,Large mature tree,
+2026-07-13T14:13:06.000Z,Matt,JR,JR-006-2026,90.0,39.701066,-75.745364,26.0,32.0,22.0,Poor,No,No,,Mushrooms and rot. Sample 2 estimate,27.0,Large mature tree,
+2026-07-13T14:17:01.000Z,Matt,JR,JR-007-2026,109.0,39.700949,-75.745333,27.0,33.0,42.0,Fair,No,No,,,37.5,Large mature tree,
+2026-07-13T14:19:27.000Z,Matt,JR,JR-008-2026,108.0,39.700946,-75.745446,19.5,26.7,30.0,Poor,No,No,,"Blackened area, unstable.",28.35,Large mature tree,
+2026-07-13T14:19:57.000Z,Matt,JR,JR-009-2026,128.0,39.700783,-75.74529,31.0,32.0,38.0,Poor,No,No,,Unstable and signs of rot at bottom,35.0,Large mature tree,
+2026-07-13T14:26:49.000Z,Matt,JR,JR-010-2026,78.0,39.7007,-75.745154,26.0,36.0,47.0,Poor,No,No,,Rot and leaning,41.5,Large mature tree,
+2026-07-13T14:29:52.000Z,Matt,JR,JR-011-2026,127.0,39.700655,-75.745148,23.0,28.0,29.0,Fair,No,No,,,28.5,Large mature tree,
+2026-07-13T14:35:55.000Z,Matt,JR,JR-012-2026,136.0,39.700614,-75.74505,23.0,26.0,29.0,Fair,No,No,,,27.5,Large mature tree,
+2026-07-13T14:38:59.000Z,Matt,JR,JR-013-2026,117.0,39.70081106,-75.74525842,21.0,33.0,45.0,Poor,No,No,,"Holes at the bottom, leaning.",39.0,Large mature tree,
+2026-07-13T14:41:05.000Z,Matt,JR,JR-014-2026,100.0,39.700378,-75.744871,23.0,36.0,45.0,Fair,No,No,,,40.5,Large mature tree,
+2026-07-13T14:46:30.000Z,Matt,RA,RA-001-2026,162.0,39.701672,-75.743455,77.0,52.0,60.0,Poor,No,No,,"Very soft ground, diameter estimate",56.0,Large mature tree,
+2026-07-13T15:11:02.000Z,Matt,RA,RA-002-2026,140.0,39.701979,-75.743282,60.0,89.0,56.0,Poor,No,No,,"Multi branch, estimate for diameter",72.5,Large mature tree,
+2026-07-13T15:19:50.000Z,Matt,RA,RA-003-2026,151.0,39.702123,-75.743191,32.0,30.0,25.0,Poor,No,No,,Mushrooms,27.5,Large mature tree,
+2026-07-13T15:21:08.000Z,Matt,RA,RA-004-2026,123.0,39.702264,-75.742878,23.0,33.0,40.0,Fair,No,No,,,36.5,Large mature tree,
+2026-07-13T15:28:07.000Z,Matt,RA,RA-006-2026,115.0,39.703049,-75.742278,22.0,35.0,30.0,Poor,No,No,,"Boldging, can’t be tagged",32.5,Large mature tree,
+2026-07-13T15:28:38.000Z,Matt,RA,RA-007-2026,74.0,39.703352,-75.742133,28.0,42.0,35.0,Fair,No,No,,,38.5,Large mature tree,
+2026-07-13T15:39:23.000Z,Matt,RA,RA-008-2026,136.0,39.703535,-75.742061,34.0,62.0,48.0,Fair,No,No,,"Cannot be tagged, X marks the spot!!",55.0,Large mature tree,
+2026-07-13T15:42:51.000Z,Matt,RA,RA-009-2026,106.0,39.703612,-75.741978,31.0,40.0,50.0,Poor,No,No,,Rot,45.0,Large mature tree,
+2026-07-13T15:46:08.000Z,Matt,RA,RA-010-2026,101.0,39.703652,-75.741926,17.0,50.0,44.0,Poor,No,No,,"Water in it, holes.",47.0,Large mature tree,
+2026-07-13T15:50:30.000Z,Matt,RA,RA-011-2026,64.0,39.704207,-75.741068,31.0,32.0,50.0,Poor,No,No,,"Multi branch, cannot be tagged",41.0,Large mature tree,
+2026-07-13T15:54:26.000Z,Matt,RA,RA-012-2026,108.0,39.704628,-75.74088,24.0,34.0,40.0,Fair,No,No,,,37.0,Large mature tree,
+2026-07-03T13:58:02.000Z,Matt,RH-P,RH-P-057-2026,5.0,39.657521,-75.75659,29.0,0.0,0.0,Stump,No,No,,,0.0,Large mature tree,
+2026-07-03T13:57:14.000Z,Matt,RH-P,RH-P-056-2026,168.0,39.657547,-75.756559,34.0,59.0,45.0,Poor,No,No,,Rot at bottom,52.0,Large mature tree,
+2026-07-03T13:53:13.000Z,Matt,RH-P,RH-P-055-2026,147.0,39.657466,-75.756489,29.0,45.0,60.0,Good,No,No,,,52.5,Large mature tree,
+2026-07-03T13:51:30.000Z,Matt,RH-P,RH-P-054-2026,143.0,39.657543,-75.75649,32.0,55.0,35.0,Poor,No,No,,possible Carpenter ants,45.0,Large mature tree,
+2026-07-03T13:49:48.000Z,Matt,RH-P,RH-P-053-2026,138.0,39.65745,-75.756574,24.0,45.0,55.0,Good,No,No,,,50.0,Large mature tree,
+2026-07-03T13:48:39.000Z,Matt,RH-P,RH-P-052-2026,165.0,39.657478,-75.756563,31.0,45.0,100.0,Poor,No,No,,,72.5,Large mature tree,
+2026-07-03T13:46:41.000Z,Matt,RH-P,RH-P-051-2026,134.0,39.657455,-75.756716,29.0,45.0,47.0,Poor,No,No,,,46.0,Large mature tree,
+2026-07-03T13:43:11.000Z,Matt,RH-P,RH-P-050-2026,157.0,39.657391,-75.7565,42.0,65.0,60.0,Poor,No,No,,"Mushrooms at base, and small rot.",62.5,Large mature tree,
+2026-07-03T13:41:41.000Z,Matt,RH-P,RH-P-049-2026,165.0,39.657386,-75.756359,40.0,65.0,143.0,Good,No,No,,,104.0,Large mature tree,
+2026-07-03T13:40:09.000Z,Matt,RH-P,RH-P-048-2026,148.0,39.657211,-75.756545,51.0,65.0,130.0,Good,No,No,,Multi branch,97.5,Large mature tree,
+2026-07-03T13:37:42.000Z,Matt,RH-P,RH-P-047-2026,136.0,39.657256,-75.756582,31.0,25.0,30.0,Poor,No,No,,Rot making it poor,27.5,Large mature tree,
+2026-07-03T13:36:04.000Z,Matt,RH-P,RH-P-046-2026,131.0,39.65716,-75.75655,31.0,62.0,40.0,Good,No,No,,Sample 2 estimate,51.0,Large mature tree,
+2026-07-03T13:29:23.000Z,Matt,RH-P,RH-P-045-2026,158.0,39.657086,-75.75645,39.0,42.0,58.0,Fair,No,No,,Sample 2 estimate,50.0,Large mature tree,
+2026-07-03T13:27:59.000Z,Matt,RH-P,RH-P-044-2026,148.0,39.657126,-75.756283,41.0,53.0,47.0,Fair,No,No,,,50.0,Large mature tree,
+2026-07-03T13:24:28.000Z,Matt,RH-P,RH-P-043-2026,146.0,39.657063,-75.756251,31.0,53.0,47.0,Good,No,No,,,50.0,Large mature tree,
+2026-07-03T13:22:49.000Z,Matt,RH-P,RH-P-042-2026,157.0,39.657078,-75.756272,31.0,35.0,40.0,Good,No,No,,Sample 2 estimate,37.5,Large mature tree,
+2026-07-03T13:19:46.000Z,Matt,RH-P,RH-P-041-2026,128.0,39.65708,-75.75644,20.0,31.0,45.0,Poor,No,No,,,38.0,Large mature tree,
+2026-07-03T13:17:42.000Z,Matt,RH-P,RH-P-040-2026,156.0,39.656993,-75.756378,54.0,31.0,45.0,Fair,No,No,,"Sample 2 estimate, significant moss and leaning making it fair.",38.0,Large mature tree,
+2026-07-03T13:15:35.000Z,Matt,RH-P,RH-P-039-2026,149.0,39.657033,-75.756557,38.0,85.0,42.0,Good,No,No,,,63.5,Large mature tree,
+2026-07-03T13:12:18.000Z,Matt,RH-P,RH-P-038-2026,142.0,39.656886,-75.756625,44.0,78.0,45.0,Good,No,No,,Sample 2 estimate,61.5,Large mature tree,
+2026-07-03T13:09:31.000Z,Matt,RH-P,RH-P-037-2026,137.0,39.65669,-75.756682,43.0,53.0,40.0,Poor,No,No,,Sample 2 estimate,46.5,Large mature tree,
+2026-07-03T13:04:53.000Z,Matt,RH-P,RH-P-036-2026,137.0,39.656417,-75.757023,32.0,26.0,30.0,Good,No,No,,Sample 2 estimate,28.0,Large mature tree,
+2026-07-03T13:00:23.000Z,Matt,RH-P,RH-P-035-2026,124.0,39.655776,-75.757309,29.0,45.0,32.0,Good,No,No,,Spread 2 estimate,38.5,Large mature tree,
+2026-07-03T12:58:18.000Z,Matt,RH-P,RH-P-034-2026,128.0,39.65585,-75.75726,24.0,24.0,24.0,Good,No,No,,Spread 2 estimate,24.0,Large mature tree,
+2026-07-02T14:59:36.000Z,Other,RH-P,RH-P-033-2026,190.0,39.655439,-75.757248,44.0,62.0,58.0,Good,No,No,,,60.0,Large mature tree,
+2026-07-02T14:55:38.000Z,Other,RH-P,RH-P-032-2026,150.0,39.655282,-75.757193,33.0,58.0,42.0,Good,No,No,,Estimate both spreads,50.0,Large mature tree,
+2026-07-02T14:53:23.000Z,Other,RH-P,RH-P-031-2026,85.0,39.655375,-75.757146,28.5,38.0,42.0,Good,No,No,,Estimate both spreads,40.0,Large mature tree,
+2026-07-02T14:51:15.000Z,Other,RH-P,RH-P-030-2026,58.0,39.655373,-75.757147,23.5,23.0,25.0,Good,No,No,,,24.0,Large mature tree,
+2026-07-02T14:49:37.000Z,Other,RH-P,RH-P-029-2026,98.0,39.655397,-75.757198,20.0,42.0,13.0,Good,No,No,,Estimate spread 2,27.5,Large mature tree,
+2026-07-02T14:47:18.000Z,Other,RH-P,RH-P-028-2026,52.0,39.655408,-75.757149,41.0,46.0,42.0,Good,No,No,,"multi branch, estimate on height",44.0,Large mature tree,
+2026-07-02T14:43:48.000Z,Other,RH-P,RH-P-027-2026,42.0,39.655538,-75.757173,27.0,22.0,27.0,Good,No,No,,,24.5,Large mature tree,
+2026-07-02T14:40:39.000Z,Other,RH-P,RH-P-025-2026,144.0,39.655541,-75.757133,30.0,72.0,42.0,Good,No,No,,,57.0,Large mature tree,
+2026-07-02T14:38:00.000Z,Other,RH-P,RH-P-024-2026,144.0,39.655583,-75.75714,19.0,33.0,58.0,Good,No,No,,Spread 2 is an estimate,45.5,Large mature tree,
+2026-07-02T14:35:37.000Z,Other,RH-P,RH-P-023-2026,146.0,39.655603,-75.757181,30.0,27.0,61.0,Good,No,No,,,44.0,Large mature tree,
+2026-07-02T14:32:17.000Z,Other,RH-P,RH-P-022-2026,147.0,39.655666,-75.757139,31.0,45.0,30.0,Good,No,No,,Has holes and burrows at the bottom,37.5,Large mature tree,
+2026-07-02T14:28:43.000Z,Other,RH-P,RH-P-021-2026,133.0,39.655741,-75.757124,31.5,59.0,36.0,Good,No,No,,multi branch,47.5,Large mature tree,
+2026-07-02T14:25:08.000Z,Other,RH-P,RH-P-020-2026,157.0,39.655886,-75.757076,26.6,33.0,41.0,Good,No,No,,,37.0,Large mature tree,
+2026-07-02T14:21:06.000Z,Other,RH-P,RH-P-018-2026,112.0,39.655742,-75.757105,19.5,27.0,30.0,Good,No,No,,,28.5,Large mature tree,
+2026-07-02T14:18:41.000Z,Other,RH-P,RH-P-017-2026,153.0,39.655774,-75.757077,24.0,26.0,31.0,Good,No,No,,,28.5,Large mature tree,
+2026-07-02T14:15:16.000Z,Other,RH-P,RH-P-016-2026,138.0,39.656098,-75.756991,22.0,43.0,33.0,Good,No,No,,,38.0,Large mature tree,
+2026-07-02T14:09:11.000Z,Other,RH-P,RH-P-015-2026,147.0,39.655825,-75.757108,41.0,61.0,40.0,Good,No,No,,Multi branch,50.5,Large mature tree,
+2026-07-02T14:06:57.000Z,Other,RH-P,RH-P-014-2026,131.0,39.655872,-75.757094,24.0,32.0,51.0,Good,No,No,,,41.5,Large mature tree,
+2026-07-02T14:05:20.000Z,Other,RH-P,RH-P-013-2026,59.0,39.655893,-75.757091,17.0,40.4,40.4,Good,No,No,,,40.4,Large mature tree,
+2026-07-02T14:03:22.000Z,Other,RH-P,RH-P-012-2026,131.0,39.655983,-75.757122,27.0,32.0,40.0,Good,No,No,,,36.0,Large mature tree,
+2026-07-02T14:01:08.000Z,Other,RH-P,RH-P-011-2026,110.4,39.656111,-75.757219,40.0,22.0,22.0,Good,No,No,,Estimate the spread since tree is on creek line.,22.0,Large mature tree,
+2026-07-02T13:55:45.000Z,Other,RH-P,RH-P-010-2026,99.0,39.656345,-75.757049,27.0,45.0,45.0,Good,No,No,,Second sample is an estimate.,45.0,Large mature tree,
+2026-07-02T13:53:06.000Z,Other,RH-P,RH-P-009-2026,50.0,39.656205,-75.757026,21.0,21.0,23.0,Poor,No,No,,Damaged and bulging.,22.0,Large mature tree,
+2026-07-02T13:50:54.000Z,Other,RH-P,RH-P-008-2026,68.0,39.656265,-75.757091,21.0,32.0,32.0,Good,No,No,,Second spread is an estimate since tree is overlooking creek.,32.0,Large mature tree,
+2026-07-02T13:47:44.000Z,Other,RH-P,RH-P-007-2026,95.0,39.656214,-75.757172,15.0,37.0,36.0,Good,No,No,,Spread 2 is an estimate because the tree is looking over a creek.,36.5,Large mature tree,
+2026-07-02T13:42:58.000Z,Other,RH-P,RH-P-006-2026,143.0,39.656032,-75.757058,24.0,57.0,67.0,Fair,No,No,,Missing bark.,62.0,Large mature tree,
+2026-07-02T13:38:13.000Z,Other,RH-P,RH-P-005-2026,140.0,39.656165,-75.757025,35.0,70.0,72.0,Good,No,No,,,71.0,Large mature tree,
+2026-07-02T13:33:37.000Z,Other,RH-P,RH-P-004-2026,128.0,39.656208,-75.756989,16.0,36.0,40.0,Good,No,No,,,38.0,Large mature tree,
+2026-07-02T13:30:17.000Z,Other,RH-P,RH-P-003-2026,136.0,39.656256,-75.757,21.5,43.0,56.0,Good,No,No,,,49.5,Large mature tree,
+2026-07-02T13:27:38.000Z,Other,RH-P,RH-P-002-2026,158.0,39.656215,-75.756795,28.5,52.0,55.0,Good,No,No,,,53.5,Large mature tree,
+2026-07-02T13:23:12.000Z,Other,RH-P,RH-P-001-2026,154.0,39.656173,-75.75677,33.0,66.0,82.0,Good,No,No,,Estimate on spread 2,74.0,Large mature tree,

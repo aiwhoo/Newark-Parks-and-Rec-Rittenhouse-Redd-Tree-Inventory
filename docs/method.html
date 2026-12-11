@@ -157,7 +157,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#arbortrack-a-purpose-built-replacement-for-epiccollect5" id="toc-arbortrack-a-purpose-built-replacement-for-epiccollect5" class="nav-link" data-scroll-target="#arbortrack-a-purpose-built-replacement-for-epiccollect5">ArborTrack: a purpose-built replacement for EpicCollect5</a></li>
   <li><a href="#measurement-of-multi-branch-trees" id="toc-measurement-of-multi-branch-trees" class="nav-link" data-scroll-target="#measurement-of-multi-branch-trees">Measurement of Multi-branch Trees</a></li>
   <li><a href="#condition-rating-criteria" id="toc-condition-rating-criteria" class="nav-link" data-scroll-target="#condition-rating-criteria">Condition Rating Criteria</a></li>
-  <li><a href="#training-and-quality-control" id="toc-training-and-quality-control" class="nav-link" data-scroll-target="#training-and-quality-control">Training and Quality Control</a></li>
+  <li><a href="#training-and-quality-control" id="toc-training-and-quality-control" class="nav-link" data-scroll-target="#training-and-quality-control">Training and Quality Control</a>
+  <ul class="collapse">
+  <li><a href="#tree-inventory-simulator" id="toc-tree-inventory-simulator" class="nav-link" data-scroll-target="#tree-inventory-simulator">Tree Inventory Simulator</a></li>
+  </ul></li>
   <li><a href="#field-conditions" id="toc-field-conditions" class="nav-link" data-scroll-target="#field-conditions">Field Conditions</a></li>
   <li><a href="#reconciling-the-2026-form-with-the-standard-field-set" id="toc-reconciling-the-2026-form-with-the-standard-field-set" class="nav-link" data-scroll-target="#reconciling-the-2026-form-with-the-standard-field-set">Reconciling the 2026 Form with the Standard Field Set</a></li>
   <li><a href="#limitations-and-threats-to-validity" id="toc-limitations-and-threats-to-validity" class="nav-link" data-scroll-target="#limitations-and-threats-to-validity">Limitations and Threats to Validity</a></li>
@@ -302,7 +305,17 @@ ul.task-list li input[type="checkbox"] {
 <li>Verification of GPS accuracy by comparing recorded coordinates to known site landmarks.</li>
 <li>0 duplicate entries were found and removed during data cleaning (out of 388 raw records), along with correction of obvious data entry errors.</li>
 </ul>
+<section id="tree-inventory-simulator" class="level3">
+<h3 class="anchored" data-anchor-id="tree-inventory-simulator">Tree Inventory Simulator</h3>
+<p>Training a surveyor on a live site is expensive: it needs an instructor, good weather, and trees that happen to present the problem being taught. To cover that gap, this project produced the <strong><a href="https://aiwhoo.github.io/TreeInventorySimulator/">Tree Inventory Simulator</a></strong>, a browser-based tool that lets students work through a forest survey before they ever carry equipment into one.</p>
+<p>Students can vary the parameters of the exercise — the density and layout of the stand, the height of individual trees, and the position from which a measurement is taken — and see how each choice changes the result. Two lessons it is built to teach map directly onto the limitations observed in this season’s data:</p>
+<ul>
+<li><strong>Where you stand changes what you measure.</strong> Height taken with a tangent gauge is sensitive to the distance and ground slope between the surveyor and the tree. The 9 entries in this inventory with implausibly high height-to-diameter ratios are the signature of that error, and the simulator lets a student produce it deliberately and then correct it.</li>
+<li><strong>Route planning is part of the method.</strong> Working a stand efficiently — in what order, from which approach — determines how much of a site gets covered in a day and how consistently. Letting students experiment with this in a simulator is considerably cheaper than discovering it mid-survey.</li>
+</ul>
+<p>The simulator is open to anyone and requires no installation or account. It is recommended as a prerequisite for new surveyors in future inventory cycles, ahead of the on-site calibration exercise described above.</p>
 <hr>
+</section>
 </section>
 <section id="field-conditions" class="level2">
 <h2 class="anchored" data-anchor-id="field-conditions">Field Conditions</h2>

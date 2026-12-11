@@ -101,6 +101,9 @@ Based on the inventory data, the following maintenance actions are recommended:
 ### ArborTrack
 This inventory directly produced **[ArborTrack](https://apps.apple.com/us/app/arbortrack/id6789721995)**, an iOS field app now available on the App Store. It uses the device's LiDAR sensor to measure DBH by pointing at the trunk, and captures tree height and canopy spread through a guided line walk — replacing the diameter tape, tangent height gauge, and measuring wheel used this season. It supports team sharing and exports in the format this report's pipeline already reads, so the next cycle can adopt it without changing anything downstream. See [Method](method.html#arbortrack-a-purpose-built-replacement-for-epiccollect5).
 
+### Tree Inventory Simulator
+The project also produced the **[Tree Inventory Simulator](https://aiwhoo.github.io/TreeInventorySimulator/)**, a browser-based training tool for students and new surveyors. It lets a trainee vary stand layout, tree height, and measurement position, and watch how each affects the recorded result — covering route planning through a stand and the measurement-position errors that show up in this season's height data, before anyone carries equipment into the field. See [Method](method.html#tree-inventory-simulator).
+
 ### Technological Integration
 We propose developing a **computer vision–based workflow** to assist in future tree screenings. Given that decay indicators dominate this inventory's poor-condition notes, training models on the photographs of visible rot and structural defects collected during this survey — 387 of 388 entries carry one — would let us:
 
